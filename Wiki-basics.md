@@ -18,7 +18,7 @@ print 'hello world'
 
 ---
 
-To go to the main page of the wiki, click 'Home' in the panel on the right, or on the open book icon way on the right.
+To go to the main page of the wiki, click 'Home' in the panel on the right, or click the open book icon way on the right.
 
 ---
 
