@@ -1,5 +1,3 @@
-# Wiki syntax basics
-
 Link to other wiki pages like this `[[page name]]`. For example, `[[wiki basics]]` produces this - [[wiki basics]] - which is a link to this page.
 
 Use the GUI buttons at the top to create headings, lists, etc..
