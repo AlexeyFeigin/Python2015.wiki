@@ -18,6 +18,10 @@ print 'hello world'
 
 ---
 
+To go to the main page of the wiki, click 'Home' in the panel on the right, or on the open book icon way on the right.
+
+---
+
 Use the preview (click on 'Preview' at the top next to 'Write') before saving a page.
 
 Leaving an edit message is a very good idea.
