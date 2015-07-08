@@ -15,6 +15,7 @@
 * Python documentation: https://docs.python.org/2/
 * Wiki
     * Notes
+    * [[Wiki basics]]
     * Editing conflicts (personal pages)
 
 ### Rules:
