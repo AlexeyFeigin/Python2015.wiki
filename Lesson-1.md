@@ -11,9 +11,12 @@
     * In the beginning, you will have to learn lots of boring stuff. Sorry. It will get better.
 * ...
 
----
+### Rules:
 
-Homework:
+* Do not show each other your code. There is no need to put your hands over your screen when another student walk by, just do not explicitly present or explain your code to other students.
+* Talk about your code. Draw diagrams, explain what it does and how (but do not show the actual code). If you want type up bits of code to discuss that are not the real code that you are using to solve your problem, but a toy example to demonstrate something. Teamwork is encouraged, just don't show your code (it's too tempting to just copy without understanding).
+
+### Homework:
 
 * Get a Github account.
 * Edit the wiki.
