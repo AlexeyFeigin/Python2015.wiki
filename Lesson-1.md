@@ -9,7 +9,13 @@
     * On the other hand, prepare to persist. Often you don't know whether or not there is a light at the end of the tunnel. All you can do is dig. Understanding clearly why you can't solve a problem is triumph.
     * I will be trying to give you tasks that are right for you, but you will still have tasks that are too easy or too hard. You are learning well if you are tackling tasks that seem too hard, you get stuck a lot, but you eventually figure them out.
     * In the beginning, you will have to learn lots of boring stuff. Sorry. It will get better.
-* ...
+* We will be using Python2.7
+    * Scripting languages
+    * Python overview (Python2 vs Python3)
+* Python documentation: https://docs.python.org/2/
+* Wiki
+    * Notes
+    * Editing conflicts (personal pages)
 
 ### Rules:
 
@@ -20,3 +26,6 @@
 
 * Get a Github account.
 * Edit the wiki.
+    * In the sandbox. Get comfortable.
+    * Go over the notes above and fill them in (with anything in your head right now that you might want to remember later).
+* Start the [Python Tutorial](https://docs.python.org/2/tutorial/index.html), beginning with Chapter 3.
