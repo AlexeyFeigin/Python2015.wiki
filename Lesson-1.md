@@ -3,7 +3,7 @@
 * Help each other.
 * Programming is difficult.
     * In the beginning, programming is difficult for psychological reasons. You are not stupid.
-    * After reaching proficiency, programming is difficult because we try to solve very difficult problems.
+    * After reaching proficiency, programming is difficult because we try to solve very difficult problems. (There is no shortage of open problems in computer science.)
 * Everybody learns at their own pace and in their own style. Teaching is hard because often the teacher does not understand what it is that the student is really having trouble with.
     * Prepare to be given problems that are too difficult for you to solve. This will happen sometimes and is inevitable. Professional programmers get stuck too. If you are stuck, try understand exactly why you are stuck and how to describe it. Try to imagine what kind of knowledge you need in order to solve the problem. What is the missing piece? (Often students think, "If only I knew this magic command that would let me do what I want." Often they are wrong.)
     * On the other hand, prepare to persist. Often you don't know whether or not there is a light at the end of the tunnel. All you can do is dig. Understanding clearly why you can't solve a problem is triumph.
