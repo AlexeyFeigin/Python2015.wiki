@@ -1,6 +1,14 @@
 * Prepare to be frustrated.
 * Learn to ask questions. Ask early, ask often. If you have something niggling at the back of you mind, spend some time thinking about it and trying to turn it into a very specific question.
 * Help each other.
+* Programming is difficult.
+    * In the beginning, programming is difficult for psychological reasons. You are not stupid.
+    * After reaching proficiency, programming is difficult because we try to solve very difficult problems.
+* Everybody learns at their own pace and in their own style. Teaching is hard because often the teacher does not understand what it is that the student is really having trouble with.
+    * Prepare to be given problems that are too difficult for you to solve. This will happen sometimes and is inevitable. Professional programmers get stuck too. If you are stuck, try understand exactly why you are stuck and how to describe it. Try to imagine what kind of knowledge you need in order to solve the problem. What is the missing piece? (Often students think, "If only I knew this magic command that would let me do what I want." Often they are wrong.)
+    * On the other hand, prepare to persist. Often you don't know whether or not there is a light at the end of the tunnel. All you can do is dig. Understanding clearly why you can't solve a problem is triumph.
+    * I will be trying to give you tasks that are right for you, but you will still have tasks that are too easy or too hard. You are learning well if you are tackling tasks that seem too hard, you get stuck a lot, but you eventually figure them out.
+    * In the beginning, you will have to learn lots of boring stuff. Sorry. It will get better.
 * ...
 
 ---
