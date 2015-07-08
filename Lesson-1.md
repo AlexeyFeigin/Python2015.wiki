@@ -25,6 +25,7 @@
 
 ### Homework:
 
+* Make sure you've given me your email.
 * Get a Github account.
 * Edit the wiki.
     * See [[wiki basics]].
