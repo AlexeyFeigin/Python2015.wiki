@@ -14,6 +14,7 @@
     * Python overview (Python2 vs Python3)
 * Python documentation: https://docs.python.org/2/
 * Wiki
+    * Github
     * Notes
     * [[Wiki basics]]
     * Editing conflicts (personal pages)
