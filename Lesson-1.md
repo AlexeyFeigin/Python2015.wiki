@@ -40,4 +40,6 @@
     * Edit the [[sandbox]]. Get comfortable.
     * Go over the notes above and fill them in (with anything in your head right now that you might want to remember later).
 * Start the [Python Tutorial](https://docs.python.org/2/tutorial/index.html), beginning with Chapter 3.
-    * You many skip "3.1.3. Unicode Strings".
+    * Skip "3.1.3. Unicode Strings".
+    * Skip Chapter 6 (if you get this far!)
+    * Skip 7.2.2. "Saving structured data with json"
