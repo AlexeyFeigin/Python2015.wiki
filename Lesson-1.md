@@ -26,7 +26,7 @@
 
 ## Class Notes from Lesson 1
 
-1. Create a file on your computer called 'example.py'. You can also do this from within Python by opening the Python GUI, choosing 'New File' from the File menu and selecting File > Save As...\
+1. Create a file on your computer called 'example.py'. You can also do this from within Python by opening the Python GUI, choosing 'New File' from the File menu and selecting File > Save As...
 2. Type some code into the editor, and hit F5 to run the code. The results will appear in the interpreter.
 3. In Python, every line of code is evaluated.
 4. Shortcut keys are your friend.
