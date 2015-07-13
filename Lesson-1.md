@@ -36,7 +36,7 @@
 
 ## Homework
 
-* Get a Github account.
+* Get a Github account (FirstnameLastname as username).
 * Edit the wiki.
     * See [[wiki basics]].
     * Edit the [[sandbox]]. Get comfortable.
