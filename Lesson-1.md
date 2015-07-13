@@ -24,10 +24,13 @@
 * Do not show each other your code. There is no need to put your hands over your screen when another student walks by, just do not explicitly present or explain your code to other students. Do not peek at others' code for help.
 * Talk about your code. Draw diagrams, explain what it does and how (but do not show the actual code). If you wish, type up bits of code to discuss that are not the real code that you are using to solve your problem but a toy example to demonstrate something. Teamwork is encouraged, just don't show your code (it's too tempting to just copy without understanding).
 
-## Instructions
+## Class Notes from Lesson 1
 
 1. Create a file on your computer called 'example.py'. You can also do this from within Python by opening the Python GUI, choosing 'New File' from the File menu and selecting File > Save As...\
 2. Type some code into the editor, and hit F5 to run the code. The results will appear in the interpreter.
+3. In Python, every line of code is evaluated.
+4. Shortcut keys are your friend.
+5. In Windows, use Alt + P and Alt + N to cycle through lines of code.
 
 ## Homework
 
