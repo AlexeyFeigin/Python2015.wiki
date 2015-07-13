@@ -18,6 +18,7 @@
     * Notes
     * [[Wiki basics]]
     * Editing conflicts (personal pages)
+* The focus at first will be data manipulation (if we don't get to the stats in Python, you can always manipulate data in Python, save and import into Stata, etc., to do the stats).
 
 ## Rules
 
