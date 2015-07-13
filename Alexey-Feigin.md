@@ -1,3 +1,5 @@
+Hours: 4
+
 Problem sets:
 * http://codingbat.com/python
 
