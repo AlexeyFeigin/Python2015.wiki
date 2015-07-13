@@ -42,4 +42,4 @@
 * Start the [Python Tutorial](https://docs.python.org/2/tutorial/index.html), beginning with Chapter 3.
     * Skip "3.1.3. Unicode Strings".
     * Skip Chapter 6 (if you get this far!)
-    * Skip 7.2.2. "Saving structured data with json"
+    * Skip 7.2.2. "Saving structured data with json" and stop.
