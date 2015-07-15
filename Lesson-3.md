@@ -25,5 +25,5 @@ Use SageMath notebook
 
 * When you evaluate a cell, it's like pasting the cell's contents into the interpreter
 * Note the underlying interpreter has one state across all cells
-    * If you go back and re-evaluate cells above then the output of cells below may become stale. So try to work sequentially, and if needed, re-evaluate the whole worksheet.
+    * If you go back and re-evaluate cells above then the output of cells below may become stale. So try to work sequentially, and if needed, re-evaluate the whole worksheet (Actions -> Restart; Actions -> Evaluate All).
 * Shift+Enter evaluates a cell
