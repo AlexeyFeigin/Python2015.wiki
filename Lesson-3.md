@@ -1,11 +1,3 @@
-Modules
-* `import`
-* `os` module
-
-`os.getcwd()`
-
-`os.chdir()`
-
 Python library ecosystem
 
 Vitual machines
@@ -31,3 +23,11 @@ Use SageMath notebook
 Getting data into the virtual machine
 
 Quitting the virtual machine (Save state)
+
+Modules
+* `import`
+* `os` module
+
+`os.getcwd()`
+
+`os.chdir()`
