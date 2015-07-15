@@ -1,4 +1,4 @@
-Hours: 4
+Hours: 6.5
 
 type
 
