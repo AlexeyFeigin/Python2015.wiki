@@ -87,6 +87,8 @@ Here, `ls` is the object, `append` is the attribute (and also a function). A fun
 ['a']
 ```
 
+* Note that Python is case-sensitive.
+
 ## Homework
 
 * Review the page above and add your own content.
