@@ -1,6 +1,6 @@
 After X hours, we are up to ...
 
-Edit the wiki!
+Add to the wiki!
 
 Python library ecosystem
 
