@@ -25,7 +25,7 @@ Getting data into the virtual machine
 Quitting the virtual machine (Save state)
 
 Modules
-* `import`
+* `import` keyword
 * `os` module
 
 `os.getcwd()`
