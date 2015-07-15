@@ -93,6 +93,9 @@ Here, `ls` is the object, `append` is the attribute (and also a function). A fun
 
 * Review the page above and add your own content.
 * Download the CRD from the shared drive (I will send you an email with location on shared drive).
+* Do tutorial up to and including 4.5 (don't go on to functions).
+    * Using your new-found control flow knowledge, play around with some of the features you learned in section 3.
+    * Print Fibonnaci sequence with commas.
 * Explain the following program.
 
 ```python
@@ -101,6 +104,3 @@ for line in data:
     print 'Partner: ', line[0], 'V: ', line[1]
 ```
 
-* Do tutorial up to and including 4.5 (don't go on to functions).
-    * Using your new-found control flow knowledge, play around with some of the features you learned in section 3.
-    * Print Fibonnaci sequence with commas.
