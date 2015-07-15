@@ -112,3 +112,7 @@ for line in data:
 
 * Optional: Try some problems at Coding Bat.
      * http://codingbat.com/python
+
+### Questions
+
+Put your homework questions here.
