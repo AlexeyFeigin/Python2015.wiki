@@ -88,6 +88,7 @@ Here, `ls` is the object, `append` is the attribute (and also a function). A fun
 ```
 
 * Note that Python is case-sensitive.
+* `%` is the [modulo operation](https://en.wikipedia.org/wiki/Modulo_operation), similar to *modulus* in mathematics.
 
 ## Homework
 
