@@ -8,7 +8,7 @@ We are up to tutorial section 3.2 (some have started section 4).
 * `while` loop
 * How to simulate simple programs on paper
 
-    ```python
+```python
 a = input('Fib a: ')
 b = input('Fib b: ')
 while b < 1000:
@@ -19,9 +19,9 @@ while b < 1000:
 print 'end'
 ```
 
-* What happens if we indent `print 'end'`?
+What happens if we indent `print 'end'`?
 
-    ```python
+```python
 a = input('Fib a: ')
 b = input('Fib b: ')
 while b < 1000:
@@ -35,7 +35,7 @@ while b < 1000:
 * Use Ctrl+C to end a program stuck in an infinite loop (or to interrupt a program, generally).
 * Schema for playing around with little bits of code
 
-    ```python
+```python
 while True:
     a = input()
     ...
@@ -43,7 +43,7 @@ while True:
 
 * Everything in Python is an object. Objects have attributes. Attributes are accessed like this: `object_name.attribute_name` (the dot operator). Attributes are other objects (everything is an object). If the attribute is a function, you can call it with brackets: `object_name.function_name(argument)`. Another example:
 
-    ```python
+```python
 >>> ls = []
 >>> ls.append(0)
 >>> ls
@@ -56,7 +56,7 @@ Here, `ls` is the object, `append` is the attribute (and also a function). A fun
 * `dir`  function: `dir(object)` gives all the attributes of the objects.
 * Playing around with list slices
 
-    ```python
+```python
 >>> letter = ['a', 'b', 'f', 'g']
 >>> letters = letter
 >>> letters
@@ -99,7 +99,7 @@ Here, `ls` is the object, `append` is the attribute (and also a function). A fun
 * Print Fibonnaci sequence on one line, separated by commas.
 * Explain the following program.
 
-    ```python
+```python
 data = [[1, 2], [1, 3], [4, 5]]
 for line in data:
     print 'Partner: ', line[0], 'V: ', line[1]
