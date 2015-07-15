@@ -21,7 +21,7 @@ print 'end'
 
 What happens if we indent `print 'end'`?
 
-    ```python
+```python
 a = input('Fib a: ')
 b = input('Fib b: ')
 while b < 1000:
