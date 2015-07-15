@@ -6,3 +6,5 @@
 * Python library ecosystem
 * Vitual machines
 * SageMath virtual machine
+* SageMath notebook
+    * localhost:8080
