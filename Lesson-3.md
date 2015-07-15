@@ -27,3 +27,7 @@ Use SageMath notebook
 * Note the underlying interpreter has one state across all cells
     * If you go back and re-evaluate cells above then the output of cells below may become stale. So try to work sequentially, and if needed, re-evaluate the whole worksheet (Actions -> Restart; Actions -> Evaluate All).
 * Shift+Enter evaluates a cell
+
+Getting data into the virtual machine
+
+Quitting the virtual machine (Save state)
