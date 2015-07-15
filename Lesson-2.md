@@ -104,3 +104,6 @@ data = [[1, 2], [1, 3], [4, 5]]
 for line in data:
     print 'Partner: ', line[0], 'V: ', line[1]
 ```
+
+* Optional: Try some problems at Coding Bat.
+     * http://codingbat.com/python
