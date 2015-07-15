@@ -32,10 +32,10 @@ while b < 1000:
     print 'end'
 ```
 
-A few notes on loops:
-* Indented lines are inside the loop
-* Lines that are not indented are outside the loop
-* The `while` function is the stopping condition. The loop will keep running as long as the while condition is true.
+* A few notes on loops:
+    * Indented lines are inside the loop
+    * Lines that are not indented are outside the loop
+    * The `while` keyword precedes the stopping condition. The loop will keep running as long as the while condition is true.
 
 * Use Ctrl+C to end a program stuck in an infinite loop (or to interrupt a program, generally).
 * Schema for playing around with little bits of code
