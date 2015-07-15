@@ -1,8 +1,10 @@
-Hours: 6.5
+Hours: 7.5
 
 type
 
 upcasting
+
+http://wiki.sagemath.org/SageAppliance
 
 basic style
 
