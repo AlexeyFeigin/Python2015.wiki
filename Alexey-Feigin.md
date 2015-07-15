@@ -1,5 +1,11 @@
 Hours: 7.5
 
+Todo
+
+* Run Sage notebook server on laptop to test.
+
+---
+
 type
 
 upcasting
