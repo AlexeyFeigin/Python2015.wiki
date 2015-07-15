@@ -1,4 +1,4 @@
-Hours: 7.5
+Hours: 8.5
 
 Todo
 
