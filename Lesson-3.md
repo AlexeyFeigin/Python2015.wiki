@@ -32,22 +32,57 @@ Modules
 * `import` keyword
 * `os` module
 
-`os.getcwd()`
+Working directory
 
-`os.chdir()`
+* `os.getcwd()`
+* `os.chdir()`
 
 Paths
 
-* Forward slash (`/`); backslash `\`
+* Forward slash `/`; backslash `\`
 * Don't forget how the string backslash escapes work, which you learned in section 3!
 
 Reading and writing files
 
 * Text files and binary files
 * `open(path, mode)`
-  Modes:
+    * Returns (evaluates to) a file object. The file object will have methods, enabling you to interact with the file.
+    * Modes:
+        * `'r'` open text file for reading
+        * `'rb'` open binary file for reading
+        * `'w'` open text file for writing
+        * `'wb'` open binary file for writing
+    * Example: `open('test.txt', 'r')`
+      (Open the text file 'test.txt' for reading, located in the current working directory.)
 
-    * `'r'` read text file
-    * `'rb'` read binary file
-    * `'w'` write text file
-    * `'wb'` write binary file
+Using file objects for reading text files, one line at a time.
+
+```python
+fr = open('test.txt', 'r')
+for line in fr:
+    print line
+```
+
+Carriage returns
+
+* `'\n'`
+
+Using file objects for writing text files, one line at a time.
+
+```python
+fw = open('test.txt', 'w')
+fw.write('Hello!\n')
+fw.write('Hello again!\n')
+fw.close()
+```
+
+Don't forget to close files open for writing. When the Python interpreter exists, it will close all open files. However, it is good practice to close the files when you are done with them. The content is not guaranteed to be written into the file until you close it (or do other special things to it, beyond the scope of this course).
+
+Types
+
+* All objects have a type. The `type` function returns the type of an object. You should always keep it clear in your head what type the objects you're working with are.
+
+## Homework
+
+* Keep going with the tutorial up to and including 4.5 (don't go on to functions).
+* Keep doing Coding Bat problems, if you find them helpful in solidifying the knowledge from the tutorial. http://codingbat.com/python
