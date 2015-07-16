@@ -82,7 +82,7 @@ Types
 
 * All objects have a type. The `type` function returns the type of an object. You should always keep it clear in your head what type the objects you're working with are.
 
-Unfortunately, this wiki does not have native search capability, but there is a [Google Chrome extension](https://chrome.google.com/webstore/detail/github-wiki-search/gdifdhnjmjaidbajhapmbcbnoocoeooc?hl=en) that lets you search GitHub wikis.
+The contents of this wiki are growing. Unfortunately, this wiki does not have native search capability, but there is a [Google Chrome extension](https://chrome.google.com/webstore/detail/github-wiki-search/gdifdhnjmjaidbajhapmbcbnoocoeooc?hl=en) that lets you search GitHub wikis.
 
 ## Homework
 
