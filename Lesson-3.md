@@ -86,4 +86,4 @@ Types
 
 * Keep going with the tutorial up to and including 4.5 (don't go on to functions).
 * Keep doing Coding Bat problems, if you find them helpful in solidifying the knowledge from the tutorial. http://codingbat.com/python
-* Get comfortable with using browser Notebook interface to the SageMath virtual machine.
+* Get comfortable with using the browser Notebook interface to the SageMath virtual machine.
