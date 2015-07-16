@@ -2,6 +2,8 @@ After X hours, we are up to ...
 
 Add to the wiki!
 
+The contents of this wiki are growing. Unfortunately, this wiki does not have native search capability, but there is a [Google Chrome extension](https://chrome.google.com/webstore/detail/github-wiki-search/gdifdhnjmjaidbajhapmbcbnoocoeooc?hl=en) that lets you search GitHub wikis.
+
 Python library ecosystem
 
 Vitual machines
@@ -81,8 +83,6 @@ Don't forget to close files open for writing. When the Python interpreter exists
 Types
 
 * All objects have a type. The `type` function returns the type of an object. You should always keep it clear in your head what type the objects you're working with are.
-
-The contents of this wiki are growing. Unfortunately, this wiki does not have native search capability, but there is a [Google Chrome extension](https://chrome.google.com/webstore/detail/github-wiki-search/gdifdhnjmjaidbajhapmbcbnoocoeooc?hl=en) that lets you search GitHub wikis.
 
 ## Homework
 
