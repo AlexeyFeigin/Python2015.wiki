@@ -38,6 +38,16 @@ Modules
 
 Paths
 
-* `\` `/`
+* Forward slash (`/`); backslash `\`
+* Don't forget how the string backslash escapes work, which you learned in section 3!
 
 Reading and writing files
+
+* Text files and binary files
+* `open(path, mode)`
+  Modes:
+
+    * `'r'` read text file
+    * `'rb'` read binary file
+    * `'w'` write text file
+    * `'wb'` write binary file
