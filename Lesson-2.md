@@ -1,4 +1,4 @@
-After 1 ~ 1.5 hours, we are up to tutorial section 3.2 (some have started section 4).
+After 1 ~ 1.5 hours, we are up to tutorial section 3.2 (some have started Chapter 4).
 
 * CRD
 * Fibonacci sequence (next element equal to sum of previous two)
