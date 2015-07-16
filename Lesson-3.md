@@ -42,7 +42,7 @@ Working directory
 Paths
 
 * Forward slash `/`; backslash `\`
-* Don't forget how the string backslash escapes work, which you learned in section 3!
+* Don't forget how the string backslash escapes work, which you learned in Chapter 3!
 
 Reading and writing files
 
