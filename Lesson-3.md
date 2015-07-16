@@ -84,6 +84,9 @@ Types
 
 ## Homework
 
-* Keep going with the tutorial up to and including 4.5 (don't go on to functions).
+* Review and add to the wiki
+* Keep going with the tutorial
+    * Skip Chapter 6
+    * Skip 7.2.2. "Saving structured data with json" and stop
 * Keep doing Coding Bat problems, if you find them helpful in solidifying the knowledge from the tutorial. http://codingbat.com/python
 * Get comfortable with using the browser Notebook interface to the SageMath virtual machine.
