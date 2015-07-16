@@ -6,8 +6,6 @@ Todo
 
 ---
 
-type
-
 upcasting
 
 http://wiki.sagemath.org/SageAppliance
