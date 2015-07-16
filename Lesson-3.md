@@ -36,4 +36,8 @@ Modules
 
 `os.chdir()`
 
+Paths
+
+* `\` `/`
+
 Reading and writing files
