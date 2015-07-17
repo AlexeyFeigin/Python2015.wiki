@@ -6,6 +6,11 @@ Todo
 
 ---
 
+SageMath DL
+
+* Mac http://mirror.aarnet.edu.au/pub/sage/osx/index.html
+* http://mirror.aarnet.edu.au/pub/sage/win/index.html
+
 upcasting
 
 http://wiki.sagemath.org/SageAppliance
