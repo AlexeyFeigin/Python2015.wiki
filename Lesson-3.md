@@ -65,6 +65,10 @@ for line in fr:
     print line
 ```
 
+```python
+fr.close()
+```
+
 Carriage returns
 
 * `'\n'`
