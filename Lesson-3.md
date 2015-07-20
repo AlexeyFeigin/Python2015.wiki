@@ -107,13 +107,54 @@ The contents of this wiki are growing. Unfortunately, this wiki does not have na
 
 Wiki conflicts.
 
+## Working with `True` and `False` variables
+
+`True` and `False` objects are called boolean objects (type `bool`).
+
+These can be combined by `not`, `and` and `or`. They are evaluated in that order, left to right. Brackets can be used to override the order (inside the brackets gets evaluated first).
+
+```python
+>>> False or True
+True
+>>> True or True
+True
+>>> False or False
+False
+>>> not True
+False
+>>> not False
+True
+>>> False and True
+False
+>>> True and True
+True
+>>> False and False
+False
+>>> False and True
+False
+>>> (not True) or True
+True
+>>> not (True or True)
+False
+>>> not True or True
+True
+>>> (not True) or True
+True
+>>> False or True and False
+False
+>>> False or (True and False)
+False
+>>> 
+```
+
 ## Homework
 
 * Review and add to the wiki
 * If you have not already done so:
     * Do tutorial up to and including 4.5.
         * Using your new-found control flow knowledge, play around with some of the features you learned in section 3.
-* Keep going with the tutorial
-    * Skip Chapter 6
+* Tutorial Chapter 5
+* Tutorial Chapter 7
     * Skip 7.2.2. "Saving structured data with json" and stop
+* Coding Bat `sleep_in` problem: trace on paper with 4 possible input combinations.
 * Do at least the introductory Coding Bat problems. If you are stuck, try to think how to best express exactly where you are stuck, what you are stuck with and what you think it will look like when you understand the solution (the 'missing piece'). http://codingbat.com/python
