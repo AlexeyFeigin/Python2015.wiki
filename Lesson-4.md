@@ -1,30 +1,10 @@
-## SageMath
+## Commodities
 
-Python library ecosystem
+Copy the following into a file.
 
-Vitual machines
+```
 
-SageMath virtual machine
-
-Run SageMath notebook
-
-1. Run Sage virtual machine
-2. Go out of the virtual machine
-3. Open browser and go to<br>
-   localhost:8080
-4. Create a new notebook (or open an old one)
-5. Change 'sage' to 'python' (**important!**)
-
-Use SageMath notebook
-
-* When you evaluate a cell, it's like pasting the cell's contents into the interpreter
-* Note the underlying interpreter has one state across all cells
-    * If you go back and re-evaluate cells above then the output of cells below may become stale. So try to work sequentially, and if needed, re-evaluate the whole worksheet (Actions -> Restart; Actions -> Evaluate All).
-* Shift+Enter evaluates a cell and goes to the next
-
-Getting data into the virtual machine
-
-Quitting the virtual machine (Save state)
+```
 
 ## Paths and files
 
@@ -81,6 +61,36 @@ fw.close()
 ```
 
 Don't forget to close files open for writing. When the Python interpreter exists, it will close all open files. However, it is good practice to close the files when you are done with them. The content is not guaranteed to be written into the file until you close it (or do other special things to it, beyond the scope of this course).
+
+
+## SageMath
+
+Python library ecosystem
+
+Vitual machines
+
+SageMath virtual machine
+
+Run SageMath notebook
+
+1. Run Sage virtual machine
+2. Go out of the virtual machine
+3. Open browser and go to<br>
+   localhost:8080
+4. Create a new notebook (or open an old one)
+5. Change 'sage' to 'python' (**important!**)
+
+Use SageMath notebook
+
+* When you evaluate a cell, it's like pasting the cell's contents into the interpreter
+* Note the underlying interpreter has one state across all cells
+    * If you go back and re-evaluate cells above then the output of cells below may become stale. So try to work sequentially, and if needed, re-evaluate the whole worksheet (Actions -> Restart; Actions -> Evaluate All).
+* Shift+Enter evaluates a cell and goes to the next
+
+Getting data into the virtual machine
+
+Quitting the virtual machine (Save state)
+
 
 ## Homework
 
