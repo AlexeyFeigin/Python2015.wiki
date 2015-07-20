@@ -75,7 +75,7 @@ Write a program that compares if two  files have the same contents.
 
 ## Commodities formatting task
 
-Do the [[Commodities formatting task]].
+Do the [[commodities formatting task]].
 
 ## SageMath
 
