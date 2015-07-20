@@ -120,18 +120,21 @@ All objects have a type. The `type` function returns the type of an object. You 
 ## Functions
 
 ```python
-# keyword func_name(argument1, argument2, ...):
-
 def print_hello():
     print 'hello'
 
 # Above:
-# def is the keyword
-# print_hello is the func_name
+# def is a keyword (language feature)
+# print_hello is the function name
 # there are no arguments
 
 def print_add(a, b):
     print a + b
+
+# Above:
+# def is a keyword
+# print_add is the function name
+# there are 2 arguments called a and b
 
 def add(a, b):
     return a + b
