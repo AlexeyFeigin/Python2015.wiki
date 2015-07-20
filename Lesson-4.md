@@ -82,11 +82,6 @@ fw.close()
 
 Don't forget to close files open for writing. When the Python interpreter exists, it will close all open files. However, it is good practice to close the files when you are done with them. The content is not guaranteed to be written into the file until you close it (or do other special things to it, beyond the scope of this course).
 
-## Types
-
-All objects have a type. The `type` function returns the type of an object. You should always keep it clear in your head what the types of the objects you're working with are.
-
-
 ## Homework
 
 * Get comfortable with using the browser Notebook interface to the SageMath virtual machine.
