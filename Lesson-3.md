@@ -1,7 +1,5 @@
 After 1 - 3.5 hours, we are still digesting the content of 4 to 4.5.
 
-**Table of Contents**  *generated with [DocToc](http://doctoc.herokuapp.com/)*
-
 ## Clarifying `if` statements
 
 Deconstructing section 4.1:
