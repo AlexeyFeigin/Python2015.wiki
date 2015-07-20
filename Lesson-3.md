@@ -40,7 +40,7 @@ else:
      print 'More'
 ```
 
-The `elif` clause has an extra condition that, if evaluated to `True` execute their own clause. The `elif` statement is a convenient way of combining successive `if`s and `else`s. The following two programs are equivalent.
+The `elif` clause has an extra condition that, if evaluated to `True` execute their own clause. The `elif` statement is a convenient way of combining successive `if`s and `else`s. The following two programs are equivalent. Check that you agree with this.
 
 ```python
 x = int(raw_input("Please enter an integer: "))
