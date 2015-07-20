@@ -125,6 +125,11 @@ All objects have a type. The `type` function returns the type of an object. You 
 def print_hello():
     print 'hello'
 
+# Above:
+# def is the keyword
+# print_hello is the func_name
+# there are no arguments
+
 def print_add(a, b):
     print a + b
 
