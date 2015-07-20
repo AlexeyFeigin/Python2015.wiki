@@ -83,6 +83,19 @@ elif x == 1:
     print 'Single'
 ```
 
+## Example of a `for` statement
+
+```python
+# Generates a list of prime numbers between 2 and 30
+primes = []
+for a in range(2, 30):
+    for b in range(2, a):
+         if a % b == 0:
+            break
+    else:
+        primes.append(a)
+print primes
+```
 
 ## Housekeeping
 
