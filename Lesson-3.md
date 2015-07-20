@@ -117,6 +117,52 @@ Wiki conflicts.
 All objects have a type. The `type` function returns the type of an object. You should always keep it clear in your head what the types of the objects you're working with are.
 
 
+## Functions
+
+```python
+# keyword func_name(argument1, argument2, ...):
+
+def print_hello():
+    print 'hello'
+
+def print_add(a, b):
+    print a + b
+
+def add(a, b):
+    return a + b
+
+def hello_add(a, b):
+    print 'hello'
+    return a + b
+```
+
+```python
+>>> add(1, 2) * 5
+15
+>>> 3 * 5
+15
+>>> print_add(1, 2) * 5
+3
+
+Traceback (most recent call last):
+  File "<pyshell#46>", line 1, in <module>
+    print_add(1, 2) * 5
+TypeError: unsupported operand type(s) for *: 'NoneType' and 'int'
+>>> None * 5
+
+Traceback (most recent call last):
+  File "<pyshell#47>", line 1, in <module>
+    None * 5
+TypeError: unsupported operand type(s) for *: 'NoneType' and 'int'
+>>> hello_add(1, 2)
+hello
+3
+>>> hello_add(1, 2) * 5
+hello
+15
+```
+
+
 ## Working with `True` and `False` variables
 
 `True` and `False` objects are called boolean objects (type `bool`).
