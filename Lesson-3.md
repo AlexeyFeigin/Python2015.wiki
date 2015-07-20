@@ -218,6 +218,10 @@ False
 ## Homework
 
 * Review and add to the wiki
+* I want your Fibonacci function output to be perfect. Number, comma, space, number, comma, space, ... no comma space at the end. E.g.:
+```
+1, 1, 2, 3, 5, 8
+```
 * If you have not already done so:
     * Do tutorial up to and including 4.5.
         * Using your new-found control flow knowledge, play around with some of the features you learned in section 3.
