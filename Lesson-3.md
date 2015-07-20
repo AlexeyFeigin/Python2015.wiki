@@ -136,6 +136,8 @@ def hello_add(a, b):
     return a + b
 ```
 
+If python gets to the end of a function without encountering a return statement then the function will return `None`.
+
 ```python
 >>> add(1, 2) * 5
 15
