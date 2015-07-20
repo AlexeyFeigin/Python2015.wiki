@@ -119,6 +119,8 @@ All objects have a type. The `type` function returns the type of an object. You 
 
 ## Functions
 
+Some function definitions:
+
 ```python
 def print_hello():
     print 'hello'
@@ -144,7 +146,7 @@ def hello_add(a, b):
     return a + b
 ```
 
-If python gets to the end of a function without encountering a return statement then the function will return `None`.
+After a function is the defined, you can later call it. When you call it, it executes the code inside the function and returns a values. If python gets to the end of the function without encountering a return statement then the function will return `None`.
 
 ```python
 >>> add(1, 2) * 5
