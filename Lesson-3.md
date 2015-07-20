@@ -178,7 +178,7 @@ Don't forget to close files open for writing. When the Python interpreter exists
 
 ## Types
 
-All objects have a type. The `type` function returns the type of an object. You should always keep it clear in your head what type the objects you're working with are.
+All objects have a type. The `type` function returns the type of an object. You should always keep it clear in your head what the types of the objects you're working with are.
 
 ## Homework
 
