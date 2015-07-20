@@ -12,8 +12,9 @@ a = input('Fib a: ')
 b = input('Fib b: ')
 while b < 1000:
     print b
+    # c = a + b
     # a = b
-    # b = a + b
+    # b = c
     a, b = b, a+b
 print 'end'
 ```
@@ -25,8 +26,9 @@ a = input('Fib a: ')
 b = input('Fib b: ')
 while b < 1000:
     print b
+    # c = a + b
     # a = b
-    # b = a + b
+    # b = c
     a, b = b, a+b
     print 'end'
 ```
