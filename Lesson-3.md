@@ -1,8 +1,83 @@
-After 1 - 3.5 hours, we are up to ...
+After 1 - 3.5 hours, we are still digesting the content of 4 to 4.5.
+
+## Clarifying `if` statements
+
+Deconstructing section 4.1:
+
+```python
+>>> x = int(raw_input("Please enter an integer: "))
+Please enter an integer: 42
+>>> if x < 0:
+...     x = 0
+...     print 'Negative changed to zero'
+... elif x == 0:
+...     print 'Zero'
+... elif x == 1:
+...     print 'Single'
+... else:
+...     print 'More'
+```
+
+An `if` statement evaluate a condition. If the condition is `True`, the interpreter goes inside the `if` clause ('inside' meaning indented content). If the condition is `False`, the interpreter skips what is inside the `if` clause.
+
+That is the simplest usage of `if`. `elif` and `else` clauses are optional. Syntactically, this is valid Python program:
+
+```python
+x = int(raw_input("Please enter an integer: "))
+if x < 0:
+     x = 0
+     print 'Negative changed to zero'
+```
+
+The `else` clause can be used without `elif` clauses. The code inside the `else` clause gets executed when the condition in the `if` statement is `False`.
+
+```python
+x = int(raw_input("Please enter an integer: "))
+if x < 0:
+     x = 0
+     print 'Negative changed to zero'
+else:
+     print 'More'
+```
+
+The `elif` clauses have extra condition that, if evaluated to `True` execute their own clause. The `elif` statement is a convenient way of combining successive `if`s and `else`s. The following two programs are equivalent.
+
+```python
+x = int(raw_input("Please enter an integer: "))
+if x < 0:
+     x = 0
+     print 'Negative changed to zero'
+elif x == 0:
+    print 'Zero'
+elif x == 1:
+    print 'Single'
+else:
+     print 'More'
+```
+
+```python
+x = int(raw_input("Please enter an integer: "))
+if x < 0:
+    x = 0
+    print 'Negative changed to zero'
+    else:
+        if x == 0:
+            print 'Zero'
+        else:
+            if x == 1:
+                print 'Single'
+            else:
+                print 'More'
+```
+
+
+## Housekeeping
 
 Add to the wiki!
 
 The contents of this wiki are growing. Unfortunately, this wiki does not have native search capability, but there is a [Google Chrome extension](https://chrome.google.com/webstore/detail/github-wiki-search/gdifdhnjmjaidbajhapmbcbnoocoeooc?hl=en) that lets you search GitHub wikis.
+
+## SageMath
 
 Python library ecosystem
 
@@ -29,6 +104,8 @@ Use SageMath notebook
 Getting data into the virtual machine
 
 Quitting the virtual machine (Save state)
+
+## Paths and files
 
 Modules
 * `import` keyword
@@ -84,9 +161,9 @@ fw.close()
 
 Don't forget to close files open for writing. When the Python interpreter exists, it will close all open files. However, it is good practice to close the files when you are done with them. The content is not guaranteed to be written into the file until you close it (or do other special things to it, beyond the scope of this course).
 
-Types
+## Types
 
-* All objects have a type. The `type` function returns the type of an object. You should always keep it clear in your head what type the objects you're working with are.
+All objects have a type. The `type` function returns the type of an object. You should always keep it clear in your head what type the objects you're working with are.
 
 ## Homework
 
