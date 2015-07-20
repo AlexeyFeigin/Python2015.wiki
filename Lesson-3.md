@@ -106,6 +106,7 @@ Home should give a rough overview of wiki structure. Feel free to update previou
 The contents of this wiki are growing. Unfortunately, this wiki does not have native search capability, but there is a [Google Chrome extension](https://chrome.google.com/webstore/detail/github-wiki-search/gdifdhnjmjaidbajhapmbcbnoocoeooc?hl=en) that lets you search GitHub wikis.
 
 Wiki conflicts.
+* Sometimes while you're editing, someone will save over the top of you. You'll get a warning at the top of the screen. In that case, copy you changes onto your own personal page, then come back and paste them in later. Don't save the page, otherwise the other person's changes will be lost.
 
 
 ## Types
