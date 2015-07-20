@@ -88,6 +88,8 @@ elif x == 1:
 
 Add to the wiki!
 
+Home should give a rough overview of wiki structure. Feel free to update previous lesson pages if the info fits there.
+
 The contents of this wiki are growing. Unfortunately, this wiki does not have native search capability, but there is a [Google Chrome extension](https://chrome.google.com/webstore/detail/github-wiki-search/gdifdhnjmjaidbajhapmbcbnoocoeooc?hl=en) that lets you search GitHub wikis.
 
 ## SageMath
