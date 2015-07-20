@@ -18,9 +18,9 @@ Please enter an integer: 42
 ...     print 'More'
 ```
 
-An `if` statement evaluate a condition. If the condition is `True`, the interpreter goes inside the `if` clause ('inside' meaning indented content). If the condition is `False`, the interpreter skips what is inside the `if` clause.
+An `if` statement evaluates a condition. If the condition is `True`, the interpreter goes inside the `if` clause ('inside' meaning indented content). If the condition is `False`, the interpreter skips what is inside the `if` clause.
 
-That is the simplest usage of `if`. `elif` and `else` clauses are optional. Syntactically, this is valid Python program:
+That is the simplest usage of `if`. The `elif` and `else` clauses are optional. Syntactically, this is a valid Python program:
 
 ```python
 x = int(raw_input("Please enter an integer: "))
@@ -40,7 +40,7 @@ else:
      print 'More'
 ```
 
-The `elif` clauses have extra condition that, if evaluated to `True` execute their own clause. The `elif` statement is a convenient way of combining successive `if`s and `else`s. The following two programs are equivalent.
+The `elif` clause has an extra condition that, if evaluated to `True` execute their own clause. The `elif` statement is a convenient way of combining successive `if`s and `else`s. The following two programs are equivalent.
 
 ```python
 x = int(raw_input("Please enter an integer: "))
