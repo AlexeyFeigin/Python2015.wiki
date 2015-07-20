@@ -218,7 +218,7 @@ False
 ## Homework
 
 * Review and add to the wiki
-* I want your Fibonacci function output to be perfect. Number, comma, space, number, comma, space, ... no comma space at the end. E.g.:
+* I want your comma Fibonacci exercise output to be perfect. Number, comma, space, number, comma, space, ... no comma space at the end. E.g.:
 ```
 1, 1, 2, 3, 5, 8
 ```
