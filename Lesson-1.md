@@ -33,6 +33,7 @@
 * Shortcut keys are your friend.
 * In Windows, use Alt+P and Alt+N to cycle through lines of code (Ctrl+P and Ctrl+N on Mac).
 * Keys that left maximise and right maximise windows are useful. On Windows: Win+Left, Win+Right.
+* There are convenient formatting shortcut keys in IDLE. Go to Format (in the menu) and have a look. You can indent and unindent selected code. Also comment and uncomment selected code.
 
 ## Homework
 
