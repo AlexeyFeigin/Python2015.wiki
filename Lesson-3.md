@@ -1,4 +1,4 @@
-After 1 - 3.5 hours, we are still digesting the content of 4 to 4.5.
+After 1 - 3.5 hours, we are still digesting the content of tutorial section 4 to 4.5.
 
 This lesson ran for 5 hours (not the usual 2 - 2.5).
 
