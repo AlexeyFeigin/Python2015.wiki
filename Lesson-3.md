@@ -107,6 +107,12 @@ The contents of this wiki are growing. Unfortunately, this wiki does not have na
 
 Wiki conflicts.
 
+
+## Types
+
+All objects have a type. The `type` function returns the type of an object. You should always keep it clear in your head what the types of the objects you're working with are.
+
+
 ## Working with `True` and `False` variables
 
 `True` and `False` objects are called boolean objects (type `bool`).
@@ -146,10 +152,6 @@ False
 False
 >>> 
 ```
-
-## Types
-
-All objects have a type. The `type` function returns the type of an object. You should always keep it clear in your head what the types of the objects you're working with are.
 
 ## Homework
 
