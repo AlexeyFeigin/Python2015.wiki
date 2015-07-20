@@ -196,8 +196,10 @@ All objects have a type. The `type` function returns the type of an object. You 
 ## Homework
 
 * Review and add to the wiki
+* If you have not already done so:
+    * Do tutorial up to and including 4.5 (don't go on to functions).
+        * Using your new-found control flow knowledge, play around with some of the features you learned in section 3.
 * Keep going with the tutorial
     * Skip Chapter 6
     * Skip 7.2.2. "Saving structured data with json" and stop
-* Keep doing Coding Bat problems, if you find them helpful in solidifying the knowledge from the tutorial. http://codingbat.com/python
-* Get comfortable with using the browser Notebook interface to the SageMath virtual machine.
+* Do at least the introductory Coding Bat problems. If you are stuck, try to think how to best express exactly where you are stuck, what you are stuck with and what you think it will look like when you understand the solution (the 'missing piece'). http://codingbat.com/python
