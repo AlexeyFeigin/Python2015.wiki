@@ -165,7 +165,7 @@ hello
 ```
 
 
-## Working with `True` and `False` variables
+## Working with `True` and `False` values
 
 `True` and `False` objects are called boolean objects (type `bool`).
 
