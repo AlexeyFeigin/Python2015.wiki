@@ -197,7 +197,7 @@ All objects have a type. The `type` function returns the type of an object. You 
 
 * Review and add to the wiki
 * If you have not already done so:
-    * Do tutorial up to and including 4.5 (don't go on to functions).
+    * Do tutorial up to and including 4.5.
         * Using your new-found control flow knowledge, play around with some of the features you learned in section 3.
 * Keep going with the tutorial
     * Skip Chapter 6
