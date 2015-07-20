@@ -108,4 +108,5 @@ Quitting the virtual machine (Save state)
 
 ## Homework
 
+* [[Commodities formatting task]].
 * Get comfortable with using the browser Notebook interface to the SageMath virtual machine.
