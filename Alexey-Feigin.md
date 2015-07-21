@@ -8,8 +8,6 @@ Todo
 
 testing
 
-upcasting
-
 basic style
 
 http://wiki.sagemath.org/SageAppliance
