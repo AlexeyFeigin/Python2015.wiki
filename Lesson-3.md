@@ -187,10 +187,17 @@ def func(arg1):
 >>> func(2)
 3
 1
+```
+
+Above, 3 is printed, 1 is returned.
+
+```python
 >>> func(2) * 10
 3
 10
 ```
+
+Above, 3 is printed, 1 is returned by `func(2)`, so the whole line evaluates to 1 * 10, which is 10.
 
 ## Working with `True` and `False` values
 
