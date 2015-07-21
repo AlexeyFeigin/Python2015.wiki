@@ -4,6 +4,10 @@ Given 2 int values, return True if one is negative and one is positive. Except i
 
 Can you explain why code (2) works but code (1) does not?
 
+Hint: Consider the difference between ```pythonNone``` and ```pythonFalse```.
+
+Is your code missing an ```pythonelif``` condition? Try writing out **all** possible combinations.
+
 Code (1)
 
 ```python
