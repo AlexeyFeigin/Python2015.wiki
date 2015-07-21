@@ -174,6 +174,23 @@ hello
 15
 ```
 
+Another example:
+
+```python
+def func(arg1):
+    print arg1 + 1
+    return arg1 / 2
+    print 'hello'  # never executed
+```
+
+```python
+>>> func(2)
+3
+1
+>>> func(2) * 10
+3
+10
+```
 
 ## Working with `True` and `False` values
 
