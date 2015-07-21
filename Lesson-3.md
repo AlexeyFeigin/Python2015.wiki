@@ -228,3 +228,4 @@ False
     * Skip 7.2.2. "Saving structured data with json" and stop
 * Coding Bat `sleep_in` problem: trace on paper with 4 possible input combinations.
 * Do at least the introductory Coding Bat problems. If you are stuck, try to think how to best express exactly where you are stuck, what you are stuck with and what you think it will look like when you understand the solution (the 'missing piece'). http://codingbat.com/python
+    * You can skip Logic-2 if you find it too hard.
