@@ -1,29 +1,25 @@
-Notes
+**Notes**
 
-Coding Bat Problem - Warmup-1 > makes 10
+**Coding Bat Problem - Warmup-1 > makes 10**
 
-My Solution:
+_My Solution:_
 
-def makes10(a, b):
+> def makes10(a, b):
 
-  If a = 10:
-    return True
-    
-  If b = 10:
-    return True
-    
-  If (a + b) = 10:
-    return True
-    
-  Else:
-    return False
-
-
+>   If a = 10:
+>     return True
+>     
+>   If b = 10:
+>     return True
+>     
+>   If (a + b) = 10:
+>     return True
+>     
+>   Else:
+>     return False
 
 
+_Solution:_
 
-
-Solution:
-
-def makes10(a, b):
-  return (a == 10 or b == 10 or a+b == 10)
+> def makes10(a, b):
+>   return (a == 10 or b == 10 or a+b == 10)
