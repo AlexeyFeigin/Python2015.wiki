@@ -139,16 +139,16 @@ Commodity formatting task:
 
    <table>
      <tr>
-       <td>Firm ID</td> <td>Gold Rank</td> <td>Silver Rank</td> <td>Copper Rank</td> <td>...</td>
+       <td>Firm ID</td> <td>Gold Rank</td> <td>Silver Rank</td> <td>Copper Rank</td> <td>Nickel Rank</td> <td>...</td>
      </tr>
      <tr>
-       <td>...</td> <td>...</td> <td>...</td> <td>...</td> <td>...</td>
+       <td>...</td> <td>...</td> <td>...</td> <td>...</td> <td>...</td> <td>...</td>
      </tr>
      <tr>
-       <td>firm1</td> <td>5</td> <td></td> <td>1</td> <td>...</td>
+       <td>firm1</td> <td>5</td> <td></td> <td>1</td> <td>3</td> <td>...</td>
      </tr>
      <tr>
-       <td>...</td> <td>...</td> <td>...</td> <td>...</td> <td>...</td>
+       <td>...</td> <td>...</td> <td>...</td> <td>...</td> <td>...</td> <td>...</td>
      </tr>
    </table> 
 
