@@ -4,9 +4,9 @@ Given 2 int values, return True if one is negative and one is positive. Except i
 
 Can you explain why code (2) works but code (1) does not?
 
-Hint: Consider the difference between ```python None``` and ```python False```.
+Hint: Consider the difference between ```None``` and ```False```.
 
-Is your code missing an ```python elif``` condition? Try writing out **all** possible combinations.
+Is your code missing an ```elif``` condition? Try writing out **all** possible combinations.
 
 Code (1)
 
