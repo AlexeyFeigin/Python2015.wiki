@@ -33,3 +33,5 @@ When there is a mix of `int`s and `float`s, Python converts the `int` to a `floa
 0.5
 >>> 
 ```
+
+The above is described (very compactly) in section 3.1.1 of the tutorial.
