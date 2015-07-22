@@ -24,7 +24,7 @@ Using file objects for reading text files, one line at a time.
 ```python
 fr = open('test.txt', 'r')
 for line in fr:
-    print line
+    print line,
 ```
 
 ```python
