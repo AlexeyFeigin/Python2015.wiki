@@ -154,7 +154,6 @@ fw.close()
   ```
 
 * Do all the '1' Coding Bat problems. If you are stuck, try to think how to best express exactly where you are stuck, what you are stuck with and what you think it will look like when you understand the solution (the 'missing piece'). After a while, skip it. Occasionally keep coming back to problems you've skipped (including Fibonacci). Keep skimming tutorial Chapters 3 and 4 and the wiki, to make sure you haven't forgotten something useful. http://codingbat.com/python
-    * Keep going back and skimming the tutorial (3 to 4.5) if you're stuck.
 
 * Play around with reading/writing text files.
 
