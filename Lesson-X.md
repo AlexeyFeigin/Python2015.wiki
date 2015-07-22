@@ -1,3 +1,14 @@
+## CRD
+
+Inspecting the CRD.
+
+### Unzipping files
+
+```python
+import gzip
+...
+```
+
 
 ## SageMath
 
