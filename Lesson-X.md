@@ -55,7 +55,7 @@ Type the following commands:
 ```
 sage -sh
 pip install --upgrade pip
-pip install pandas statsmodels
+pip install pandas statsmodels pytest
 exit
 ```
 
