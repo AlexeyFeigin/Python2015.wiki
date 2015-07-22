@@ -46,7 +46,7 @@ Quitting the virtual machine (Save state)
 
 Run the SageMath virtual machine and open a terminal.
 
-Type the following commands:
+Make sure you are connected to the internet and type the following commands:
 
 ```
 sage -sh
