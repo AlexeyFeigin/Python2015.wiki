@@ -65,7 +65,9 @@ Press RightCtrl+F7.
 
 #### Set up an account
 
-Go to settings
+Go to Settings -> Manage Users -> Add User.
+
+Follow the prompts.
 
 ### Normal usage
 
