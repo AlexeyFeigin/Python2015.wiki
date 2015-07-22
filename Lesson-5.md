@@ -103,7 +103,7 @@ fw.close()
 
 ### CSV files
 
-Comma separated values (CSV) file format. CSV files are human-readable, but are technically binary files.
+Comma separated values (CSV) file format. CSV files are human-readable, but are technically binary files. CSV file can be opened in Excel (and other spreadsheet software). Many (all?) stats programs can read CSV files.
 
 `import csv`
 * Makes the `csv` module available.
