@@ -76,7 +76,26 @@ my_directory/my_file
 
 Soon, you'll be running Python inside a Linux virtual machine.
 
-### CSV
+### Text files
+
+```python
+#fr = open('test.txt')
+fr = open('test.txt', 'r')
+test_lines = []
+for line in fr:
+    print line,
+    test_lines.append(line)
+
+print test_lines
+
+fw = open('out.txt', 'w')
+fw.write('Output\n')
+for line in test_lines:
+    fw.write(line)
+fw.close()
+```
+
+### CSV files
 
 Comma separated values (CSV) file format.
 
@@ -87,6 +106,22 @@ Comma separated values (CSV) file format.
 `csv.writer`
 
 `csv.writer.writerow`
+
+```python
+import csv
+
+fr = open('commodities.csv', 'rb')
+reader = csv.reader(fr)
+lines  = []
+for line in reader:
+    lines.append(line)
+
+fw = open('commodities1.csv', 'wb')
+writer = csv.writer(fw)
+for line in lines:
+    writer.writerow(line + ['new column content!'])
+fw.close()
+```
 
 ### File comparison program
 
