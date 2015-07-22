@@ -34,6 +34,7 @@ fr.close()
 Carriage returns
 
 * `'\n'`
+* To print string `s` without interpreting special characters, like `\n`, use `print repr(s)`.
 
 Using file objects for writing text files, one line at a time.
 
@@ -75,6 +76,7 @@ my_directory/my_file
 ```
 
 Soon, you'll be running Python inside a Linux virtual machine.
+
 
 ### Text files
 
