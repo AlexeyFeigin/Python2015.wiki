@@ -98,3 +98,7 @@ Write a program that compares if two  files have the same contents.
 ## Commodities formatting task
 
 Do the [[commodities formatting task]].
+
+## Homework
+
+* [[Commodities formatting task]].
