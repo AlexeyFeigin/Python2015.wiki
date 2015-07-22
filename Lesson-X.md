@@ -74,7 +74,7 @@ Mac/Linux:
 my_directory/my_file
 ```
 
-This is important because you'll soon be running Python inside a Linux virtual.
+Soon, you'll be running Python inside a Linux virtual machine.
 
 ### CSV
 
