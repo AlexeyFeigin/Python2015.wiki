@@ -16,9 +16,9 @@ Reading and writing files
         * `'rb'` open binary file for reading
         * `'w'` open text file for writing
         * `'wb'` open binary file for writing
-    * If you do not specify a mode, `'r'` is assumed.
     * Example: `open('test.txt', 'r')`
       (Open the text file 'test.txt' for reading, located in the current working directory.)
+    * If you do not specify a mode, `'r'` is assumed.
 
 Using file objects for reading text files, one line at a time.
 
