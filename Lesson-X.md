@@ -68,7 +68,7 @@ Type the following commands:
 ```
 sage -sh
 pip install --upgrade pip
-pip install pandas
+pip install pandas statsmodels patsy
 exit
 ```
 
