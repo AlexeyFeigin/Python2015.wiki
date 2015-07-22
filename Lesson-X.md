@@ -21,50 +21,6 @@ SageMath virtual machine
 
 ### First time (setting up)
 
-#### Change password
-
-Press RightCtrl+F1.
-
-You should see a black terminal.
-
-Login with the username `root`, password `sage`.
-
-Change the passwords:
-
-`passwd root`
-
-(Follow the prompts.)
-
-`passwd sage`
-
-(Follow the prompts.)
-
-```
-su sage
-cd
-```
-
-#### Install pandas
-
-Make sure you are connected to the internet and type the following commands:
-
-```
-sage -sh
-pip install --upgrade pip
-pip install pandas
-exit
-```
-
-#### Get out of the terminal
-
-```
-exit
-```
-
-Press RightCtrl+F7.
-
-#### Set up an account
-
 Go to Settings -> Manage Users -> Add User.
 
 Follow the prompts.
@@ -77,6 +33,7 @@ Run SageMath notebook
 2. Go out of the virtual machine
 3. Open browser and go to<br>
    localhost:8000
+3. Login
 4. Create a new notebook (or open an old one)
 5. Change 'sage' to 'python' (**important!**)
 
@@ -93,6 +50,33 @@ Getting data into the virtual machine
 Quitting the virtual machine (Send shutdown signal)
 
 ## Pandas
+
+#### Install pandas
+
+Make sure you are connected to the Internet.
+
+Load the SageMath virtual machine (and keep it in focus).
+
+Press RightCtrl+F1.
+
+You should see a black terminal.
+
+Login with the username `sage`, password `sage`.
+
+Type the following commands:
+
+```
+sage -sh
+pip install --upgrade pip
+pip install pandas
+exit
+```
+
+```
+exit
+```
+
+Press RightCtrl+F7 to get back to the graphical interface.
 
 ### Using Pandas
 
