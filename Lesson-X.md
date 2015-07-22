@@ -74,7 +74,7 @@ import pandas as pd
 Check the version
 
 ```python
-print pd.__version___
+print pd.__version__
 ```
 
 Should be 16.2. That means that when you look up documentation for pandas online, make sure you are looking at version 16.2.
