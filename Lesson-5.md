@@ -113,7 +113,7 @@ Comma separated values (CSV) file format. CSV files are human-readable, but are 
 
 `csv.writer.writerow`
 
-Go to the [[commodity formatting task]] page and copy the contents of the CSV file there into a file on your machine called `commodities.csv`.
+Go to the [[commodities formatting task]] page and copy the contents of the CSV file there into a file on your machine called `commodities.csv`.
 
 ```python
 import csv
