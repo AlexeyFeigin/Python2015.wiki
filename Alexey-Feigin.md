@@ -6,9 +6,13 @@ Todo
 
 ---
 
-testing
+dictionary problem set
+
+matching task
 
 basic style
+
+testing
 
 http://wiki.sagemath.org/SageAppliance
 
