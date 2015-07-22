@@ -106,14 +106,32 @@ fw.close()
 Comma separated values (CSV) file format. CSV files are human-readable, but are technically binary files.
 
 `import csv`
+* Makes the `csv` module available.
 
-`csv.reader`
+`csv.reader` function
+* Take a file object argument. Returns a CSV reader object. You can iterate over it (using `for`) to get the rows of the file.
 
 `csv.writer`
-
-`csv.writer.writerow`
+* Takes a file object argument. Returns a CSV writer object.
+* The CSV writer object will have a `writerow` method, that takes a list and writes it as a row into the CSV file.
 
 Go to the [[commodities formatting task]] page and copy the contents of the CSV file there into a file on your machine called `commodities.csv`.
+
+```python
+import csv
+
+fr = open('commodities.csv', 'rb')
+reader = csv.reader(fr)
+lines  = []
+for line in reader:
+    lines.append(line)
+
+fw = open('commodities1.csv', 'wb')
+writer = csv.writer(fw)
+for line in lines:
+    writer.writerow(line + ['new column content!'])
+fw.close()
+```
 
 ```python
 import csv
