@@ -157,7 +157,7 @@ fw.close()
 
 * Play around with reading/writing text files.
 
-* Write a program that compares if two files have the same contents.
+* Write a program that compares if two text files have the same contents.
 
 * Write a program that compares if two CSV files have the same contents.
 
