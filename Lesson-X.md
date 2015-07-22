@@ -4,13 +4,9 @@ Modules
 * `import` keyword
 * `os` module
 
-Working directory
-
-* `os.getcwd()`
-* `os.chdir()`
-
 Paths
 
+* Absolute and relative paths
 * Forward slash `/`; backslash `\`
 * Don't forget how the string backslash escapes work, which you learned in Chapter 3!
 
