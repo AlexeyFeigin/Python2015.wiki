@@ -6,7 +6,8 @@ Inspecting the CRD.
 
 ```python
 import gzip
-...
+
+gzip.open(filename)
 ```
 
 
