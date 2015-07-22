@@ -81,13 +81,13 @@ Press RightCtrl+F7 to get back to the graphical interface.
 ### Using Pandas
 
 ```python
-import pandas
+import pandas as pd
 ```
 
 Check the version
 
 ```python
-print pandas.__version___
+print pd.__version___
 ```
 
 Should be 16.2. That means that when you look up documentation for pandas online, make sure you are looking at version 16.2.
