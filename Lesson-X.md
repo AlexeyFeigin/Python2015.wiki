@@ -38,7 +38,7 @@ Quitting the virtual machine (Send shutdown signal)
 
 ## Pandas
 
-#### Install pandas
+#### Install extra libraries
 
 Make sure you are connected to the Internet.
 
