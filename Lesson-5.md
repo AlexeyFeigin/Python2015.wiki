@@ -124,13 +124,8 @@ fr = open('commodities.csv', 'rb')
 reader = csv.reader(fr)
 lines  = []
 for line in reader:
-    lines.append(line)
-
-fw = open('commodities1.csv', 'wb')
-writer = csv.writer(fw)
-for line in lines:
-    writer.writerow(line + ['new column content!'])
-fw.close()
+    # Each line is a list of strings
+    print line
 ```
 
 ```python
