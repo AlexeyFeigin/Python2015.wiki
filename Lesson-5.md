@@ -109,7 +109,7 @@ Comma separated values (CSV) file format. CSV files are human-readable, but are 
 * Makes the `csv` module available.
 
 `csv.reader` function
-* Take a file object argument. Returns a CSV reader object. You can iterate over it (using `for`) to get the rows of the file.
+* Takes a file object argument. Returns a CSV reader object. You can iterate over it (using `for`) to get the rows of the file.
 
 `csv.writer`
 * Takes a file object argument. Returns a CSV writer object.
