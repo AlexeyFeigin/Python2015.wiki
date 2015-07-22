@@ -157,10 +157,15 @@ fw.close()
     * Keep going back and skimming the tutorial (3 to 4.5) if you're stuck.
 
 * Play around with reading/writing text files.
+
 * Write a program that compares if two files have the same contents.
+
 * Write a program that compares if two CSV files have the same contents.
+
 * [[Commodities formatting task]].
     * This is possible without Chapter 5, but you might find things in Chapter 5 that make the solution easier.
+
 * Tutorial Chapter 5
+
 * Tutorial Chapter 7
     * Skip 7.2.2. "Saving structured data with json" and stop
