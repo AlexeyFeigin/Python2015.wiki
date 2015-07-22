@@ -2,7 +2,7 @@
 
 Modules
 * `import` keyword
-* `os` module
+* `os.path` module
 
 Paths
 
