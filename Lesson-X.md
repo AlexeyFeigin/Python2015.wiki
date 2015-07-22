@@ -1,16 +1,3 @@
-## CRD
-
-Inspecting the CRD.
-
-### Unzipping files
-
-```python
-import gzip
-
-gzip.open(filename)
-```
-
-
 ## SageMath
 
 Python library ecosystem
@@ -91,6 +78,18 @@ print pd.__version___
 ```
 
 Should be 16.2. That means that when you look up documentation for pandas online, make sure you are looking at version 16.2.
+
+## CRD
+
+Inspecting the CRD.
+
+### Unzipping files
+
+```python
+import gzip
+
+gzip.open(filename)
+```
 
 ## Homework
 
