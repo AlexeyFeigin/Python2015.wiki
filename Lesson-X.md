@@ -41,6 +41,8 @@ Quitting the virtual machine (Save state)
 
 ## Pandas
 
+Installing pandas into SageMath.
+
 ```python
 import pandas
 ```
