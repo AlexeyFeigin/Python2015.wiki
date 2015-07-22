@@ -64,13 +64,13 @@ The output will be different on Windows and Mac/Linux.
 
 Windows:
 
-```python
+```
 my_directory\my_file
 ```
 
-Mac/Linux
+Mac/Linux:
 
-```python
+```
 my_directory/my_file
 ```
 
