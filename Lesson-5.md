@@ -84,6 +84,17 @@ Soon, you'll be running Python inside a Linux virtual machine.
 
 ### Text files
 
+To see the strings of each line in a file:
+
+```python
+fr = open('test.txt', 'r')
+
+for line in fr:
+    print repr(line)
+```
+
+Printing a file and copying it into another file:
+
 ```python
 #fr = open('test.txt')
 fr = open('test.txt', 'r')
