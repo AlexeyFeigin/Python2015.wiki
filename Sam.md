@@ -31,3 +31,16 @@ def pos_neg(a, b, negative):
   else:
     return ((a < 0 and b > 0) or (a > 0 and b < 0))
 ```
+
+
+## CodingBat List-1: sum3
+
+Given an array of ints length 3, return the sum of all the elements.
+
+```Python
+def sum3(nums):
+  if len(nums) == 3:
+    return nums[0] + nums[1] + nums[2]
+```
+
+This code gives the correct answer, but is there a way to create a loop that returns the sum of an array of ints of length n?
