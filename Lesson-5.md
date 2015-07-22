@@ -144,17 +144,9 @@ for line in lines:
 fw.close()
 ```
 
-### File comparison program
-
-
-
-Write a program that compares if two  files have the same contents.
-
-
-## Commodities formatting task
-
-Do the [[commodities formatting task]].
-
 ## Homework
 
+* Play around with reading/writing text files.
+* Write a program that compares if two files have the same contents.
+* Write a program that compares if two CSV files have the same contents.
 * [[Commodities formatting task]].
