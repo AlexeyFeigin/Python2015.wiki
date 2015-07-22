@@ -36,7 +36,9 @@ Carriage returns
 * `'\n'`
 * To print string `s` without interpreting special characters, like `\n`, use
   
-  `print repr(s)`
+  ```python
+  print repr(s)
+  ```
 
 Using file objects for writing text files, one line at a time.
 
