@@ -34,7 +34,9 @@ fr.close()
 Carriage returns
 
 * `'\n'`
-* To print string `s` without interpreting special characters, like `\n`, use `print repr(s)`.
+* To print string `s` without interpreting special characters, like `\n`, use
+  
+  `print repr(s)`
 
 Using file objects for writing text files, one line at a time.
 
