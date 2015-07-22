@@ -91,6 +91,22 @@ import gzip
 gzip.open(filename)
 ```
 
+## Regression
+
+Example:
+
+```python
+>>> import statsmodels.formula.api as sm
+>>> df = pd.DataFrame({"A": [10,20,30,40,50], "B": [20, 30, 10, 40, 50], "C": [32, 234, 23, 23, 42523]})
+>>> result = sm.ols(formula="A ~ B + C", data=df).fit()
+>>> print result.params
+Intercept    14.952480
+B             0.401182
+C             0.000352
+dtype: float64
+>>> print result.summary()
+```
+
 ## Homework
 
 * Get comfortable with using the browser Notebook interface to the SageMath virtual machine.
