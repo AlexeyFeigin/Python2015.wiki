@@ -21,15 +21,28 @@ SageMath virtual machine
 
 ### First time (setting up)
 
+#### Change password
+
 Press RightCtrl+F1.
 
 You should see a black terminal.
 
-Login with the username `sage`, password `sage`.
+Login with the username `root`, password `sage`.
 
-Change the password, with the command
+Change the passwords:
 
-`passwd`
+`passwd root`
+
+(Follow the prompts.)
+
+`passwd sage`
+
+(Follow the prompts.)
+
+```
+su sage
+cd
+```
 
 #### Install pandas
 
@@ -41,6 +54,18 @@ pip install --upgrade pip
 pip install pandas
 exit
 ```
+
+#### Get out of the terminal
+
+```
+exit
+```
+
+Press RightCtrl+F7.
+
+#### Set up an account
+
+Go to settings
 
 ### Normal usage
 
