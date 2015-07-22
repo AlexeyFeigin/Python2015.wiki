@@ -128,6 +128,17 @@ Getting data into the virtual machine
 
 Quitting the virtual machine (Save state)
 
+## Pandas
+
+```python
+import pandas
+```
+
+Check the version
+
+```python
+...
+```
 
 ## Homework
 
