@@ -1,9 +1,5 @@
 ## Paths and files
 
-Modules
-* `import` keyword
-* `os.path` module
-
 Paths
 
 * Absolute and relative paths
