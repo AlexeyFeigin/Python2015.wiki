@@ -38,7 +38,7 @@ Use SageMath notebook
 
 Getting data into the virtual machine
 
-Quitting the virtual machine (Save state)
+Quitting the virtual machine (Send shutdown signal)
 
 ## Pandas
 
