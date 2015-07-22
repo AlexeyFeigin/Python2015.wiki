@@ -24,7 +24,7 @@ Run SageMath notebook
 1. Run Sage virtual machine
 2. Go out of the virtual machine
 3. Open browser and go to<br>
-   localhost:8080
+   localhost:8000
 4. Create a new notebook (or open an old one)
 5. Change 'sage' to 'python' (**important!**)
 
