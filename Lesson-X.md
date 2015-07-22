@@ -1,9 +1,5 @@
 ## Paths and files
 
-Modules
-* `import` keyword
-* `os.path` module
-
 Paths
 
 * Absolute and relative paths
@@ -49,6 +45,36 @@ fw.close()
 ```
 
 Don't forget to close files open for writing. When the Python interpreter exists, it will close all open files. However, it is good practice to close the files when you are done with them. The content is not guaranteed to be written into the file until you close it (or do other special things to it, beyond the scope of this course).
+
+Modules
+* `import` keyword
+* `os.path` module
+* `os.path.join` function
+
+```python
+import os.path
+
+my_dir  = 'my_directory'
+my_file = 'my_file'
+
+print os.path.join(my_dir, my_file)
+```
+
+The output will be different on Windows and Mac/Linux.
+
+Windows:
+
+```python
+my_directory\my_file
+```
+
+Mac/Linux
+
+```python
+my_directory/my_file
+```
+
+This is important because you'll soon be running Python inside a Linux virtual.
 
 ### CSV
 
