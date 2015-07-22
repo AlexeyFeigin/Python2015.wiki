@@ -41,7 +41,20 @@ Quitting the virtual machine (Save state)
 
 ## Pandas
 
-Installing pandas into SageMath.
+### Installing pandas into SageMath
+
+Run the SageMath virtual machine and open a terminal.
+
+Type the following commands:
+
+```
+sage -sh
+pip install --upgrade pip
+pip install pandas
+exit
+```
+
+### Using Pandas
 
 ```python
 import pandas
@@ -50,8 +63,10 @@ import pandas
 Check the version
 
 ```python
-...
+print pandas.__version___
 ```
+
+Should be 16.2. That means that when you look up documentation for pandas online, make sure you are looking at version 16.2.
 
 ## Homework
 
