@@ -40,6 +40,8 @@ pip install pandas statsmodels pytest
 exit
 ```
 
+Look at the output of each command. Make sure there are no error messages (or at least that they don't look too severe!).
+
 ```
 exit
 ```
