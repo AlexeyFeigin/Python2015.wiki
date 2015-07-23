@@ -34,6 +34,12 @@ sys.path.append(WD)
 import source_file
 ```
 
+If you want to import all the functions and variables from the Python source file called `my_source_file.py` into the current interpreter session, worksheet or source file:
+
+```python
+from my_source_file import *
+```
+
 
 ## Testing
 
