@@ -13,6 +13,8 @@ testing
 
 Hannah's task
 
+basic style
+
 pandas 10 mins
 
 pandas merging
@@ -22,8 +24,6 @@ pandas grouping
 complex SQL problems
 
 Andrew's task
-
-basic style
 
 collections.defaultdict
 
