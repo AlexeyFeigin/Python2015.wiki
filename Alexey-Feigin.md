@@ -1,4 +1,5 @@
-Hours: 32.5
+Hours: 32.5 (lodged)
+Hours: 0.25
 
 Todo
 
@@ -8,13 +9,17 @@ Todo
 
 dictionary problem set
 
+testing
+
+pandas 10 mins
+
+pandas merging
+
 Hannah's task
 
 Andrew's task
 
 basic style
-
-testing
 
 collections.defaultdict
 
