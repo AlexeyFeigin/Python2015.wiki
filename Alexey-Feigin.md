@@ -15,6 +15,8 @@ pandas 10 mins
 
 pandas merging
 
+complex SQL problems
+
 Hannah's task
 
 Andrew's task
