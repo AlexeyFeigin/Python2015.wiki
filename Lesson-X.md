@@ -52,7 +52,7 @@ MY_DIR = '/media/sf_shared-folder-name/path/to/stuff/'
 
 # Argument is a list of strings, containing options and
 # paths to Python files containing test functions.
-# '--color=no' is an option; don't worry about it.
+# '--color=no' is an option. You don't need to understand it; treat as magic.
 pytest.main(['--color=no', MY_DIR + 'source_file.py'])
 ```
 
