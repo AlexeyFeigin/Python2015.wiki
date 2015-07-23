@@ -16,6 +16,14 @@ Should be 16.2. That means that when you look up documentation for pandas online
 
 `DIR`
 
+Shared folders from the perspective of the virtual machine
+
+```python
+import os
+
+os.listdir('/media')
+```
+
 ## CRD
 
 Inspecting the CRD.
