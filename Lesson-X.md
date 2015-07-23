@@ -27,7 +27,7 @@ Importing Python files into a worksheet. To import `source_file.py`:
 ```python
 import sys
 
-MY_DIR = '/media/sf_shared-folder-name/path/to/stuff'
+MY_DIR = '/media/sf_shared-folder-name/path/to/stuff/'
 
 sys.path.append(MY_DIR)
 
@@ -48,7 +48,7 @@ from source_file import *
 ```python
 import pytest
 
-MY_DIR = '/media/sf_shared-folder-name/path/to/stuff'
+MY_DIR = '/media/sf_shared-folder-name/path/to/stuff/'
 
 # Argument is list of paths to Python files containing test functions.
 pytest.main([MY_DIR + 'source.py'])
