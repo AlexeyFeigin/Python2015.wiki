@@ -1,4 +1,4 @@
-After 1 hours, we are still doing Coding Bat 1.
+After 1 hour, we are still doing Coding Bat 1.
 
 ## SageMath
 
