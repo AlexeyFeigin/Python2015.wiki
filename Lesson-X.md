@@ -27,12 +27,14 @@ Importing Python files into a worksheet. To import `source_file.py`:
 ```python
 import sys
 
-WD = '/media/sf_shared-folder-name/path/to/stuff'
+MY_DIR = '/media/sf_shared-folder-name/path/to/stuff'
 
-sys.path.append(WD)
+sys.path.append(MY_DIR)
 
 import source_file
 ```
+
+Let's keep the convention of `MY_DIR` as the variable name for your starting directory, for the purposes of this course.
 
 If you want to import all the functions and variables from `source_file.py` into the current interpreter session, worksheet or source file:
 
