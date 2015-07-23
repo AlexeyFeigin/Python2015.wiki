@@ -29,6 +29,7 @@ import pytest
 
 WD = '/media/sf_shared-folder-name/path/to/stuff'
 
+# Argument is list of paths to Python files containing test functions.
 pytest.main([WD + 'source.py'])
 ```
 
