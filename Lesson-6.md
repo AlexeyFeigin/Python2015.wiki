@@ -8,6 +8,8 @@ Vitual machines
 
 SageMath virtual machine
 
+![](http://i.imgur.com/UADTxBE.jpg)
+
 ### Setting up
 
 #### Import the Sage-6.7.ova file into Virtual Box
@@ -54,6 +56,18 @@ Go to Settings -> Manage Users -> Add User.
 
 Follow the prompts.
 
+#### Creating a shared folder
+
+Go to Machine -> Settings -> Shared folders.
+
+Click on the plus icon on the right.
+
+Select Other...
+
+Select a folder. Select Auto-mount, Make permanent. Click OK.
+
+This folder will now be shared between the SageMath virtual machine and your machine.
+
 ### Normal usage
 
 Run SageMath notebook
@@ -73,8 +87,6 @@ Use SageMath notebook
     * If you go back and re-evaluate cells above then the output of cells below may become stale. So try to work sequentially, and if needed, re-evaluate the whole worksheet (Actions -> Restart; Actions -> Evaluate All).
 * Shift+Enter evaluates a cell and goes to the next
 * Click on the left of the output to expand/collapse output
-
-Getting data into the virtual machine
 
 Quitting the virtual machine (Send shutdown signal)
 
