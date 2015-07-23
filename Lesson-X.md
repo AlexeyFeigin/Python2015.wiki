@@ -123,10 +123,10 @@ strong multicollinearity or other numerical problems.
 
 * Get comfortable with using the browser Notebook interface to the SageMath virtual machine.
 
-* Fred likes strawberry ice cream.
-  Sarah likes chocolate ice cream.
-  Jack likes vanilla ice cream.
-  Christine likes coconut ice cream.
-  Veronica likes mint ice cream.
+* Fred likes strawberry ice cream.<br>
+  Sarah likes chocolate ice cream.<br>
+  Jack likes vanilla ice cream.<br>
+  Christine likes coconut ice cream.<br>
+  Veronica likes mint ice cream.<br>
 
   Write a function called `favourite_ice_cream` that takes a string containing one of the above names and returns that person's favourite ice cream flavour.
