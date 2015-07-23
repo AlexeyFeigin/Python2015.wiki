@@ -8,6 +8,11 @@ Vitual machines
 
 SageMath virtual machine
 
+Import the Sage-6.7.ova file into Virtual Box:
+
+* Open the file. It should say Import Appliance 
+* 
+
 ### First time (setting up)
 
 Go to Settings -> Manage Users -> Add User.
