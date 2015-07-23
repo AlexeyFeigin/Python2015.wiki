@@ -78,3 +78,17 @@ Getting data into the virtual machine
 
 Quitting the virtual machine (Send shutdown signal)
 
+
+## Homework
+
+* Write a function called `concat` that takes a list of strings and returns all the strings in the list concatenated into one string.
+
+  `concat(['a', 'b', 'cd']) -> 'abcd'`
+  `concat(['Hello']) -> 'hello'`
+  `concat([]) -> ''`
+
+* Write a function called `concat_comma` that takes a list of strings and returns a string of all the strings in the list concatenated into one string and connected by a comma.
+
+  `concat_comma(['a', 'b', 'cd']) -> 'a,b,cd'`
+  `concat_comma(['Hello']) -> 'hello'`
+  `concat_comma([]) -> ''`
