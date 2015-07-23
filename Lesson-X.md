@@ -14,9 +14,7 @@ Should be 16.2. That means that when you look up documentation for pandas online
 
 ## Sage Notebook
 
-`DIR`
-
-Shared folders from the perspective of the virtual machine
+Shared folders from the perspective of the virtual machine:
 
 ```python
 import os
