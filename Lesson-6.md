@@ -85,14 +85,14 @@ Quitting the virtual machine (Send shutdown signal)
 
   ```
   concat(['a', 'b', 'cd']) -> 'abcd'
-  concat(['Hello']) -> 'hello'
-  concat([]) -> ''
+  concat(['Hello'])        -> 'hello'
+  concat([])               -> ''
   ```
 
 * Write a function called `concat_comma` that takes a list of strings and returns a string of all the strings in the list concatenated into one string and connected by a comma.
 
   ```
   concat_comma(['a', 'b', 'cd']) -> 'a,b,cd'
-  concat_comma(['Hello']) -> 'hello'
-  concat_comma([]) -> ''
+  concat_comma(['Hello'])        -> 'hello'
+  concat_comma([])               -> ''
   ```
