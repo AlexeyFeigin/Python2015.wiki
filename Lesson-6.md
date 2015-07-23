@@ -127,6 +127,7 @@ Quitting the virtual machine (Send shutdown signal)
 
 * [[Commodities formatting task]].
     * This is possible without Chapter 5, but you might find things in Chapter 5 that make the solution easier.
+    * Coding Bat 2 exercises may help if you get stuck.
 
 * Tutorial Chapter 5
 
