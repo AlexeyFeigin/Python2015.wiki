@@ -81,18 +81,18 @@ Quitting the virtual machine (Send shutdown signal)
 
 ## Homework
 
-* Write a function called `concat` that takes a list of strings and returns all the strings in the list concatenated into one string.
+* Write a function called `str_concat` that takes a list of strings and returns all the strings in the list concatenated into one string.
 
   ```
-  concat(['a', 'b', 'cd']) -> 'abcd'
-  concat(['Hello'])        -> 'hello'
-  concat([])               -> ''
+  str_concat(['a', 'b', 'cd']) -> 'abcd'
+  str_concat(['Hello'])        -> 'hello'
+  str_concat([])               -> ''
   ```
 
-* Write a function called `concat_comma` that takes a list of strings and returns a string of all the strings in the list concatenated into one string and connected by a comma.
+* Write a function called `str_concat_comma` that takes a list of strings and returns a string of all the strings in the list concatenated into one string and connected by a comma.
 
   ```
-  concat_comma(['a', 'b', 'cd']) -> 'a,b,cd'
-  concat_comma(['Hello'])        -> 'hello'
-  concat_comma([])               -> ''
+  str_concat_comma(['a', 'b', 'cd']) -> 'a,b,cd'
+  str_concat_comma(['Hello'])        -> 'hello'
+  str_concat_comma([])               -> ''
   ```
