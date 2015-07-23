@@ -5,6 +5,8 @@ This lesson took 3 hours.
 Paths
 
 * Absolute and relative paths
+    * If you are going to use a relative path make sure you know where your working directory is. For example, if you are going to refer to a file just by the file name, make sure you initially run your code from a source file in the same directory as the file you want to open.
+    * If you are working in the Sage Notebook, always use absolute paths.
 * Forward slash `/`; backslash `\`
 * Don't forget how the string backslash escapes work, which you learned in Chapter 3!
 
