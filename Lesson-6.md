@@ -13,7 +13,34 @@ Import the Sage-6.7.ova file into Virtual Box:
 * Open the file. It should say Import Appliance 
 * 
 
-### First time (setting up)
+#### Install extra libraries
+
+Make sure you are connected to the Internet.
+
+Load the SageMath virtual machine (and keep it in focus).
+
+Press RightCtrl+F1.
+
+You should see a black terminal.
+
+Login with the username `sage`, password `sage`.
+
+Type the following commands:
+
+```
+sage -sh
+pip install --upgrade pip
+pip install pandas statsmodels pytest
+exit
+```
+
+```
+exit
+```
+
+Press RightCtrl+F7 to get back to the graphical interface.
+
+### Set up an account
 
 Go to Settings -> Manage Users -> Add User.
 
