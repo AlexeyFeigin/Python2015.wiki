@@ -1,3 +1,5 @@
+This lesson took 3 hours.
+
 ## Paths and files
 
 Paths
