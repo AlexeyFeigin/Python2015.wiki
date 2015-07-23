@@ -8,16 +8,22 @@ Vitual machines
 
 SageMath virtual machine
 
-Import the Sage-6.7.ova file into Virtual Box:
+### Setting up
 
-* Open the file. It should say Import Appliance 
-* 
+#### Import the Sage-6.7.ova file into Virtual Box
+
+* Open the file. It should say 'Import Appliance' near the top.
+* Click Import. Wait for it to complete.
+
+#### Run the SageMath virtual machine
+
+In your Virtual Box window, you should now see something called Sage on the left hand side. Click on it to select, then click Start button at the top. Wait for it to load. At the end you should see a window with a white background.
+
+You will need to do this every time you run the virtual machine.
 
 #### Install extra libraries
 
 Make sure you are connected to the Internet.
-
-Load the SageMath virtual machine (and keep it in focus).
 
 Press RightCtrl+F1.
 
@@ -40,7 +46,7 @@ exit
 
 Press RightCtrl+F7 to get back to the graphical interface.
 
-### Set up an account
+#### Set up an account
 
 Go to Settings -> Manage Users -> Add User.
 
