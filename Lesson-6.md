@@ -93,7 +93,15 @@ Quitting the virtual machine (Send shutdown signal)
 
 ## Homework
 
-* Write a function called `str_concat` that takes a list of strings and returns all the strings in the list concatenated into one string.
+* Review and add to the wiki
+
+* I want your comma Fibonacci exercise output to be perfect. Number, comma, space, number, comma, space, ... no comma space at the end. E.g.:
+
+  ```
+  1, 1, 2, 3, 5, 8
+  ```
+
+* **New:** Write a function called `str_concat` that takes a list of strings and returns all the strings in the list concatenated into one string.
 
   ```
   str_concat(['a', 'b', 'cd']) -> 'abcd'
@@ -101,10 +109,26 @@ Quitting the virtual machine (Send shutdown signal)
   str_concat([])               -> ''
   ```
 
-* Write a function called `str_concat_comma` that takes a list of strings and returns a string of all the strings in the list concatenated into one string and connected by a comma.
+* **New:** Write a function called `str_concat_comma` that takes a list of strings and returns a string of all the strings in the list concatenated into one string and connected by a comma.
 
   ```
   str_concat_comma(['a', 'b', 'cd']) -> 'a,b,cd'
   str_concat_comma(['Hello'])        -> 'hello'
   str_concat_comma([])               -> ''
   ```
+
+* Do all the '1' Coding Bat problems. If you are stuck, try to think how to best express exactly where you are stuck, what you are stuck with and what you think it will look like when you understand the solution (the 'missing piece'). After a while, skip it. Occasionally keep coming back to problems you've skipped (including Fibonacci). Keep skimming tutorial Chapters 3 and 4 and the wiki, to make sure you haven't forgotten something useful. http://codingbat.com/python
+
+* Play around with reading/writing text files.
+
+* Write a program that compares if two text files have the same contents.
+
+* Write a program that compares if two CSV files have the same contents.
+
+* [[Commodities formatting task]].
+    * This is possible without Chapter 5, but you might find things in Chapter 5 that make the solution easier.
+
+* Tutorial Chapter 5
+
+* Tutorial Chapter 7
+    * Skip 7.2.2. "Saving structured data with json" and stop
