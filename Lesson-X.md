@@ -50,8 +50,10 @@ import pytest
 
 MY_DIR = '/media/sf_shared-folder-name/path/to/stuff/'
 
-# Argument is list of paths to Python files containing test functions.
-pytest.main([MY_DIR + 'source.py'])
+# Argument is a list of strings, containing options and
+# paths to Python files containing test functions.
+# '--color=no' is an option; don't worry about it.
+pytest.main(['--color=no', MY_DIR + 'source_file.py'])
 ```
 
 Restart your worksheet each time you run it. Otherwise, pytest won't scan the source file for updates.
