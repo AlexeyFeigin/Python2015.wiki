@@ -22,6 +22,19 @@ import os
 os.listdir('/media')
 ```
 
+Importing Python files into a worksheet. To import source_file.py:
+
+```python
+import sys
+
+WD = '/media/sf_shared-folder-name/path/to/stuff'
+
+sys.path.append(WD)
+
+import source_file
+```
+
+
 ## Testing
 
 ```python
