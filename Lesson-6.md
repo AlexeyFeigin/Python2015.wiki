@@ -1,5 +1,7 @@
 After 1 hour, we are still doing Coding Bat 1.
 
+This lesson took 3 hours.
+
 ## SageMath
 
 Python library ecosystem
