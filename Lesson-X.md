@@ -45,6 +45,10 @@ from source_file import *
 
 ## Testing
 
+`assert`
+
+Begin test functions with `test_`.
+
 ```python
 import pytest
 
