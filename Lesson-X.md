@@ -54,6 +54,8 @@ MY_DIR = '/media/sf_shared-folder-name/path/to/stuff/'
 pytest.main([MY_DIR + 'source.py'])
 ```
 
+Restart your worksheet each time you run it. Otherwise, pytest won't scan the source file for updates.
+
 ## CRD
 
 Inspecting the CRD.
