@@ -12,6 +12,10 @@ print pd.__version__
 
 Should be 16.2. That means that when you look up documentation for pandas online, make sure you are looking at version 16.2.
 
+## Sage Notebook
+
+`DIR`
+
 ## CRD
 
 Inspecting the CRD.
