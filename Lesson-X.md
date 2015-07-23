@@ -22,6 +22,16 @@ import os
 os.listdir('/media')
 ```
 
+## Testing
+
+```python
+import pytest
+
+WD = '/media/sf_shared-folder-name/path/to/stuff'
+
+pytest.main([WD + 'source.py'])
+```
+
 ## CRD
 
 Inspecting the CRD.
