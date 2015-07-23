@@ -16,6 +16,10 @@ basic style
 
 testing
 
+collections.defaultdict
+
+---
+
 http://wiki.sagemath.org/SageAppliance
 
 ---
