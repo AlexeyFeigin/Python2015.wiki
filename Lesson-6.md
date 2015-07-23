@@ -29,7 +29,7 @@ Make sure you are connected to the Internet. Make sure the virtual machine is in
 
 Press RightCtrl+F1.
 
-(RightCtrl here is the Host Key. The Host Key appears at the bottom right of the virtual machine window. It may be different depending on your machine and OS. It can be changed in the settings.)
+(RightCtrl here is the Host Key. The Host Key appears at the bottom right of the virtual machine window. It may be different depending on your physical (host) machine and OS. It can be changed in the settings.)
 
 You should see a black terminal.
 
