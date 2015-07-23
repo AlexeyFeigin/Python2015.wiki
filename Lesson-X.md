@@ -22,7 +22,7 @@ import os
 os.listdir('/media')
 ```
 
-Importing Python files into a worksheet. To import source_file.py:
+Importing Python files into a worksheet. To import `source_file.py`:
 
 ```python
 import sys
@@ -34,10 +34,10 @@ sys.path.append(WD)
 import source_file
 ```
 
-If you want to import all the functions and variables from the Python source file called `my_source_file.py` into the current interpreter session, worksheet or source file:
+If you want to import all the functions and variables from `source_file.py` into the current interpreter session, worksheet or source file:
 
 ```python
-from my_source_file import *
+from source_file import *
 ```
 
 
