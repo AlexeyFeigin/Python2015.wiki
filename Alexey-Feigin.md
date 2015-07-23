@@ -11,13 +11,15 @@ dictionary problem set
 
 testing
 
+Hannah's task
+
 pandas 10 mins
 
 pandas merging
 
-complex SQL problems
+pandas grouping
 
-Hannah's task
+complex SQL problems
 
 Andrew's task
 
