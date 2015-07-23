@@ -49,6 +49,8 @@ from source_file import *
 
 Begin test functions with `test_`.
 
+Testing using pytest:
+
 ```python
 import pytest
 
