@@ -48,10 +48,10 @@ from source_file import *
 ```python
 import pytest
 
-WD = '/media/sf_shared-folder-name/path/to/stuff'
+MY_DIR = '/media/sf_shared-folder-name/path/to/stuff'
 
 # Argument is list of paths to Python files containing test functions.
-pytest.main([WD + 'source.py'])
+pytest.main([MY_DIR + 'source.py'])
 ```
 
 ## CRD
