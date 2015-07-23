@@ -8,7 +8,7 @@ Todo
 
 ---
 
-dictionary problem set
+dictionary problems
 
 testing
 
@@ -27,6 +27,10 @@ complex SQL problems
 Andrew's task
 
 collections.defaultdict
+
+---
+
+http://openbookproject.net/thinkcs/python/english2e/
 
 ---
 
