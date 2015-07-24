@@ -46,6 +46,6 @@ Mistakes
 
 * Don't show `os.path`. Confusing and too advanced (appears pointless).
 * Don't do all of tutorial Chapter 5 too early.
-* Search for mistake_tag.
+* Search wiki for mistake_tag.
 
 ---
