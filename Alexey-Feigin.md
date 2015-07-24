@@ -47,7 +47,7 @@ http://rp-www.cs.usyd.edu.au/~info1903/lectures.shtml
 Mistakes
 
 * Don't show `os.path`. Confusing and too advanced (appears pointless).
-* Don't do tutorial Chapter 5 too early. Just 5.6 and 5.7.
+* Don't do tutorial Chapter 5 too early. Do 5.3, 5.5 and 5.6 (5.7 and 5.8 are useful too).
 * Search for mistake_tag.
 
 ---
