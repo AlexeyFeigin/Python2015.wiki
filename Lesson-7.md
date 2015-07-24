@@ -14,7 +14,14 @@ True
 False
 >>> 'a' not in ls
 True
-```
+``` 
+
+
+## Dictionaries
+
+The dictionary is a data structure that maps keys to values.
+
+Note that the keys of a dictionary must be immutable objects: strings, ints and tuples are good whereas lists and other dictionaries are bad. The dictionary values do not have this restriction; any object can be a dictionary value.
 
 
 ## Homework
