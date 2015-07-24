@@ -179,7 +179,7 @@ fw.close()
 * [[Commodities formatting task]].
     * This is possible without Chapter 5, but you might find things in Chapter 5 that make the solution easier.
 
-* Tutorial Chapter 5
+* Tutorial Chapter 5<sub><sub><sub>mistake_tag</sub></sub></sub>
 
 * Tutorial Chapter 7
     * Skip 7.2.2. "Saving structured data with json" and stop
