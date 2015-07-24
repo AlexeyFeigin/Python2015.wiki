@@ -54,7 +54,30 @@ In this course everyone installed the same thing at the same time, so we all sho
 
 `assert`
 
-Begin test functions with `test_`.
+File forty_two.py:
+
+```python
+def forty_two():
+    return 42
+
+def forty_three():
+    # Incorrect
+    return 42
+```
+
+File test_forty_two.py:
+
+```python
+import forty_two as ft
+
+def test_forty_two():
+    assert ft.forty_two() == 42
+
+def test_forty_three():
+    assert ft.forty_three() == 43
+```
+
+### pytest
 
 Testing using pytest:
 
@@ -65,15 +88,69 @@ MY_DIR = '/media/sf_shared-folder-name/path/to/stuff/'
 
 # Argument is a list of strings, containing options and
 # paths to Python files containing test functions.
-# '--color=no' is an option. You don't need to understand it; treat as magic.
-pytest.main(['--color=no', MY_DIR + 'source_file.py'])
+# '--color=no' is an option. You don't need to understand it; treat it as magic.
+pytest.main(['--color=no', MY_DIR + 'test_forty_two.py'])
 ```
 
-Restart your worksheet each time you run it. Otherwise, pytest won't scan the source file for updates.
+Pytest will assume all functions beginning with beginning with `test_` are test functions. They should take no arguments.
 
+Restart your worksheet each time you run `pytest.main`, otherwise pytest won't scan the source file for updates.
 
-## Code structure
+### Code structure
 
+Keep the same code structure throughout this course:
+
+'Production' code file (e.g. `source.py`):
+
+```python
+...
+
+def func(...):
+   ...
+
+...
+```
+
+Test code file in the same directory (e.g. `test_source.py`):
+
+```python
+import source as src
+
+...
+
+def src.test_func(...):
+   ...
+
+...
+```
+
+Execute and play with the file in the Sage Note notebook.
+
+First thing in a worksheet.
+
+```python
+import sys
+
+MY_DIR = '/media/sf_shared-folder-name/path/to/stuff/'
+sys.path.append(MY_DIR)
+
+import source_file
+```
+
+Play around with your functions, write speculative code, use the interpreter features, query data, use the help features, etc.. Code you are happy with should go back into the source file (where it be part of your testing framework).
+
+To run all the test in specified test files, use:
+
+```python
+import pytest
+
+MY_DIR = '/media/sf_shared-folder-name/path/to/stuff/'
+
+# Argument is a list of strings, containing options and
+# paths to Python files containing test functions.
+# '--color=no' is an option. You don't need to understand it; treat it as magic.
+pytest.main(['--color=no', MY_DIR + 'test_forty_two.py'])
+```
 
 ## Regression
 
