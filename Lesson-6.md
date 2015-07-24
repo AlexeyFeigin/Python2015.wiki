@@ -127,9 +127,9 @@ Quitting the virtual machine (Send shutdown signal)
 
 * Play around with reading/writing text files.
 
-* Write a program (function) that compares if two text files have the same contents.<sub><sub><sub>update_tag</sub></sub></sub>
+* Write a ~~program~~ function that compares if two text files have the same contents.<sub><sub><sub>mistake_tag</sub></sub></sub>
 
-* Write a program (function) that compares if two CSV files have the same contents.<sub><sub><sub>update_tag</sub></sub></sub>
+* Write a ~~program~~ function that compares if two CSV files have the same contents.<sub><sub><sub>mistake_tag</sub></sub></sub>
 
 * [[Commodities formatting task]].
     * This is possible without Chapter 5, but you might find things in Chapter 5 that make the solution easier.
