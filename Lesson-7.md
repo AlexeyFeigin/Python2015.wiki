@@ -38,7 +38,7 @@ Continuing on with the outstanding homework.
     * This is possible without Chapter 5, but you might find things in Chapter 5 that make the solution easier.
     * [[Coding Bat 2|http://codingbat.com/python]] exercises may help if you get stuck.
 
-* Tutorial Chapter 5.5, 5.6 and 5.7
+* Tutorial Chapter 5.5, 5.6
     * ### New:
       Fred likes strawberry ice cream.<br>
       Sarah likes chocolate ice cream.<br>
