@@ -1,19 +1,3 @@
-## Pandas
-
-```python
-import pandas as pd
-```
-
-Check the version
-
-```python
-print pd.__version__
-```
-
-Should be 16.2. That means that when you look up documentation for pandas online, make sure you are looking at version 16.2.
-
-In this course everyone installed the same thing at the same time, so we all should have version 16.2. But if you install again in a few months or years, the version may change, so be aware.
-
 ## Sage Notebook
 
 Shared folders from the perspective of the virtual machine:
@@ -21,6 +5,7 @@ Shared folders from the perspective of the virtual machine:
 ```python
 import os
 
+# Returns list of directory contents
 os.listdir('/media')
 ```
 
@@ -44,6 +29,26 @@ If you want to import all the functions and variables from `source_file.py` into
 from source_file import *
 ```
 
+## Pandas
+
+Pandas is a data analysis library for Python.
+
+```python
+import pandas as pd
+```
+
+This will only work in the Sage Notebook. The standard interpreter does not include pandas.
+
+Check the version
+
+```python
+print pd.__version__
+```
+
+Should be 16.2. That means that when you look up [[documentation for pandas | http://pandas.pydata.org/pandas-docs/version/0.16.2/]] online, make sure you are looking at version 16.2.
+
+In this course everyone installed the same thing at the same time, so we all should have version 16.2. But if you install again in a few months or years, the version may change, so be aware.
+
 
 ## Testing
 
@@ -66,17 +71,9 @@ pytest.main(['--color=no', MY_DIR + 'source_file.py'])
 
 Restart your worksheet each time you run it. Otherwise, pytest won't scan the source file for updates.
 
-## CRD
 
-Inspecting the CRD.
+## Code structure
 
-### Unzipping files
-
-```python
-import gzip
-
-gzip.open(filename)
-```
 
 ## Regression
 
@@ -120,6 +117,8 @@ Warnings:
 [1] The condition number is large, 5.21e+04. This might indicate that there are
 strong multicollinearity or other numerical problems.
 ```
+
+## [[CRD]]
 
 ## Homework
 
