@@ -9,5 +9,5 @@ This wiki is our collaborative notes.
 * [[Lesson 4]] (Tue 21/7/2015) - `int`s and `float`s
 * [[Lesson 5]] (Wed 22/7/2015) - paths and files, CSV files, `import`, `repr`
 * [[Lesson 6]] (Thu 23/7/2015) - setting up SageMath
-* [[Lesson 7]] (Fri` `24/7/2015) - `in`/`not in`
+* [[Lesson 7]] (Fri** **24/7/2015) - `in`/`not in`
 * Coming soon - Sage Notebook, testing, pandas
