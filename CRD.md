@@ -1,4 +1,4 @@
-## Unzipping files
+### Unzipping files
 
 ```python
 import gzip
