@@ -52,7 +52,7 @@ In this course everyone installed the same thing at the same time, so we all sho
 
 ## Testing
 
-`assert`
+`assert` keyword
 
 File forty_two.py:
 
