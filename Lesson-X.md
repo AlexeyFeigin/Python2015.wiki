@@ -123,6 +123,8 @@ strong multicollinearity or other numerical problems.
 
 * Get comfortable with using the browser Notebook interface to the SageMath virtual machine.
 
+### Chapter 5 / dictionaries
+
 * Fred likes strawberry ice cream.<br>
   Sarah likes chocolate ice cream.<br>
   Jack likes vanilla ice cream.<br>
