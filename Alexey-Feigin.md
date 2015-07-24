@@ -8,8 +8,6 @@ Todo
 
 ---
 
-using Sage Notebook
-
 testing
 
 uploading
