@@ -247,7 +247,7 @@ False
 1, 1, 2, 3, 5, 8
 ```
 * Tutorial Chapter 4 up to and including 4.5.
-* Tutorial Chapter 5
+* Tutorial Chapter 5<sub><sub><sub>mistake_tag</sub></sub></sub>
 * Tutorial Chapter 7
     * Skip 7.2.2. "Saving structured data with json" and stop
 * Coding Bat `sleep_in` problem: trace on paper with 4 possible input combinations.
