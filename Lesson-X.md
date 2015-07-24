@@ -96,6 +96,7 @@ Pytest will assume all functions beginning with beginning with `test_` are test 
 
 Restart your worksheet each time you run `pytest.main`, otherwise pytest won't scan the source file for updates.
 
+
 ### Code structure
 
 Keep the same code structure throughout this course:
@@ -150,6 +151,36 @@ MY_DIR = '/media/sf_shared-folder-name/path/to/stuff/'
 # paths to Python files containing test functions.
 # '--color=no' is an option. You don't need to understand it; treat it as magic.
 pytest.main(['--color=no', MY_DIR + 'test_forty_two.py'])
+```
+
+### Another example: Testing a function with multiple arguments
+
+`str_add.py`:
+
+```python
+def str_add(a, b):
+    return a, b
+```
+
+`test_str_add.py`:
+
+```python
+import str_add as sa
+
+# This testing code is a bit over-the-top for such a simple function,
+# but it demonstrates an important concept.
+
+def test_str_add():
+    t_str_add_with('', '')
+    t_str_add_with('a', '')
+    t_str_add_with('a', 'a')
+    t_str_add_with('abra', 'cadabra')
+
+def t_str_add_with(a, b):
+    result = ss.str_add(a, b)
+    assert len(result) == len(a) + len(b)
+    assert a == result[:len(a)]
+    assert b == result[len(a):]
 ```
 
 ## Regression
