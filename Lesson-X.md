@@ -60,6 +60,7 @@ File forty_two.py:
 def forty_two():
     return 42
 
+
 def forty_three():
     # Incorrect
     return 42
@@ -72,6 +73,7 @@ import forty_two as ft
 
 def test_forty_two():
     assert ft.forty_two() == 42
+
 
 def test_forty_three():
     assert ft.forty_three() == 43
@@ -175,7 +177,7 @@ def test_str_add_boring():
     assert sa.str_add('abra', 'cadabra') == 'abracadabra'
 
 
-# This testing code is a bit over-the-top for such a simple function,
+# The following testing code is a bit over-the-top for such a simple function,
 # but it demonstrates an important concept:
 
 def test_str_add():
