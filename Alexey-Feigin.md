@@ -47,5 +47,6 @@ http://rp-www.cs.usyd.edu.au/~info1903/lectures.shtml
 Mistakes
 
 * Don't show `os.path`. Confusing and too advanced (appears pointless).
+* Search for update_tag.
 
 ---
