@@ -200,34 +200,3 @@ strong multicollinearity or other numerical problems.
 ## Homework
 
 * Get comfortable with using the browser Notebook interface to the SageMath virtual machine.
-
-### Chapter 5 / dictionaries
-
-* Fred likes strawberry ice cream.<br>
-  Sarah likes chocolate ice cream.<br>
-  Jack likes vanilla ice cream.<br>
-  Christine likes coconut ice cream.<br>
-  Veronica likes mint ice cream.<br>
-
-  Write a function called `favourite_ice_cream` that takes a string containing one of the above names and returns that person's favourite ice cream flavour.
-
-* Write a function called `freq_letters` that takes a string and returns a table of the letters of the alphabet in alphabetical order which occur in the string together with the number of times each letter occurs. Case should be ignored. For example, when given then string 'ThiS is String with Upper and lower case Letters', the function would return a string which when printed would look like this:
-
-  ```
-a  2
-c  1
-d  1
-e  5
-g  1
-h  2
-i  4
-l  2
-n  2
-o  1
-p  2
-r  4
-s  5
-t  5
-u  1
-w  2
-```
