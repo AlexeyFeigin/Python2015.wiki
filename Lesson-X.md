@@ -167,8 +167,16 @@ def str_add(a, b):
 ```python
 import str_add as sa
 
+# The boring way:
+def test_str_add_boring():
+    assert sa.str_add('', '')   == ''
+    assert sa.str_add('a', '')  == 'a'
+    assert sa.str_add('a', 'a') == 'aa'
+    assert sa.str_add('abra', 'cadabra') == 'abracadabra'
+
+
 # This testing code is a bit over-the-top for such a simple function,
-# but it demonstrates an important concept.
+# but it demonstrates an important concept:
 
 def test_str_add():
     t_str_add_with('', '')
@@ -176,11 +184,17 @@ def test_str_add():
     t_str_add_with('a', 'a')
     t_str_add_with('abra', 'cadabra')
 
+
 def t_str_add_with(a, b):
-    result = ss.str_add(a, b)
+    result = sa.str_add(a, b)
     assert len(result) == len(a) + len(b)
     assert a == result[:len(a)]
     assert b == result[len(a):]
+
+    # Notice, we didn't compare the result of the function to an expected result,
+    # but instead checked that the result has certain properties.
+    # This testing approach is useful if you don't exactly what the result should be,
+    # or if the result is too difficult to work out.
 ```
 
 ## Regression
