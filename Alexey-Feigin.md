@@ -8,9 +8,11 @@ Todo
 
 ---
 
-dictionary problems
+using Sage Notebook
 
 testing
+
+uploading
 
 Hannah's task
 
@@ -39,5 +41,11 @@ http://wiki.sagemath.org/SageAppliance
 ---
 
 http://rp-www.cs.usyd.edu.au/~info1903/lectures.shtml
+
+---
+
+Mistakes
+
+* Don't show `os.path`. Confusing and too advanced (appears pointless).
 
 ---
