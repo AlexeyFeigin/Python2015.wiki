@@ -12,6 +12,8 @@ print pd.__version__
 
 Should be 16.2. That means that when you look up documentation for pandas online, make sure you are looking at version 16.2.
 
+In this course everyone installed the same thing at the same time, so we all should have version 16.2. But if you install again in a few months or years, the version may change, so be aware.
+
 ## Sage Notebook
 
 Shared folders from the perspective of the virtual machine:
