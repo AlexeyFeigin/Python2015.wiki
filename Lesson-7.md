@@ -30,9 +30,9 @@ Continuing on with the outstanding homework.
 
 * Play around with reading/writing text files.
 
-* Write a program that compares if two text files have the same contents.
+* Write a function that compares if two text files have the same contents.
 
-* Write a program that compares if two CSV files have the same contents.
+* Write a function that compares if two CSV files have the same contents.
 
 * [[Commodities formatting task]].
     * This is possible without Chapter 5, but you might find things in Chapter 5 that make the solution easier.
