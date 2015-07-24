@@ -126,7 +126,7 @@ def src.test_func(...):
 
 Execute and play with the file in the Sage Note notebook.
 
-First thing in a worksheet.
+First thing in a worksheet:
 
 ```python
 import sys
