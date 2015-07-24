@@ -177,7 +177,8 @@ def test_str_add_boring():
     assert sa.str_add('abra', 'cadabra') == 'abracadabra'
 
 
-# The following testing code is a bit over-the-top for such a simple function,
+# The following testing code is a bit over-the-top
+# for such a simple function,
 # but it demonstrates an important concept:
 
 def test_str_add():
@@ -193,9 +194,10 @@ def t_str_add_with(a, b):
     assert a == result[:len(a)]
     assert b == result[len(a):]
 
-    # Notice, we didn't compare the result of the function to an expected result,
-    # but instead checked that the result has certain properties.
-    # This testing approach is useful if you don't exactly what the result should be,
+    # Notice, we didn't compare the result of the function
+    # to an expected result, but instead checked that the result
+    # has certain properties. This testing approach is useful if
+    # you don't exactly what the result should be,
     # or if the result is too difficult to work out.
 ```
 
