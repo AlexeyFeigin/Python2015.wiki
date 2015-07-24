@@ -105,7 +105,8 @@ Quitting the virtual machine (Send shutdown signal)
   1, 1, 2, 3, 5, 8
   ```
 
-* **New:** Write a function called `str_concat` that takes a list of strings and returns all the strings in the list concatenated into one string.
+* ### New:
+  Write a function called `str_concat` that takes a list of strings and returns all the strings in the list concatenated into one string.
 
   ```
   str_concat(['a', 'b', 'cd']) -> 'abcd'
@@ -113,7 +114,8 @@ Quitting the virtual machine (Send shutdown signal)
   str_concat([])               -> ''
   ```
 
-* **New:** Write a function called `str_concat_comma` that takes a list of strings and returns a string of all the strings in the list concatenated into one string and connected by a comma.
+* ### New:
+  Write a function called `str_concat_comma` that takes a list of strings and returns a string of all the strings in the list concatenated into one string and connected by a comma.
 
   ```
   str_concat_comma(['a', 'b', 'cd']) -> 'a,b,cd'
