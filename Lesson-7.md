@@ -1,5 +1,7 @@
 After 0.5 - 1 hours, we have finished Coding Bat 1.
 
+Continuing on with the outstanding homework.
+
 ## Homework
 
 * Review and add to the wiki
