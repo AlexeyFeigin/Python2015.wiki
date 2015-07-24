@@ -135,7 +135,7 @@ Quitting the virtual machine (Send shutdown signal)
     * This is possible without Chapter 5, but you might find things in Chapter 5 that make the solution easier.
     * Coding Bat 2 exercises may help if you get stuck.
 
-* Tutorial Chapter 5
+* Tutorial Chapter 5<sub><sub><sub>mistake_tag</sub></sub></sub>
 
 * Tutorial Chapter 7
     * Skip 7.2.2. "Saving structured data with json" and stop
