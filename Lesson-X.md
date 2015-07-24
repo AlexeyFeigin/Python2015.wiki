@@ -139,7 +139,7 @@ import source_file
 
 Play around with your functions, write speculative code, use the interpreter features, query data, use the help features, etc.. Code you are happy with should go back into the source file (where it be part of your testing framework).
 
-To run all the test in specified test files, use:
+To run all the tests in specified test files, use:
 
 ```python
 import pytest
