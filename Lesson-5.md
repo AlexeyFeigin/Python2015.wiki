@@ -126,7 +126,7 @@ Comma separated values (CSV) file format. CSV files are human-readable, but are 
 `csv.reader` function
 * Takes a file object argument. Returns a CSV reader object. You can iterate over it (using `for`) to get the rows of the file.
 
-`csv.writer`
+`csv.writer` function
 * Takes a file object argument. Returns a CSV writer object.
 * The CSV writer object will have a `writerow` method, that takes a list and writes it as a row into the CSV file.
 
