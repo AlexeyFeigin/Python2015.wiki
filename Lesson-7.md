@@ -2,6 +2,20 @@ After 0.5 - 1 hours, we have finished Coding Bat 1.
 
 Continuing on with the outstanding homework.
 
+## `in` and `not in` operators
+
+```python
+>>> ls = range(10)
+>>> ls
+[0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+>>> 5 in ls
+True
+>>> 'a' in ls
+False
+>>> 'a' not in ls
+True
+```
+
 ## Homework
 
 * Review and add to the wiki
