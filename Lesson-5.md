@@ -56,7 +56,7 @@ fw.close()
 
 Don't forget to close files open for writing. When the Python interpreter exists, it will close all open files. However, it is good practice to close the files when you are done with them. The content is not guaranteed to be written into the file until you close it (or do other special things to it, beyond the scope of this course).
 
-Modules<sub><sub><sub>update_tag</sub></sub></sub>
+Modules<sub><sub><sub>mistake_tag</sub></sub></sub>
 * `import` keyword
 * `os.path` module
 * `os.path.join` function
