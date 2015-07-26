@@ -16,12 +16,27 @@ Aspect
 
 testing
 
-* Write test comparison framework.
-* Design process
+* Write test comparison framework
+    * Test run
+* Design process:
     * Everyone uploads
     * Pull git repo
-    * Run pytest
-    * Collect points
+    * Pool tests
+    * Copy pooled tests into each student dir
+    * Run pytest in each student dir (tee output)
+    * Announce points
+    * Push repo
+    * Students update code and make challenges
+    * Challenge resolution
+    * Points are updated
+    * Show points running total
+* Process from the student's point of view:
+    * Upload code and tests
+    * Test are run, points are announced
+    * Fix code and make challenges
+    * Challenge resolution
+    * Points updated
+    * Running total points shown
 
 demonstrate uploading
 
