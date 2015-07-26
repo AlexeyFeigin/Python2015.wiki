@@ -8,19 +8,24 @@ Todo
 
 ---
 
-testing
-
-* Write test comparison framework.
-
-uploading
-
-Hannah's task
-
 Aspect
 
 * Look at it
 * Email about where to get it
 * Set some simple problems (without pandas)
+
+testing
+
+* Write test comparison framework.
+* Design process
+    * Everyone uploads
+    * Pull git repo
+    * Run pytest
+    * Collect points
+
+demonstrate uploading
+
+Hannah's task
 
 basic style
 
