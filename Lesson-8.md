@@ -250,8 +250,8 @@ u  1
 w  2
 ```
 
-* ### New:
-  Write tests for the above function.
+    * ### New:
+      Write tests for the above function.
 
 * Tutorial Chapter 7
     * Skip 7.2.2. "Saving structured data with json" and stop
