@@ -1,6 +1,6 @@
 After 0.5 - 1 hours, we have finished Coding Bat 1.
 
-Continuing on with the outstanding homework.
+Continuing on with the outstanding homework. Everyone has opted to do tutorial Chapter 5 before commodities.
 
 ## `in` and `not in` operators
 
