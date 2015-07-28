@@ -171,7 +171,6 @@ def t_str_add_with(a, b):
     assert len(result) == len(a) + len(b)
     assert a == result[:len(a)]
     assert b == result[len(a):]
-
     # Notice, we didn't compare the result of the function
     # to an expected result, but instead checked that the result
     # has certain properties. This testing approach is useful if
