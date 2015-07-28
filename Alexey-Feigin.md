@@ -1,6 +1,6 @@
 Hours: 32.5 (lodged 23/7/2015)
 
-Hours: 7.25
+Hours: 7.5
 
 Todo
 
