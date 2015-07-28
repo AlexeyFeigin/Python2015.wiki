@@ -21,8 +21,6 @@ sys.path.append(MY_DIR)
 import source_file
 ```
 
-Let's keep the convention of `MY_DIR` as the variable name for your starting directory, for the purposes of this course.
-
 If you want to import all the functions and variables from `source_file.py` into the current interpreter session, worksheet or source file:
 
 ```python
