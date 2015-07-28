@@ -249,7 +249,7 @@ w  2
 ```
 
     * ### New:
-      Write tests for the above function.
+      Write tests for `freq_letters`.
 
 * Tutorial Chapter 7
     * Skip 7.2.2. "Saving structured data with json" and stop
