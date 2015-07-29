@@ -11,6 +11,9 @@ Revision of [[loops]].
 * ### New:
   Trace the [[my_sum function |Loops#simple-example-of-a-for-statement]] by hand with an argument of [3, 2, 5, 1].
 
+* ### New:
+  Review the [[prime_numbers program | Loops#complicated-example-of-a-for-statement]]. Download the trace of the program and continue the trace for at least another 25 steps. You do it either on paper, in the file or in whatever tool is convenient for you.
+
 * I want your comma Fibonacci exercise output to be perfect. Number, comma, space, number, comma, space, ... no comma space at the end. E.g.:
 
   ```
