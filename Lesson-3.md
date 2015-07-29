@@ -199,7 +199,7 @@ def my_sum(nums):
 ```
 
 
-## A complicated example of a `for` statement
+## Complicated example of a `for` statement
 
 ```python
 # Generates a list of prime numbers between 2 and 30
