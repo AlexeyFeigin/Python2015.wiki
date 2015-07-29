@@ -10,6 +10,33 @@ def my_sum(nums):
     return result
 ```
 
+## Playing around with `for`, `range` and empty loops:
+
+```python
+>>> for k in [1, 2, 1]:
+	print k
+
+	
+1
+2
+1
+>>> range(2, 2)
+[]
+>>> range(10)
+[0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+>>> range(0, 10)
+[0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+>>> range(0, 2)
+[0, 1]
+>>> range(1, 2)
+[1]
+>>> range(2, 2)
+[]
+>>> for a in []:
+	print a
+
+	
+```
 
 ## Complicated example of a `for` statement
 
