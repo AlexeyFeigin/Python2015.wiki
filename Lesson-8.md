@@ -2,6 +2,8 @@ We've read tutorial Chapter 5 and are working on homework tasks from Fibonacci o
 
 This class took 2 hours.
 
+Revision of [[loops]].
+
 ## Homework
 
 * Review and add to the wiki
