@@ -10,5 +10,5 @@ This wiki is our collaborative notes.
 * [[Lesson 5]] (Wed 22/7/2015) - paths and files, CSV files, `import`, `repr`
 * [[Lesson 6]] (Thu 23/7/2015) - setting up SageMath
 * [[Lesson 7]] (Fri &nbsp; 24/7/2015) - `in`/`not in`
-* [[Lesson 8]] (Wed 29/7/2015) - working on homework, revision of [[loops]], [[`range`|loops]]
+* [[Lesson 8]] (Wed 29/7/2015) - working on homework, revision of [[loops]], [[range|loops]]
 * Coming soon - Sage Notebook, testing, pandas
