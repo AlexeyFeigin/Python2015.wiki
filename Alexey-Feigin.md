@@ -17,6 +17,8 @@ Aspect
 testing
 
 * Write test comparison framework
+    * Brush up on git
+    * Code
     * Test run
 * Design process:
     * Everyone uploads
