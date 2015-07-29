@@ -1,8 +1,13 @@
 We've read tutorial Chapter 5 and are working on homework tasks from Fibonacci onwards.
 
+This class took 2 hours.
+
 ## Homework
 
 * Review and add to the wiki
+
+* ### New:
+  Trace the [[`my_sum` function | Loops]] by hand with an argument of [3, 2, 5, 1].
 
 * I want your comma Fibonacci exercise output to be perfect. Number, comma, space, number, comma, space, ... no comma space at the end. E.g.:
 
