@@ -40,7 +40,7 @@ Aspect
 * Email about where to get it
 * Set some simple problems (without pandas)
 
-demonstrate uploading
+demonstrate uploading (for tests)
 
 Hannah's task
 
