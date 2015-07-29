@@ -34,6 +34,12 @@ testing
     * Points updated
     * Running total points shown
 
+Aspect
+
+* Look at it
+* Email about where to get it
+* Set some simple problems (without pandas)
+
 demonstrate uploading
 
 Hannah's task
