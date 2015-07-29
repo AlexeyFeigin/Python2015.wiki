@@ -26,6 +26,17 @@ We've read tutorial Chapter 5 and are working on homework tasks from Fibonacci o
   str_concat_comma([])               -> ''
   ```
 
+* ### New:
+  If you are having trouble with the above two problems:
+
+  * Can you do any problem in [[Coding Bat Warmup-2|http://codingbat.com/python/Warmup-2]] except `string_times` and `front_times`? If not, try these:
+    * Write a function `my_sum`, which is analogous to the built-in function `sum` (do not use the built-in function). It should take a list of integers and return their sum. 
+    * Write a function `exclaim` that takes a list of strings and returns a list of strings where each of the strings has an exclamation mark appended.
+      
+      ```
+      exclaim(['some', 'strings', here']) -> ['some!', 'strings!', 'here!']
+      ```
+
 * Play around with reading/writing text files.
 
 * Write a function that compares if two text files have the same contents.
