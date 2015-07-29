@@ -52,4 +52,4 @@ for a in range(2, 30):
 print primes
 ```
 
-[Here](/AlexeyFeigin/Python2015/loops/prime_numbers.xlsx) is a trace of this program.
+[Here](../loops/prime_numbers.xlsx) is a trace of this program.
