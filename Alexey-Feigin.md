@@ -8,12 +8,6 @@ Todo
 
 ---
 
-Aspect
-
-* Look at it
-* Email about where to get it
-* Set some simple problems (without pandas)
-
 testing
 
 * Write test comparison framework
