@@ -10,10 +10,10 @@ Todo
 
 testing
 
-* Write test comparison framework
+* ~~~Write test comparison framework~~
     * ~~Brush up on git~~
-    * Code
-    * Test run
+    * ~~Code~~
+    * ~~Test run~~
 * Design process:
     * Everyone uploads
     * Pull git repo
