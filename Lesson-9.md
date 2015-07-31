@@ -15,7 +15,7 @@ Done in class:
 
 * Review and add to the wiki
 
-* Trace all the code in tutorial section 4.4 by hand (either in a spreadsheet or on paper).
+* Trace the second snippet in tutorial section 4.4 by hand (either in a spreadsheet or on paper).
 
 * I want your comma Fibonacci exercise output to be perfect. Number, comma, space, number, comma, space, ... no comma space at the end. E.g.:
 
