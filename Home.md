@@ -11,5 +11,5 @@ This wiki is our collaborative notes.
 * [[Lesson 6]] (Thu 23/7/2015) - setting up SageMath
 * [[Lesson 7]] (Fri &nbsp; 24/7/2015) - `in`/`not in`
 * [[Lesson 8]] (Wed 29/7/2015) - revision of [[loops]] (incl. `range`), tracing by hand
-* [[Lesson 9]] (Fri 31/7/2015) - working on homework
+* [[Lesson 9]] (Fri &nbsp; 31/7/2015) - working on homework
 * Coming soon - Sage Notebook, testing, pandas
