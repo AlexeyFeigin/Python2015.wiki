@@ -8,12 +8,12 @@ Done in class:
 
 * Trace the [[my_sum function |Loops#simple-example-of-a-for-statement]] by hand with an argument of [3, 2, 5, 1].
 
-* Review the [[prime_numbers program | Loops#complicated-example-of-a-for-statement]]. Download the trace of the program and continue the trace for at least another 25 steps. You do it either on paper, in the file or in whatever tool is convenient for you.
-
 
 ## Homework
 
 * Review and add to the wiki
+
+* Review the [[prime_numbers program | Loops#complicated-example-of-a-for-statement]]. Download the trace of the program and continue the trace for at least another 25 steps. You do it either on paper, in the file or in whatever tool is convenient for you.
 
 * Trace the second snippet in tutorial section 4.4 by hand (either in a spreadsheet or on paper).
 
