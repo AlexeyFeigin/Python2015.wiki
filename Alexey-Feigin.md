@@ -11,7 +11,7 @@ Todo
 testing
 
 * Write test comparison framework
-    * Brush up on git
+    * ~~Brush up on git~~
     * Code
     * Test run
 * Design process:
