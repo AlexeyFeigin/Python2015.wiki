@@ -44,3 +44,22 @@ def sum3(nums):
 ```
 
 This code gives the correct answer, but is there a way to create a loop that returns the sum of an array of ints of length n?
+
+## Lesson 9 Homework
+
+```Python
+def str_concat(str1, str2, str3):
+     str_concat = str1 + str2 + str3
+     return str_concat
+concat = str_concat('a', 'b', 'cd')
+print concat
+```
+
+```Python
+def str_concat_comma(str1, str2, str3):
+    str_concat_comma = str1 + ', ' + str2 + ', ' + str3
+    return str_concat_comma
+concat_comma = str_concat_comma('a', 'b', 'cd')
+print concat_comma
+```
+
