@@ -40,6 +40,8 @@ def my_sum(nums):
 
 ## Complicated example of a `for` statement
 
+(from the tutorial)
+
 ```python
 # Generates a list of prime numbers between 2 and 30
 primes = []
