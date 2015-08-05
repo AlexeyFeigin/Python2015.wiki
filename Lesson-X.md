@@ -1,3 +1,9 @@
+## `str.split`
+
+### Homework
+
+* Write `str_split_comma` using `str.split`
+
 ## Sage Notebook
 
 Shared folders from the perspective of the virtual machine:
