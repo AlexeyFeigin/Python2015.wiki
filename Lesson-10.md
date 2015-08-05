@@ -1,5 +1,7 @@
 About half an hour was spent doing homework.
 
+This class took 2 hours.
+
 Doing homework in class...
 
 Checked in class:
