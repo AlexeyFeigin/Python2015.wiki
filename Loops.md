@@ -83,7 +83,7 @@ abcdef
 
 ## More examples of `for` statements
 
-`space2`
+### `space2`
 
 argument: string
 
@@ -105,7 +105,7 @@ def space2(s):
     return letters
 ```
 
-`list_indeces`
+### `list_indeces`
 
 argument: list
 
@@ -135,4 +135,23 @@ def list_indeces(words):
 'b'
 >>> ls[2]
 'cd'
+```
+
+#### What happens in incrementing `i`
+
+```python
+>>> i = 0
+>>> i = i + 1
+>>> i
+1
+>>> i = i + 1
+>>> i
+2
+>>> i = i + 1
+>>> i
+3
+>>> i = i + 1
+>>> i
+4
+>>> 
 ```
