@@ -7,6 +7,8 @@ Checked in class:
 * Review the [[prime_numbers program | Loops#complicated-example-of-a-for-statement]]. Download the trace of the program and continue the trace for at least another 25 steps. You do it either on paper, in the file or in whatever tool is convenient for you.
 
 
+Added more to [[loops]] (`space2` and `list_indeces`).
+
 
 ## Homework
 
