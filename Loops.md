@@ -95,4 +95,5 @@ def list_indeces(words):
     for word in words:
         result.append((i, word))
         i = i + 1
-    return result```
+    return result
+```
