@@ -54,6 +54,33 @@ print primes
 
 [Here](../blob/master/loops/prime_numbers.xlsx?raw=true) is a trace of this program.
 
+## Iterating over letters in a string
+
+```python
+>>> for letter in 'abcdef':
+	print letter
+
+	
+a
+b
+c
+d
+e
+f
+```
+
+Note that this is different to iterating over a list of strings.
+
+```python
+>>> for letter in ['asdf', 'bbb', 'abcdef']:
+	print letter
+
+	
+asdf
+bbb
+abcdef
+```
+
 ## More examples of `for` statements
 
 `space2`
@@ -96,4 +123,16 @@ def list_indeces(words):
         result.append((i, word))
         i = i + 1
     return result
+```
+
+```python
+>>> list_indeces(['a', 'b', 'cd'])
+[(0, 'a'), (1, 'b'), (2, 'cd')]
+>>> ls = ['a', 'b', 'cd']
+>>> ls[0]
+'a'
+>>> ls[1]
+'b'
+>>> ls[2]
+'cd'
 ```
