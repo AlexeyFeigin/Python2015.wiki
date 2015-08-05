@@ -43,6 +43,17 @@ Checked in class:
     exclaim(['some', 'strings', here']) -> ['some!', 'strings!', 'here!']
     ```
 
+* ### New:
+  Write a function called `str_split_comma` that takes a string and breaks it up into pieces at commas, returning a list of the pieces.
+
+    ```
+    str_split_comma('one,two,three') -> ['one', 'two', 'three']
+    str_split_comma('a,bc')          -> ['a', 'bc']
+    str_split_comma('Fred,,,Glenda') -> ['Fred', '', '', 'Glenda']
+    str_split_comma(',')             -> ['', '']
+    str_split_comma('')              -> ['']
+    ```
+
 * Play around with reading/writing text files.
 
 * Write a function that compares if two text files have the same contents.
