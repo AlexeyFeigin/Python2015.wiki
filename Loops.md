@@ -155,3 +155,22 @@ def list_indeces(words):
 4
 >>> 
 ```
+
+### `double`
+
+input: list of strings
+
+returns: The list with every string twice.
+
+```
+double(['banana', 'orange', 'apple'])
+  -> ['bananabanana', 'orangeorange', 'appleapple']
+```
+
+```python
+def double(words):
+    result = []
+    for word in words:
+        result.append(word + word)
+    return result
+```
