@@ -83,7 +83,7 @@ abcdef
 
 ## More examples of `for` statements
 
-### `space2`
+### Function `space2`
 
 argument: string
 
@@ -105,7 +105,7 @@ def space2(s):
     return letters
 ```
 
-### `list_indeces`
+### Function `list_indeces`
 
 argument: list
 
@@ -156,9 +156,9 @@ def list_indeces(words):
 >>> 
 ```
 
-### `double`
+### Function `double`
 
-input: list of strings
+argument: list of strings
 
 returns: The list with every string twice.
 
