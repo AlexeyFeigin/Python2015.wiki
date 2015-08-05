@@ -53,3 +53,46 @@ print primes
 ```
 
 [Here](../blob/master/loops/prime_numbers.xlsx?raw=true) is a trace of this program.
+
+## More examples of `for` statements
+
+`space2`
+
+argument: string
+
+returns: List of letters, with every even letter (odd index) replaced by a space.
+
+```
+space2('abcdef') -> ['a', ' ', 'c', ' ', 'e', ' ']
+space2('Hello')  -> ['H', ' ', 'l', ' ', 'o']
+```
+
+```python
+def space2(s):
+    letters = []
+    for i in range(len(s)):
+        if i % 2 == 0:
+            letters.append(s[i])
+        else:
+            letters.append(' ')
+    return letters
+```
+
+`list_indeces`
+
+argument: list
+
+returns: List of tuples of length two. Each tuple contains the index of the element and the element itself.
+
+```
+list_indeces(['a', 'b', 'cd']) -> [(0, 'a'), (1, 'b'), (2, 'cd')]
+```
+
+```python
+def list_indeces(words):
+    i = 0
+    result = []
+    for word in words:
+        result.append((i, word))
+        i = i + 1
+    return result```
