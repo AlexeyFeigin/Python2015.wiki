@@ -2,7 +2,7 @@
 
 ### Homework
 
-* Write `str_split_comma` using `str.split`
+* Re-write `str_split_comma` using `str.split`
 
 ## Sage Notebook
 
