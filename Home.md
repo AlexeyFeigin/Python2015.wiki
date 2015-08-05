@@ -12,5 +12,5 @@ This wiki is our collaborative notes.
 * [[Lesson 7]] (Fri &nbsp; 24/7/2015) - `in`/`not in`
 * [[Lesson 8]] (Wed 29/7/2015) - revision of [[loops]] (incl. `range`), tracing by hand
 * [[Lesson 9]] (Fri &nbsp; 31/7/2015) - working on homework
-* [[lesson 10]] (Wed 5/8/2015) - more [[loops]] (iterating over letters, incrementing)
+* [[Lesson 10]] (Wed 5/8/2015) - more [[loops]] (iterating over letters, incrementing)
 * Coming soon - Sage Notebook, testing, pandas
