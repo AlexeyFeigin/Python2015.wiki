@@ -44,7 +44,7 @@ Checked in class:
     ```
 
 * ### New:
-  Write a function called `str_split_comma` that takes a string and breaks it up into pieces at commas, returning a list of the pieces.
+  Write a function called `str_split_comma` that takes a string, breaks it up into pieces at commas (removing the commas), and returns a list of the pieces.
 
     ```
     str_split_comma('one,two,three') -> ['one', 'two', 'three']
