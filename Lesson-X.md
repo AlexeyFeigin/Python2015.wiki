@@ -57,8 +57,32 @@ Consider documentation for this function from section 5.1 of the tutorial:
 list.**pop**(**[** *i* **]**)
 * Remove the item at the given position in the list, and return it. If no index is specified, `a.pop()` removes and returns the last item in the list. (The square brackets around the *i* in the method signature denote that the parameter is optional, not that you should type square brackets at that position. You will see this notation frequently in the Python Library Reference.)
 
+Here square brackets denote an optional parameter (argument). They DO NOT indicate a list. This convention is used throughout Python documentation.
 
+Example usage of the `pop` method on lists:
 
+```python
+>>> ls = ['a', 'b', 'c', 'd']
+>>> ls.pop()
+'d'
+>>> ls
+['a', 'b', 'c']
+>>> ls.pop(0)
+'a'
+>>> ls
+['b', 'c']
+>>> ls.pop(1)
+'c'
+>>> ls
+['b']
+>>> ls.pop()
+'b'
+>>> ls
+[]
+>>> 
+```
+
+Note that it is possible to call `pop` with an argument or without. The argument is optional. In the documentation, this is indicated with square brackets: list.**pop**(**[** *i* **]**).
 
 ## `str.split`
 
