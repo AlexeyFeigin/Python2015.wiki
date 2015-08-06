@@ -20,7 +20,7 @@ Going through the above function definition bit by bit:
 
 `my_sum` is the name of the function (we're going to use this name to call the function later).
 
-Next come 0 or more arguments enclosed in brackets and separated by commas. In this case, there is one argument `nums`. What's happening here is that arguments will get passed to the function during a function call and we are naming them.
+Next come 0 or more arguments enclosed in brackets and separated by commas. In this case, there is one argument `nums`. What's happening here is that arguments will get passed to the function during a function call and we are naming them (so we can refer to them inside the function).
 
 Everything that is indented is inside the function definition. It is code that will get executed when the function is called.
 
