@@ -16,5 +16,5 @@ Lesson | Date | Topics
 [[Lesson 8]] | Wed<br>29/7/2015 | revision of [[loops]] (incl. `range`), tracing by hand
 [[Lesson 9]] | Fri<br>31/7/2015 | working on homework
 [[Lesson 10]] | Wed<br>5/8/2015 | more [[loops]] (examples, iterating over letters, incrementing)
-[[Lesson 11]] | Thu<br>7/8/2015 | talking about functions
+[[Lesson 11]] | Fri<br>7/8/2015 | talking about functions
 Coming soon || Sage Notebook, testing, pandas
