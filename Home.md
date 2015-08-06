@@ -13,4 +13,5 @@ This wiki is our collaborative notes.
 * [[Lesson 8]] (Wed 29/7/2015) - revision of [[loops]] (incl. `range`), tracing by hand
 * [[Lesson 9]] (Fri &nbsp; 31/7/2015) - working on homework
 * [[Lesson 10]] (Wed 5/8/2015) - more [[loops]] (examples, iterating over letters, incrementing)
+* [[Lesson 11]] (Thu 7/8/2015) - talking about functions
 * Coming soon - Sage Notebook, testing, pandas
