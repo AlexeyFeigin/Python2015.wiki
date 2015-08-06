@@ -132,7 +132,7 @@ def hello_add(a, b):
     return a + b
 ```
 
-After a function is the defined, you can later call it. When you call it, it executes the code inside the function and returns a values. If python gets to the end of the function without encountering a return statement then the function will return `None`.
+After a function is the defined, you can later call it. When you call it, it executes the code inside the function and returns a value. If python gets to the end of the function without encountering a return statement then the function will return `None`.
 
 ```python
 >>> add(1, 2) * 5
