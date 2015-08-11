@@ -1,10 +1,22 @@
 ## `str.split`
 
+## List of lists
+
 ### Homework
 
-* Re-write `str_split_comma` using `str.split`
+* Write a function `inc_lists` that takes a list of lists of integers and adds 1 to every element in all the lists.
 
-## List of lists
+  Example usage:
+
+  ```python
+  >>> ls = [[1, 2, 3], [4, 5, 6], [7, 8, 9]]
+  >>> inc_lists(ls)
+  >>> ls
+  [[2, 3, 4], [5, 6, 7], [8, 9, 10]]
+  >>> inc_lists(ls)
+  >>> ls
+  [[3, 4, 5], [6, 7, 8], [9, 10, 11]]
+  ```
 
 ## More loops
 ### Homework
