@@ -6,6 +6,38 @@
 
 ## List of lists
 
+## More loops
+### Homework
+
+* Write a function `star_triangle` that takes an integer `k` and returns a string that, when printed, looks like this:
+
+  ```
+  *
+  **
+  ***
+  **
+  *
+  ```
+
+  The longest row of the triangle should contain `k` stars.
+
+  More examples:
+  ```python
+  >>> print star_triangle(2)
+  *
+  **
+  *
+  >>> print star_triangle(4)
+  *
+  **
+  ***
+  ****
+  ***
+  **
+  *
+  ```
+
+
 ## Sage Notebook
 
 Shared folders from the perspective of the virtual machine:
