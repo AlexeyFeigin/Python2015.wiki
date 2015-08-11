@@ -17,4 +17,5 @@ Lesson | Date | Topics
 [[Lesson 9]] | Fri<br>31/7/2015 | working on homework
 [[Lesson 10]] | Wed<br>5/8/2015 | more [[loops]] (examples, iterating over letters, incrementing)
 [[Lesson 11]] | Fri<br>7/8/2015 | talking about functions
+[[Lesson 12]] | Wed<br>12/8/2015 | working on homework
 Coming soon || Sage Notebook, testing, pandas
