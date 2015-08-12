@@ -1,6 +1,6 @@
 Everyone has done `str_concat`.
 
-Continuing with the homework.
+Continuing with the homework (for two hours).
 
 ## Homework
 
