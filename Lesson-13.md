@@ -197,9 +197,7 @@ def t_str_add_with(a, b):
   str_concat_comma([])               -> ''
   ```
 
-* If you are having trouble with `str_concat_comma`:
-
-  * Can you do any problem in [[Coding Bat Warmup-2|http://codingbat.com/python/Warmup-2]] except `string_times` and `front_times`? If not, try the following:
+* If you are having trouble with the above, try doing [[Coding Bat Warmup-2|http://codingbat.com/python/Warmup-2]] exercises.
 
 * Write a function called `str_split_comma` that takes a string, breaks it up into pieces at commas (removing the commas), and returns a list of the pieces.
 
