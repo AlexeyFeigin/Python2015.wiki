@@ -230,9 +230,7 @@ def t_str_add_with(a, b):
     # or if the result is too difficult to work out.
 ```
 
-### Homework
-
-* Write tests for `str_concat` and `str_concat_comma`.
+## Homework
 
 * Write tests for `freq_letters`.
 
