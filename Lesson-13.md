@@ -1,3 +1,5 @@
+This class took 2 hours.
+
 ## Sage Notebook shared folders
 
 Recall in [[Lesson 6]] you added a shared folder to the virtual machine. This folder is accessible both from the physical (host) machine and the virtual machine. Check that it works.
