@@ -178,20 +178,6 @@ def t_str_add_with(a, b):
     # or if the result is too difficult to work out.
 ```
 
-## Download the Aspect database
-
-From the shared drive:
-
-\bus_grp\accounting\Databases\Aspect Financial Data\Aspect 2014\AspectFullFeed_20140630.zip
-
-It's about 54MB.
-
-Also get the two documentation files:
-
-\bus_grp\accounting\Databases\Aspect Financial Data\AspectDataFields.PDF<br>
-\bus_grp\accounting\Databases\Aspect Financial Data\AspectDataGuide.pdf
-
-
 ## Homework
 
 * Review and add to the wiki
