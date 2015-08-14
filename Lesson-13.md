@@ -35,6 +35,23 @@ from source_file import *
 
 `assert` keyword
 
+Syntax: `assert <python statement>`
+
+`assert` will evaluate the python statement to `True` or `False`. If the statement is `True`, it will do nothing. If the statement is `False`, it raise an error.
+
+```python
+>>> assert True
+>>> assert False
+Traceback (most recent call last):
+  File "<stdin>", line 1, in <module>
+AssertionError
+>>> assert 0 == 0
+>>> assert 0 == 1
+Traceback (most recent call last):
+  File "<stdin>", line 1, in <module>
+AssertionError
+```
+
 File forty_two.py:
 
 ```python
