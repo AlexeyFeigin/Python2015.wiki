@@ -33,7 +33,7 @@ from source_file import *
 
 ## Testing
 
-`assert` keyword
+### `assert` keyword
 
 Syntax: `assert <python statement>`
 
@@ -51,6 +51,8 @@ Traceback (most recent call last):
   File "<stdin>", line 1, in <module>
 AssertionError
 ```
+
+### Testing: example
 
 File forty_two.py:
 
