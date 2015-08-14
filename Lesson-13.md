@@ -166,11 +166,6 @@ MY_DIR = '/media/sf_shared-folder-name/path/to/stuff/'
 pytest.main(['--color=no', MY_DIR + 'test_source.py'])
 ```
 
-To run tests in multiple test files use
-
-```python
-pytest.main(['--color=no', MY_DIR + ..., MY_DIR + ..., MY_DIR + ..., ...])
-```
 
 ### Another example: Testing a function with multiple arguments
 
