@@ -77,7 +77,7 @@ pytest.main(['--color=no', MY_DIR + 'test_forty_two.py'])
 
 Pytest will assume all functions beginning with beginning with `test_` are test functions. They should take no arguments.
 
-**Important:** Restart your worksheet each time you run `pytest.main`, otherwise pytest won't scan the source file for updates. (Action -> Restart Worksheet; Action -> Evaluate all).
+**Important:** Restart your worksheet each time you run `pytest.main`, otherwise pytest won't scan the source file for updates. (Action -> Restart Worksheet; Action -> Evaluate All.)
 
 
 ### Code structure
