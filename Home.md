@@ -18,4 +18,5 @@ Lesson | Date | Topics
 [[Lesson 10]] | Wed<br>5/8/2015 | more [[loops]] (examples, iterating over letters, incrementing)
 [[Lesson 11]] | Fri<br>7/8/2015 | talking about functions
 [[Lesson 12]] | Wed<br>12/8/2015 | working on homework
+[[Lesson 13]] | Fri<br>14/8/2015 | SageMath notebook (shared folders), testing, `assert`
 Coming soon || Sage Notebook, testing, pandas
