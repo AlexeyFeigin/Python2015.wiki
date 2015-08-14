@@ -13,7 +13,7 @@ Lesson | Date | Topics
 [[Lesson 5]] | Wed<br>22/7/2015 | paths and files, CSV files, `import`, `repr`
 [[Lesson 6]] | Thu<br>23/7/2015 | setting up SageMath
 [[Lesson 7]] | Fri<br>24/7/2015 | `in`/`not in`
-[[Lesson 8]] | Wed<br>29/7/2015 | revision of [[loops]] (incl. `range`), tracing by hand
+[[Lesson 8]] | Wed<br>29/7/2015 | revision of [[loops]] (incl. `range`, tracing by hand)
 [[Lesson 9]] | Fri<br>31/7/2015 | working on homework
 [[Lesson 10]] | Wed<br>5/8/2015 | more [[loops]] (examples, iterating over letters, incrementing)
 [[Lesson 11]] | Fri<br>7/8/2015 | talking about functions
