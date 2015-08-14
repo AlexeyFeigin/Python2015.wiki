@@ -1,6 +1,8 @@
-## Sage Notebook
+## Sage Notebook shared folders
 
-Shared folders from the perspective of the virtual machine:
+Recall in [[Lesson 6]] you added a shared folder to the virtual machine. This folder is accessible both from the physical (host) machine and the virtual machine. Check that it works.
+
+Shared folders from the perspective of the virtual machine. In the Sage notebook:
 
 ```python
 import os
@@ -14,6 +16,7 @@ Importing Python files into a worksheet. To import `source_file.py`:
 ```python
 import sys
 
+# Note trailing '/'
 MY_DIR = '/media/sf_shared-folder-name/path/to/stuff/'
 
 sys.path.append(MY_DIR)
@@ -74,7 +77,7 @@ pytest.main(['--color=no', MY_DIR + 'test_forty_two.py'])
 
 Pytest will assume all functions beginning with beginning with `test_` are test functions. They should take no arguments.
 
-Restart your worksheet each time you run `pytest.main`, otherwise pytest won't scan the source file for updates.
+**Important:** Restart your worksheet each time you run `pytest.main`, otherwise pytest won't scan the source file for updates.
 
 
 ### Code structure
