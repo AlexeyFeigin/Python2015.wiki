@@ -188,7 +188,7 @@ It's a few hundred MBs.
 
 Also get the two documentation files:
 
-\bus_grp\accounting\Databases\Aspect Financial Data\AspectDataFields.PDF
+\bus_grp\accounting\Databases\Aspect Financial Data\AspectDataFields.PDF<br>
 \bus_grp\accounting\Databases\Aspect Financial Data\AspectDataGuide.pdf
 
 
