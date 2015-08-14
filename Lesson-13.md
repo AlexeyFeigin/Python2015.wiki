@@ -94,6 +94,8 @@ pytest.main(['--color=no', MY_DIR + 'test_forty_two.py'])
 
 Pytest will assume all functions beginning with beginning with `test_` are test functions. The test functions should take no arguments. If a test function completes without raising an error, it is assumed to have completed correctly. If a test function raises and error, this is counted as a fail. We use `assert` statement to make sure errors are raised for unexpected results.
 
+`pytest.main` will collect all your test functions, run them all and show you the results.
+
 **Important:** Restart your worksheet each time you run `pytest.main`, otherwise pytest won't scan the source file for updates. (Action -> Restart Worksheet; Action -> Evaluate All.)
 
 
