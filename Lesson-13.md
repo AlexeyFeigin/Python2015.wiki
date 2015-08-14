@@ -54,7 +54,7 @@ AssertionError
 
 ### Testing: example
 
-File forty_two.py:
+File `forty_two.py`:
 
 ```python
 def forty_two():
@@ -66,7 +66,7 @@ def forty_three():
     return 42
 ```
 
-File test_forty_two.py:
+File `test_forty_two.py`:
 
 ```python
 import forty_two as ft
