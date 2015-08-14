@@ -153,7 +153,7 @@ import source_file
 
 Play around with your functions, write speculative code, use the interpreter features, query data, use the help features, etc.. Code you are happy with should go back into the source file (where it be part of your testing framework).
 
-To run all the tests in specified test files, use:
+To run all the tests in `test_source.py`, use:
 
 ```python
 import pytest
@@ -163,7 +163,13 @@ MY_DIR = '/media/sf_shared-folder-name/path/to/stuff/'
 # Argument is a list of strings, containing options and
 # paths to Python files containing test functions.
 # '--color=no' is an option. You don't need to understand it; treat it as magic.
-pytest.main(['--color=no', MY_DIR + 'test_forty_two.py'])
+pytest.main(['--color=no', MY_DIR + 'test_source.py'])
+```
+
+To test multiple files use
+
+```python
+pytest.main(['--color=no', MY_DIR + ..., MY_DIR + ..., MY_DIR + ..., ...])
 ```
 
 ### Another example: Testing a function with multiple arguments
