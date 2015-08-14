@@ -184,7 +184,7 @@ From the shared drive:
 
 \bus_grp\accounting\Databases\Aspect Financial Data\Aspect 2014\AspectFullFeed_20140630.zip
 
-It's a few hundred MBs.
+It's about 54MB.
 
 Also get the two documentation files:
 
