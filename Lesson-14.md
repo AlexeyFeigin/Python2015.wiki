@@ -11,6 +11,9 @@ Also get the two documentation files:
 \bus_grp\accounting\Databases\Aspect Financial Data\AspectDataFields.PDF<br>
 \bus_grp\accounting\Databases\Aspect Financial Data\AspectDataGuide.pdf
 
+## Pandas
+
+Read the [[Pandas 10 minute introduction|http://pandas.pydata.org/pandas-docs/version/0.16.2/10min.html]].
 
 ## Homework
 
