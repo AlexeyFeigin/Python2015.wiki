@@ -74,18 +74,23 @@ w  2
 ### New: For those who want to go ahead with databases
 
 * ### New:
-  Download the Aspect database
+  * Download the Aspect database
 
-  From the shared drive:
+    From the shared drive:
 
-  \bus_grp\accounting\Databases\Aspect Financial Data\Aspect 2014\AspectFullFeed_20140630.zip
+    \bus_grp\accounting\Databases\Aspect Financial Data\Aspect 2014\AspectFullFeed_20140630.zip
 
-  It's about 54MB.
+    It's about 54MB.
 
-  Also get the two documentation files:
+    Also get the two documentation files:
 
-  \bus_grp\accounting\Databases\Aspect Financial Data\AspectDataFields.PDF<br>
-  \bus_grp\accounting\Databases\Aspect Financial Data\AspectDataGuide.pdf
+    \bus_grp\accounting\Databases\Aspect Financial Data\AspectDataFields.PDF<br>
+    \bus_grp\accounting\Databases\Aspect Financial Data\AspectDataGuide.pdf
+
+  * Get a general understanding of what each column in each table represents and how they relate to each other. Tables to look at:
+    * AspectASXFinancials.csv
+    * DataItems.csv
+    * DataItemUnits.csv
 
 * ### NEW:
   Read the [[Pandas 10 minute introduction|http://pandas.pydata.org/pandas-docs/version/0.16.2/10min.html]].
