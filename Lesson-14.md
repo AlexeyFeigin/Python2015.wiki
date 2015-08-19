@@ -1,5 +1,9 @@
 This class took 2 hours.
 
+Tracing is good.
+
+![](/blob/master/images/IMG_20150819_110235.jpg)
+
 ## Homework
 
 * Review and add to the wiki
