@@ -10,6 +10,19 @@ Todo
 
 ---
 
+Aspect
+
+* ~~Look at it~~
+* ~~Email about where to get it (put on wiki)~~
+* Set some simple problems (without pandas)
+  * Get a certain field from list of tickers in a date range
+    * Teach datetime
+    * ...
+* Totals task
+  * Tables:
+    * TotalsItems_Definitions.csv
+    * TotalsItems_Mapping.csv
+
 testing
 
 * ~~Write test comparison framework~~
@@ -37,20 +50,6 @@ testing
     * Running total points shown
 
 demonstrate uploading (for tests)
-
-Aspect
-
-* ~~Look at it~~
-* ~~Email about where to get it (put on wiki)~~
-* Set some simple problems (without pandas)
-  * Get a certain field from list of tickers in a date range
-    * Teach datetime
-    * ...
-* Totals task
-  * Tables:
-    * TotalsItems_Definitions.csv
-    * TotalsItems_Mapping.csv
-
 
 basic style
 
