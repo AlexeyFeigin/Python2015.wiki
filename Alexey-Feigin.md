@@ -46,6 +46,11 @@ Aspect
   * Get a certain field from list of tickers in a date range
     * Teach datetime
     * ...
+* Totals task
+  * Tables:
+    * TotalsItems_Definitions.csv
+    * TotalsItems_Mapping.csv
+
 
 basic style
 
