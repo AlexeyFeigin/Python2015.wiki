@@ -1,3 +1,5 @@
+This class took 2 hours.
+
 ## Homework
 
 * Review and add to the wiki
