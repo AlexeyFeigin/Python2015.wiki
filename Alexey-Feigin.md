@@ -14,6 +14,8 @@ Aspect
 
 * ~~Look at it~~
 * ~~Email about where to get it (put on wiki)~~
+* Create worked example
+  * aspect-demo-1
 * Set some simple problems (without pandas)
   * Get a certain field from list of tickers in a date range
     * Teach datetime
