@@ -89,7 +89,7 @@ Mistakes
 
 ---
 
-relative images on the wiki
+relative links to images on the wiki
 
 ```
 ![](../blob/master/path/to/images/image.png?raw=true)
