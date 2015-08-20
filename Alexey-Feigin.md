@@ -88,3 +88,9 @@ Mistakes
 * Search wiki for mistake_tag.
 
 ---
+
+relative images on the wiki
+
+```
+![](../blob/master/path/to/images/image.png?raw=true)
+```
