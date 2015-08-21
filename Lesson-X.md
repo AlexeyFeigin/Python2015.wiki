@@ -1,6 +1,7 @@
-## Pandas `DataFrame`s
+## Pandas
 
-Creating your own variables: maths operations on a Series.
+* Creating your own variables: maths operations on a Series.
+* Converting to datetime: `Series.to_datetime(dayfirst=True)
 
 ## Increasing the memory of the virtual machine
 
