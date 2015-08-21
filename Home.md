@@ -11,7 +11,7 @@ Lesson | Date | Topics
 [[Lesson 3]] | Mon<br>20/7/2015 | `if`, `type`, functions, `for` ([[loops]]), `True`/`False`(`bool`)
 [[Lesson 4]] | Tue<br>21/7/2015 | `int`s and `float`s
 [[Lesson 5]] | Wed<br>22/7/2015 | paths and files, CSV files, `import`, `repr`
-[[Lesson 6]] | Thu<br>23/7/2015 | setting up SageMath
+[[Lesson 6]] | Thu<br>23/7/2015 | setting up SageMath and using the Sage Notebook
 [[Lesson 7]] | Fri<br>24/7/2015 | `in`/`not in`
 [[Lesson 8]] | Wed<br>29/7/2015 | revision of [[loops]] (incl. `range`, tracing by hand)
 [[Lesson 9]] | Fri<br>31/7/2015 | working on homework
