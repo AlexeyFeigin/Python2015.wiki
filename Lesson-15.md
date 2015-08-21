@@ -536,6 +536,7 @@ sage: df[fl_i400 & fl_AAA]
 
    ASXCode                Date  Itemid     Value Prelim
 12     AAA  30/06/2012 0:00:00     400  34549000     no
+
 sage: # Combining condition using | for or
 sage: df[fl_i400 | fl_AAA]
         ASXCode                Date  Itemid          Value Prelim
