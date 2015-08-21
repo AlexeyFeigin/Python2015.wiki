@@ -90,7 +90,7 @@ Use SageMath notebook
 * Note the underlying interpreter has one state across all cells
     * If you go back and re-evaluate cells above then the output of cells below may become stale. So try to work sequentially, and if needed, re-evaluate the whole worksheet (Actions -> Restart; Actions -> Evaluate All).
 * Shift+Enter evaluates a cell and goes to the next
-* Click on the left of the output to expand/collapse output
+* Click on the left of the output to expand/collapse output (there are two expanded views and one collapsed view).
 * **Note:** Every time you save your worksheet and quit, the interpreter exits. When you open the Sage worksheet again, all the cell contents are there along with their outputs, but the underlying interpreter is blank. It's usually a good idea to re-evaluate all of your cells (Actions -> Evaluate All).
 
 Quitting the virtual machine (Send shutdown signal)
