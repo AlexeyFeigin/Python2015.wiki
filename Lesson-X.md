@@ -1,3 +1,7 @@
+## Pandas `DataFrame`s
+
+Creating your own variables: maths operations on a Series.
+
 ## `str.split`
 
 ## List of lists
