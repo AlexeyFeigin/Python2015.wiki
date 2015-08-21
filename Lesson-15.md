@@ -472,7 +472,8 @@ sage: df[filter_series]
   1, 1, 2, 3, 5, 8
   ```
 
-  * ###New:
+  * ### New:
+
     There are at least 3 different ways of solving this problem. For an extra challenge, see if you can figure them all out.
 
 * Write a function called `str_split_comma` that takes a string, breaks it up into pieces at commas (removing the commas), and returns a list of the pieces.
