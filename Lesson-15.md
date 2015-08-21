@@ -3,12 +3,28 @@
 (Remember the stuff about [[using shared folders from the Sage Notebook | Lesson-13#sage-notebook-shared-folders]].)
 
 ```python
+sage: # This is for being able to import your source file from your shared directory
+sage: # where you keep your code.
+sage: # We don't import a source file here, but get used to having this at the top
+sage: # of every worksheet. Any non-trivial work, rather than playing around,
+sage: # should go into a source file that you import into the notebook.
 sage: import sys
+sage: # For you, this will be '/media/<something>'
 sage: # Note trailing '/'
 sage: MY_DIR = '/home/alexey/python-2015/aspect-demo-1/'
 sage: sys.path.append(MY_DIR)
+
+sage: # This is the directory where Aspect is kept
+sage: # (from the perspective of the VM). For you, it will be '/media/<something>/'
 sage: ASPECT_DIR = '/home/alexey/Aspect 2014/AspectFullFeed_20140630/'
+
+sage: # Making Pandas functionality available
 sage: import pandas as pd
+
+sage: # If some directory stuff doesn't work, you can use os.listdir
+sage: # to list all the files and directories in a path
+sage: # as the VM sees them.
+saeg: # Here, I'm listing the Aspect directory.
 sage: import os
 sage: os.listdir(ASPECT_DIR)
 
@@ -26,6 +42,7 @@ sage: os.listdir(ASPECT_DIR)
  'AspectASXFinancials.csv',
  'TotalsItems_Mapping.csv']
 
+sage: # Read an Aspect CSV file into pandas DataFrame.
 sage: df = pd.read_csv(ASPECT_DIR + 'AspectASXFinancials.csv')
 sage: df
 
@@ -98,6 +115,9 @@ sage: type(df)
 
 <class 'pandas.core.frame.DataFrame'>
 
+sage: # Getting a Series (column) object within the DataFrame.
+sage: # In the output, the numbers on the left are the indices of the values,
+sage: # and on the right are the values of the Series.
 sage: df['Itemid']
 
 0              0
@@ -163,6 +183,7 @@ sage: df['Itemid']
 8207925    13170
 Name: Itemid, dtype: int64
 
+sage: # Another example of accessing a Series.
 sage: df['ASXCode'] 
 
 0          AAA
@@ -232,6 +253,7 @@ sage: type(df['ASXCode'])
 
 <class 'pandas.core.series.Series'>
 
+sage: # Creating a Series of bool (True/False) values.
 sage: df['Itemid'] == 400
 
 0          False
@@ -297,6 +319,7 @@ sage: df['Itemid'] == 400
 8207925    False
 Name: Itemid, dtype: bool
 
+sage: # Assigning the Series of bool to a variable
 sage: filter_series = df['Itemid'] == 400
 sage: filter_series
 
@@ -363,6 +386,11 @@ sage: filter_series
 8207925    False
 Name: Itemid, dtype: bool
 
+sage: # Filtering the DataFrame by a Series of bool.
+sage: # Note in the output: All the Itemid values are 400
+sage: # (where filter_series is True).
+sage: # Note the indices of the rows on the left indicate row placement
+sage: # in the original dataset.
 sage: df[filter_series]
 
         ASXCode                Date  Itemid     Value Prelim
