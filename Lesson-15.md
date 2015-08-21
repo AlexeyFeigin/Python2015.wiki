@@ -3,8 +3,8 @@
 (Review how to use the [[Sage Notebook | Lesson-6#normal-usage]]. Remember the stuff about [[using shared folders from the Sage Notebook | Lesson-13#sage-notebook-shared-folders]].)
 
 ```python
-sage: # This is for being able to import your source file from your shared directory
-sage: # where you keep your code.
+sage: # This is for being able to import your source file from 
+sage: # your shared directory where you keep your code.
 sage: # We don't import a source file here, but get used to having this at the top
 sage: # of every worksheet. Any non-trivial work, rather than playing around,
 sage: # should go into a source file that you import into the notebook.
