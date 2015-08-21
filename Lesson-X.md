@@ -2,6 +2,8 @@
 
 Creating your own variables: maths operations on a Series.
 
+## Increasing the memory of the virtual machine
+
 ## `str.split`
 
 ## List of lists
