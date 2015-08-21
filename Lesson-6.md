@@ -93,7 +93,7 @@ Use SageMath notebook
 * Click on the left of the output to expand/collapse output (there are two expanded views and one collapsed view).
 * **Note:** Every time you save your worksheet and quit, the interpreter exits. When you open the Sage worksheet again, all the cell contents are there along with their outputs, but the underlying interpreter is blank. It's usually a good idea to re-evaluate all of your cells (Actions -> Evaluate All).
 
-Quitting the virtual machine (Send shutdown signal)
+To quit the virtual machine, make sure you've saved all your worksheets, switch to the virtual machine, go to the menu: Machine -> Close -> Send shutdown signal. It can also be done from the Ora cle VM VirtualBox Manager (select your Sage virtual machine on the left, right-click on it (Ctrl-click on Mac), Close -> Send shutdown signal.
 
 
 ## Homework
