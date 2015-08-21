@@ -20,4 +20,5 @@ Lesson | Date | Topics
 [[Lesson 12]] | Wed<br>12/8/2015 | working on homework
 [[Lesson 13]] | Fri<br>14/8/2015 | SageMath notebook (shared folders), testing, `assert`
 [[Lesson 14]] | Wed<br>19/8/2015 | homework
-Coming soon   |                  | Sage Notebook, testing, pandas
+[[Lesson 15]] | Fri<br>21/8/2015 | pandas (reading CSV into DataFrame, ...)
+Coming soon   |                  | 
