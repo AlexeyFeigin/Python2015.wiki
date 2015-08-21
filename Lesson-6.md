@@ -91,6 +91,7 @@ Using the SageMath worksheet
     * If you go back and re-evaluate cells above then the output of cells below may become stale. So try to work sequentially, and if needed, re-evaluate the whole worksheet (Actions -> Restart; Actions -> Evaluate All).
 * Shift+Enter evaluates a cell and goes to the next
 * Click on the left of the output to expand/collapse output (there are two expanded views and one collapsed view).
+* There are buttons for saving your worksheet on the top right.
 * **Note:** Every time you save your worksheet and quit, the interpreter exits. When you open the Sage worksheet again, all the cell contents are there along with their outputs, but the underlying interpreter is blank. It's usually a good idea to re-evaluate all of your cells (Actions -> Evaluate All).
 
 To quit the virtual machine, make sure you've saved all your worksheets, switch to the virtual machine, go to the menu: Machine -> Close -> Send shutdown signal. Or you can close the virtual machine window, and it will ask you what to do. It can also be done from the Ora cle VM VirtualBox Manager (select your Sage virtual machine on the left, right-click on it (Ctrl-click on Mac), Close -> Send shutdown signal. You can also 'Save machine state' instead of shutting down if that works for you.
