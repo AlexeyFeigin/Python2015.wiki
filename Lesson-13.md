@@ -32,6 +32,8 @@ If you want to import all the functions and variables from `source_file.py` into
 from source_file import *
 ```
 
+The reason we're using all caps for `MY_DIR` is because it is a convention to use all caps for global constants
+
 Helpful tips - keyboard shortcuts:
 * Press Enter for a new line
 * Press Shift + Enter to evaluate
