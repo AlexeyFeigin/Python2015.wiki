@@ -609,6 +609,7 @@ sage: # fl_i400 & fl_AAA
 sage: # evaluate to a single bool Series, that then gets put into
 sage: # square brackets of the DataFrame.
 sage: fl_i400 & fl_AAA
+
 0          False
 1          False
 2          False
