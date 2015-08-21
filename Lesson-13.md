@@ -33,10 +33,9 @@ from source_file import *
 ```
 
 Helpful tips - keyboard shortcuts:
-* Press enter for a new line
-* Press shift + enter to evaluate
-
-See also: [[Using the Sage Notebook | Lesson-6#normal-usage]]
+* Press Enter for a new line
+* Press Shift + Enter to evaluate
+* See also: [[Using the Sage Notebook | Lesson-6#normal-usage]]
 
 ## Testing
 
