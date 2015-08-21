@@ -1,5 +1,7 @@
 ## Pandas basics
 
+(Remember the stuff from [[shared folders | Lesson-13#sage-notebook-shared-folders]].)
+
 ```python
 sage: import sys
 sage: # Note trailing '/'
