@@ -1,7 +1,7 @@
 ## Pandas
 
 * Creating your own variables: maths operations on a Series.
-* Converting to datetime: `pandas.to_datetime(string or array of strings, dayfirst=True)`
+* Converting to datetime: `pandas.to_datetime(string or array of strings, format='%d/%m/%Y')`
 
 ## Increasing the memory of the virtual machine
 
