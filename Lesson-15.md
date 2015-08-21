@@ -528,6 +528,6 @@ w  2
 * Tutorial Chapter 7
     * Skip 7.2.2. "Saving structured data with json" and stop
 
-For those who want to go ahead with databases
+### For those who want to go ahead with databases
 
 * Read the [[Pandas 10 minute introduction | http://pandas.pydata.org/pandas-docs/version/0.16.2/10min.html]]. The learning curve is probably too steep, but get as far as you and ask questions.
