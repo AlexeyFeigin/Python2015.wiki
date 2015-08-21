@@ -32,6 +32,10 @@ If you want to import all the functions and variables from `source_file.py` into
 from source_file import *
 ```
 
+Helpful tips - keyboard shortcuts:
+* Press enter for a new line
+* Press shift + enter to evaluate
+
 
 ## Testing
 
