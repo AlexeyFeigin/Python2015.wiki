@@ -1,6 +1,6 @@
 ## Pandas basics
 
-(Remember the stuff about VM [[shared folders | Lesson-13#sage-notebook-shared-folders]].)
+(Remember the stuff [[using shared folders from the Sage Notebook | Lesson-13#sage-notebook-shared-folders]].)
 
 ```python
 sage: import sys
