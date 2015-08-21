@@ -32,7 +32,7 @@ If you want to import all the functions and variables from `source_file.py` into
 from source_file import *
 ```
 
-The reason we're using all caps for `MY_DIR` is because it is a convention to use all caps for global constants
+The reason we're using all caps for `MY_DIR` is because it is a convention to use all caps for global constants. A global is a variable first assigned at the top level (not inside a function). A constant is a variable we intend to set once and never change. We're assigning a value to `MY_DIR` at the top level and we never intend to change it, so it is a global constant.
 
 Helpful tips - keyboard shortcuts:
 * Press Enter for a new line
