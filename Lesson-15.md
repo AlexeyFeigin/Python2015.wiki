@@ -1,6 +1,6 @@
 ## Pandas basics
 
-(Remember the stuff about [[using shared folders from the Sage Notebook | Lesson-13#sage-notebook-shared-folders]].)
+(Review how to use the [[Sage Notebook | Lesson-6#normal-usage]]. Remember the stuff about [[using shared folders from the Sage Notebook | Lesson-13#sage-notebook-shared-folders]].)
 
 ```python
 sage: # This is for being able to import your source file from your shared directory
