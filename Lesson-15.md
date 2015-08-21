@@ -5,8 +5,9 @@
 ```python
 sage: # This is for being able to import your source file from 
 sage: # your shared directory where you keep your code.
-sage: # We don't import a source file here, but get used to having this at the top
-sage: # of every worksheet. Any non-trivial work, rather than playing around,
+sage: # We don't import a source file here, but get used to having this at
+sage: # the top of every worksheet. Any non-trivial work,
+sage: # rather than playing around,
 sage: # should go into a source file that you import into the notebook.
 sage: import sys
 sage: # For you, this will be '/media/<something>'
@@ -15,7 +16,8 @@ sage: MY_DIR = '/home/alexey/python-2015/aspect-demo-1/'
 sage: sys.path.append(MY_DIR)
 
 sage: # This is the directory where Aspect is kept
-sage: # (from the perspective of the VM). For you, it will be '/media/<something>/'
+sage: # (from the perspective of the VM).
+sage: # For you, it will be '/media/<something>/'
 sage: ASPECT_DIR = '/home/alexey/Aspect 2014/AspectFullFeed_20140630/'
 
 sage: # Making Pandas functionality available
@@ -116,7 +118,8 @@ sage: type(df)
 <class 'pandas.core.frame.DataFrame'>
 
 sage: # Getting a Series (column) object within the DataFrame.
-sage: # In the output, the numbers on the left are the indices of the values,
+sage: # In the output,
+sage: # the numbers on the left are the indices of the values,
 sage: # and on the right are the values of the Series.
 sage: df['Itemid']
 
