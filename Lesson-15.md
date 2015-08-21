@@ -1,3 +1,5 @@
+This class took 2 hours.
+
 ## Pandas basics
 
 (Review how to use the [[Sage Notebook | Lesson-6#normal-usage]]. Remember the stuff about [[using shared folders from the Sage Notebook | Lesson-13#sage-notebook-shared-folders]].)
