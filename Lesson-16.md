@@ -6,5 +6,5 @@ In the future, if you ever get an error message saying you are out of memory whe
 2. Select the Sage virtual machine.
 3. Click Settings (yellow sprocket) -> System.
 4. In the Motherboard tab there is slider called Base Memory. Move this slider higher to allocate more RAM to your VM.
-  [[vm-memory.png]]
+  [[vm-memory1.png]]
 5. Click OK. Now when you run your Sage VM, it will have more RAM.
