@@ -13,3 +13,17 @@ In the future, if you ever get an error message saying you are out of memory whe
 ## How to check your Pandas version
 
 [[See here | Lesson-15#check-pandas-version]].
+
+
+## Pandas
+
+* Writing CSV files
+  (`df.to_csv('foo.csv')`)
+
+* Creating your own variables: maths operations on a Series.
+* `str.split`
+* `Series.apply`
+* Converting to datetime: `pandas.to_datetime(string or array of strings, format='%d/%m/%Y')`
+  * http://strftime.org/
+* `merge(left, right, how='outer', left_on=['Col1'], right_on=['Col2'], sort=False)`
+
