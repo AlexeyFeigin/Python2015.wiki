@@ -1,15 +1,14 @@
+## Increasing the memory of the virtual machine
+
 ## Pandas
 
 * Writing CSV files (`df.to_csv('foo.csv')`)
 * Creating your own variables: maths operations on a Series.
+* `str.split`
 * `Series.apply`
 * Converting to datetime: `pandas.to_datetime(string or array of strings, format='%d/%m/%Y')`
   * http://strftime.org/
 * `merge(left, right, how='outer', left_on=['Col1'], right_on=['Col2'], sort=False)`
-
-## Increasing the memory of the virtual machine
-
-## `str.split`
 
 ## List of lists
 
