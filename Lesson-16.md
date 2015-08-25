@@ -397,7 +397,8 @@ sage: # Recall the relationship between the tables
 sage: # AspectASXFinancials and DataItems.
 sage: # Suppose we wish to include the Unit column in the AspectASXFinancials
 sage: # tables, so that it shows the correct unit depending on Itemid.
-sage: df_merged = pd.merge(df, df_items[['Itemid', 'Unit']], how='left', on='Itemid',  sort=False)
+sage: df_merged = pd.merge(df, df_items[['Itemid', 'Unit']], how='left', on='Itemid',
+...                        sort=False)
 sage: df_merged.head()
 
   ASXCode       Date  Itemid     Value Prelim Unit
@@ -432,7 +433,8 @@ sage: df_items[df_items['Itemid'] == 0]
 
 sage: # We can see 'Unit' is da.
 
-sage: # Similarly, we can see where 'Unit' in row 1 of df_merged (d) came from.
+sage: # Similarly,
+sage: # we can see where 'Unit' in row 1 of df_merged (d) came from.
 sage: # 'Itemid' there is equal to 7.
 sage: df_items[df_items['Itemid'] == 7]
 
