@@ -1,5 +1,19 @@
 ## Increasing the memory of the virtual machine
 
+## Check Pandas version
+
+(This will only work in the Sage Notebook. The standard interpreter does not include pandas.)
+
+```python
+import pandas as pd
+
+print pd.__version__
+```
+
+Should be 16.2. That means that when you look up [[documentation for pandas | http://pandas.pydata.org/pandas-docs/version/0.16.2/]] online, make sure you are looking at version 16.2.
+
+In this course everyone installed the same thing at the same time, so we all should have version 16.2. But if you install again in a few months or years, the version may change, so be aware.
+
 ## Pandas
 
 * Writing CSV files (`df.to_csv('foo.csv')`)
@@ -63,27 +77,6 @@
 ## Homework
 
 * Write tests for `freq_letters`.
-
-
-## Pandas
-
-Pandas is a data analysis library for Python.
-
-```python
-import pandas as pd
-```
-
-This will only work in the Sage Notebook. The standard interpreter does not include pandas.
-
-Check the version
-
-```python
-print pd.__version__
-```
-
-Should be 16.2. That means that when you look up [[documentation for pandas | http://pandas.pydata.org/pandas-docs/version/0.16.2/]] online, make sure you are looking at version 16.2.
-
-In this course everyone installed the same thing at the same time, so we all should have version 16.2. But if you install again in a few months or years, the version may change, so be aware.
 
 
 ## Regression
