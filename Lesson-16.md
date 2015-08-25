@@ -17,7 +17,7 @@ In the future, if you ever get an error message saying you are out of memory whe
 
 ## Pandas
 
-(Recall [[how use the Sage Notebook | Lesson-6#normal-usage]].)
+(Recall [[how to use the Sage Notebook | Lesson-6#normal-usage]].)
 
 (Recall [[how we use shared folders | Lesson-13#sage-notebook-shared-folders]].)
 
