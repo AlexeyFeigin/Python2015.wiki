@@ -2,7 +2,7 @@ Hours: 32.5 (lodged 23/7/2015)
 
 Hours: 21.25 (24/7/2015 - 13/8/2015, lodged 14/8/2015)
 
-Hours: 10
+Hours: 10.5
 
 Todo
 
