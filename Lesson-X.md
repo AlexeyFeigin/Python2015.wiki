@@ -1,6 +1,6 @@
 ## Pandas
 
-* Writing CSV files.
+* Writing CSV files (`df.to_csv('foo.csv')`)
 * Creating your own variables: maths operations on a Series.
 * `Series.apply`
 * Converting to datetime: `pandas.to_datetime(string or array of strings, format='%d/%m/%Y')`
