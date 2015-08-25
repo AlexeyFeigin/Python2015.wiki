@@ -5,6 +5,7 @@
 * `Series.apply`
 * Converting to datetime: `pandas.to_datetime(string or array of strings, format='%d/%m/%Y')`
   * http://strftime.org/
+* `merge(left, right, how='outer', left_on=['Col'], right_on=['Col'], sort=False)`
 
 ## Increasing the memory of the virtual machine
 
