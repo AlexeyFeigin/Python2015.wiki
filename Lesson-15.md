@@ -1,5 +1,22 @@
 This class took 2 hours.
 
+## Check Pandas version
+
+(This section added during Lesson 16.)
+
+(This will only work in the Sage Notebook. The standard interpreter does not include pandas.)
+
+```python
+import pandas as pd
+
+print pd.__version__
+```
+
+Should be 16.2. That means that when you look up [[documentation for pandas | http://pandas.pydata.org/pandas-docs/version/0.16.2/]] online, make sure you are looking at version 16.2.
+
+In this course everyone installed the same thing at the same time, so we all should have version 16.2. But if you install again in a few months or years, the version may change, so be aware.
+
+
 ## Pandas basics
 
 (Review how to use the [[Sage Notebook | Lesson-6#normal-usage]]. Remember the stuff about [[using shared folders from the Sage Notebook | Lesson-13#sage-notebook-shared-folders]].)
