@@ -156,7 +156,7 @@ sage: df_AAA
 sage: # Save your DataFrame as a CSV file:
 sage: df_AAA.to_csv(MY_DIR + 'AspectFin_AAA_01.csv')
 sage: # You can now open that file in Excel.
-sage: # CAREFUL NOT TO OVERWRITE AN EXISTING FILE!
+sage: # CAREFUL NOT TO ACCIDENTALLY OVERWRITE AN EXISTING FILE!
 sage: # (Backup regularly.)
 
 sage: # You can create your own columns like this
