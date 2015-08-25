@@ -17,6 +17,10 @@ In the future, if you ever get an error message saying you are out of memory whe
 
 ## Pandas
 
+(Recall [[how use the Sage Notebook | Lesson-6#normal-usage]].)
+
+(Recall [[how we use shared folders | Lesson-13#sage-notebook-shared-folders]].)
+
 * Writing CSV files
   (`df.to_csv('foo.csv')`)
 
@@ -26,4 +30,3 @@ In the future, if you ever get an error message saying you are out of memory whe
 * Converting to datetime: `pandas.to_datetime(string or array of strings, format='%d/%m/%Y')`
   * http://strftime.org/
 * `merge(left, right, how='outer', left_on=['Col1'], right_on=['Col2'], sort=False)`
-
