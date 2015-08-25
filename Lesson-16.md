@@ -9,6 +9,6 @@ In the future, if you ever get an error message saying you are out of memory whe
   [[vm-memory1.png]]
 5. Click OK. Now when you run your Sage VM, it will have more RAM.
 
-## Check you Pandas version
+## How to check you Pandas version
 
 [[See here | Lesson-15#check-pandas-version]].
