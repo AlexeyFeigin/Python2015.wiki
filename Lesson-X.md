@@ -1,5 +1,3 @@
-## Increasing the memory of the virtual machine
-
 ## Check Pandas version
 
 (This will only work in the Sage Notebook. The standard interpreter does not include pandas.)
