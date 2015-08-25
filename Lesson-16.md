@@ -158,6 +158,7 @@ sage: df_AAA.to_csv(MY_DIR + 'AspectFin_AAA_01.csv')
 sage: # You can now open that file in Excel.
 sage: # CAREFUL NOT TO OVERWRITE AN EXISTING FILE!
 sage: # (Backup regularly.)
+
 sage: # You can create your own columns like this
 sage: # <DataFrame>[<new column name>] = <Series>
 sage: series = df['Value']
@@ -180,7 +181,8 @@ sage: series.head()
 4      245000
 Name: Value, dtype: float64
 
-sage: # We can also perform add, subtract, multiply and divide Series with a number.
+sage: # We can also perform add, subtract, multiply and divide
+sage: # to a Series with a number.
 sage: # This will give us a new Series with the operatin applied
 sage: # to every element.
 sage: series2 = series * 2
@@ -254,6 +256,7 @@ sage: df['Date'][0] < df['Date'][1000]
 True
 
 sage: # Not what we want.
+
 sage: # We want to convert them to datetime objects.
 sage: # First, a bit about strings.
 sage: # You can split a string on whitespace
@@ -287,8 +290,10 @@ sage: # That takes a really long time!
 sage: # You can go to the top of the sheet and click "Interrupt" in the menu.
 sage: # Or click on the cell and press Esc.
 sage: # I did, after a minute or so.
+
 sage: # There is a faster way of doing it.
-sage: # First we want a function that does the operation we want to one element.
+sage: # First we want a function
+sage: # that does the operation we want to one element.
 sage: def f(str_date_time):
 ...       return str_date_time.split()[0]
 ...       
@@ -296,8 +301,8 @@ sage: f('30/06/2012 0:00:00')
 
 '30/06/2012'
 
-sage: # Then we use <Series>.apply(<function>) to apply this function to every
-sage: # element in the Series (returning a new series).
+sage: # Then we use <Series>.apply(<function>) to apply this function to
+sage: # every element in the Series (returning a new series).
 sage: dates = df['Date'].apply(f)
 sage: dates.head()
 
@@ -320,6 +325,7 @@ sage: dates.head()
 Name: Date, dtype: datetime64[ns]
 
 sage: # This took about 30s for me...
+
 sage: # Now replace the string dates in the DataFrame
 sage: # with our datetime objects.
 sage: df['Date'] = dates
@@ -344,6 +350,7 @@ False
 sage: # So that we don't have to do that date conversion every time,
 sage: # we can save the DataFrame. Not in CSV format, but in
 sage: # pandas format.
+
 sage: # But first, let's get rid of that 'Value2' column.
 sage: df.drop('Value2', axis=1, inplace=True)
 sage: df.head()
@@ -360,12 +367,14 @@ sage: # axis=1 told pandas that we want to drop a column (not a row),
 sage: # inplace=True told pandas to modify the DataFrame
 sage: #     instead of creating a copy with the column dropped
 sage: #     and returning it.
+
 sage: # Now save our DateFrame:
 sage: df.to_pickle(MY_DIR + 'AspectASXFinancials.df')
 sage: # This saves the pandas object as it is in memory
 sage: # (not in text, as with CSV).
 sage: # We can later load it with
 sage: # df = pd.read_pickle(MY_DIR + 'AspectASXFinancials.df')
+
 sage: # Now we move on to merging two DataFrames
 sage: df_items = pd.read_csv(ASPECT_DIR + 'DataItems.csv')
 sage: df_items.head()
@@ -410,6 +419,7 @@ sage: # on='Itemid' meant that we are merging the two tables where rows
 sage: #     have 'Itemid' equal,
 sage: # sort='False' meant that should not subsequently sort the DataFrame
 sage: #     by 'Itemid'.
+
 sage: # We can see where 'Unit' in row 0 of df_merged (da) came from.
 sage: # 'Itemid' there is equal to 0.
 sage: df_items[df_items['Itemid'] == 0]
@@ -421,6 +431,7 @@ sage: df_items[df_items['Itemid'] == 0]
 326         NaN  
 
 sage: # We can see 'Unit' is da.
+
 sage: # Similarly, we can see where 'Unit' in row 1 of df_merged (d) came from.
 sage: # 'Itemid' there is equal to 7.
 sage: df_items[df_items['Itemid'] == 7]
