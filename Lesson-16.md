@@ -8,3 +8,7 @@ In the future, if you ever get an error message saying you are out of memory whe
 4. In the Motherboard tab there is slider called Base Memory. Move this slider higher to allocate more RAM to your VM.
   [[vm-memory1.png]]
 5. Click OK. Now when you run your Sage VM, it will have more RAM.
+
+## Check you Pandas version
+
+[[See here | Lesson-15#check-pandas-version]].
