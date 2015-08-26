@@ -20,6 +20,6 @@ Lesson | Date | Topics
 [[Lesson 12]] | Wed<br>12/8/2015 | working on homework
 [[Lesson 13]] | Fri<br>14/8/2015 | SageMath notebook (shared folders), all caps for global constants, `from ... import *`, `import ... as ...`, testing, `assert`
 [[Lesson 14]] | Wed<br>19/8/2015 | homework
-[[Lesson 15]] | Fri<br>21/8/2015 | pandas (reading CSV into `DataFrame`, accessing a `Series`, filtering with a `Series` of `bool`)
-[[Lesson 16]] | Wed<br>26/8/2015 | pandas (reading/writing CSV and binary format (`read_pickle`, `to_pickle`), `head`, select a subset of columns in `DataFrame`, create new column, `Series` +-*/ number, access individual element of a `Series`, `Series` `.apply`, `DataFrame` `.drop`, merging/joining `DataFrame`s), string `.split()`
+[[Lesson 15]] | Fri<br>21/8/2015 | pandas (check version, reading CSV into `DataFrame`, accessing a `Series`, filtering with a `Series` of `bool`)
+[[Lesson 16]] | Wed<br>26/8/2015 | pandas (reading/writing CSV and binary format (`read_pickle`, `to_pickle`), `head`, select a subset of columns in `DataFrame`, create new column, `Series` +-*/ number, access individual element of a `Series`, `Series` `.apply`, `DataFrame` `.drop`, merging/joining `DataFrame`s)<br><br> string `.split()`
 Coming soon   |                  | 
