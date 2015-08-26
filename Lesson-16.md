@@ -449,6 +449,10 @@ sage: df_items[df_items['Itemid'] == 7]
 sage: # We can see 'Unit' is d.
 ```
 
+---
+
+We are now on [[Hiatus | Hiatus-(September)]].
+
 ## Homework
 
 * Review and add to the wiki
