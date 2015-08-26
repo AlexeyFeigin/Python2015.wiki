@@ -82,7 +82,7 @@ This folder will now be shared between the SageMath virtual machine and your mac
    localhost:8000
 3. Login
 4. Create a new worksheet (or open an old one)
-5. Change 'sage' to 'python' at the top (**important!**)
+5. Change 'sage' to 'python' at the top (**important!**)<br>
    (If you don't do this, thing will "kind of" work. Some things will break some of the time. Very annoying!)
 
 #### Using the SageMath worksheet
