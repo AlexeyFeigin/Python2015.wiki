@@ -10,5 +10,7 @@ Keep going with the homework.
 * Assigned tutorial Chapters
 * Coding Bat 2 exercises (can skip Logic 2)
 
+The learning curve is steep. Write down your questions (you can create a questions page put them on the wiki if you like). Discuss your questions. I'll look at them when I come back.
+
 Good luck :)
 
