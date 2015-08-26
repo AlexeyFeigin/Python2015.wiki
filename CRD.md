@@ -3,7 +3,9 @@
 ```python
 import gzip
 
-gzip.open(filename)
+fr = gzip.open(filename)
+...
+fr.close()
 ```
 
 ...
