@@ -74,7 +74,7 @@ This folder will now be shared between the SageMath virtual machine and your mac
 
 ### Normal usage
 
-Run the SageMath Notebook
+#### Run the SageMath Notebook
 
 1. Run Sage virtual machine
 2. Go out of the virtual machine
@@ -84,7 +84,7 @@ Run the SageMath Notebook
 4. Create a new worksheet (or open an old one)
 5. Change 'sage' to 'python' (**important!**)
 
-Using the SageMath worksheet
+#### Using the SageMath worksheet
 
 * When you evaluate a cell, it's like pasting the cell's contents into the interpreter
 * Note the underlying interpreter has one state across all cells
