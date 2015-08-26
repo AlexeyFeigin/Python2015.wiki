@@ -1,3 +1,5 @@
+This class took 2 hours.
+
 ## Increasing the memory of the virtual machine
 
 In the future, if you ever get an error message saying you are out of memory when running python in the virtual machine, you can increase the amount of memory (RAM) available to the virtual machine.
