@@ -6,18 +6,14 @@ Hours: 17.5 (15/8/2015 - 27/8/2015)
 
 Hours:
 
-Todo
-
-* 
-
 ---
 
 Aspect
 
 * ~~Look at it~~
 * ~~Email about where to get it (put on wiki)~~
-* Create worked example
-  * aspect-demo-1
+* ~~Create worked example~~
+  * ~~aspect-demo-1~~
 * Set some simple problems (without pandas)
   * Get a certain field from list of tickers in a date range
     * Teach datetime
