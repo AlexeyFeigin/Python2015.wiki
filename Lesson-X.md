@@ -56,7 +56,7 @@ for i in range(len(ls)):
     for j in range(len(ls[i])):
         ls[i][j] = [None, None]
         for k in range(len(ls[i][j])):
-            ls[i][j][k] = i*100 + j*10 + k
+            ls[i][j][k] = 100*i + 10*j + k
 print ls[0][0][0]
 print ls
 ```
