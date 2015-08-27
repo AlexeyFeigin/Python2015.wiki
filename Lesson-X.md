@@ -108,9 +108,3 @@ Warnings:
 [1] The condition number is large, 5.21e+04. This might indicate that there are
 strong multicollinearity or other numerical problems.
 ```
-
-## [[CRD]]
-
-## Homework
-
-* Get comfortable with using the browser Notebook interface to the SageMath virtual machine.
