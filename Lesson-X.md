@@ -1,19 +1,3 @@
-## Recursive indexing
-
-Trace this program by hand:
-
-```python
-ls = [None, None]
-for i in range(len(ls)):
-    ls[i] = [None, None]
-    for j in range(len(ls[i])):
-        ls[i][j] = [None, None]
-        for k in range(len(ls[i][j])):
-            ls[i][j][k] = i*100 + j*10 + k
-print ls[0][0][0]
-print ls
-```
-
 ### Homework
 
 * Write a function `inc_lists` that takes a list of lists of integers and adds 1 to every element in all the lists.
@@ -61,6 +45,21 @@ print ls
   *
   ```
 
+## Recursive indexing
+
+Trace this program by hand:
+
+```python
+ls = [None, None]
+for i in range(len(ls)):
+    ls[i] = [None, None]
+    for j in range(len(ls[i])):
+        ls[i][j] = [None, None]
+        for k in range(len(ls[i][j])):
+            ls[i][j][k] = i*100 + j*10 + k
+print ls[0][0][0]
+print ls
+```
 
 ## Homework
 
