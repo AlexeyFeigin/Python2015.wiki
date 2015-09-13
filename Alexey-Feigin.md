@@ -87,6 +87,7 @@ Mistakes
 * Spend more time explaining the assignment operator.
   * When doing lists, explain the assignment operator on list elements (`ls[i] = ...`) and review the assignment operator and the `==` comparison operator.
 * Need to do Coding Bat Warmup 2 tracing before the prime numbers example.
+* Introduce conversion between `int`, `float`, `str`, `list` sooner than tutorial.
 
 ---
 
