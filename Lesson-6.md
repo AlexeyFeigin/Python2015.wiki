@@ -46,6 +46,37 @@ pip install pandas statsmodels pytest
 exit
 ```
 
+If `pip install --upgrade pip` fails with something like
+
+```
+      Retrying (Retry(total=4, connect=None, read=None, redirect=None)) after connec
+    tion broken by 'ConnectTimeoutError(<pip._vendor.requests.packages.urllib3.conne
+    ction.VerifiedHTTPSConnection object at 0x034F5DB0>, 'Connection to pypi.python.
+    org timed out. (connect timeout=15)')': /simple/pip/
+      Retrying (Retry(total=3, connect=None, read=None, redirect=None)) after connec
+    tion broken by 'ConnectTimeoutError(<pip._vendor.requests.packages.urllib3.conne
+    ction.VerifiedHTTPSConnection object at 0x034F5E50>, 'Connection to pypi.python.
+    org timed out. (connect timeout=15)')': /simple/pip/
+      Retrying (Retry(total=2, connect=None, read=None, redirect=None)) after connec
+    tion broken by 'ConnectTimeoutError(<pip._vendor.requests.packages.urllib3.conne
+    ction.VerifiedHTTPSConnection object at 0x034F5F30>, 'Connection to pypi.python.
+    org timed out. (connect timeout=15)')': /simple/pip/
+      Retrying (Retry(total=1, connect=None, read=None, redirect=None)) after connec
+    tion broken by 'ConnectTimeoutError(<pip._vendor.requests.packages.urllib3.conne
+    ction.VerifiedHTTPSConnection object at 0x034F5FD0>, 'Connection to pypi.python.
+    org timed out. (connect timeout=15)')': /simple/pip/
+      Retrying (Retry(total=0, connect=None, read=None, redirect=None)) after connec
+    tion broken by 'ConnectTimeoutError(<pip._vendor.requests.packages.urllib3.conne
+    ction.VerifiedHTTPSConnection object at 0x034F5970>, 'Connection to pypi.python.
+    org timed out. (connect timeout=15)')': /simple/pip/
+```
+
+try
+
+```
+pip install --upgrade --disable-pip-version-check pip
+```
+
 Look at the output of each command. Make sure there are no error messages (or at least that they don't look too severe!).
 
 ```
