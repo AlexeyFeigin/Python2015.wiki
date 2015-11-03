@@ -2,7 +2,7 @@
 
 You should have received a file by email called `fill.py`. Copy this file and name it `fill_yourname.py`. I've named mine `fill_alex.py`. (You'll be changing the code, but you want to keep a copy of the original.)
 
-This is how you run the code. (YouPut in the appropriate values for the directories of where the source file is and where Aspect is. Recall [[shared folders | Lesson-13#sage-notebook-shared-folders]])
+This is how you run the code. (YouPut in the appropriate values for the directories of where the source file is and where Aspect is. Recall [[shared folders | Lesson-13#sage-notebook-shared-folders]].)
 
 ```python
 import sys
