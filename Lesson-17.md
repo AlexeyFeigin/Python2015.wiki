@@ -4,7 +4,9 @@ I will teach you to use the code I sent you, but you won't be able to understand
 
 Review VirtualBox/Virtual machine stuff, that you have shared folders set up (Lesson 13), how to use the notebook, how to import source code into the notebook.
 
-Review the Aspect database tables and manuals.
+Review the Aspect database tables and manuals (just get an overall sense of the structure of the database).
+
+In the Aspect Guide, pay attention to the Totals items section. These items need to be calculated manually (and the code I sent does that).
 
 This is how you run the code. (Put in the appropriate values for the directories of where the source file is and where Aspect is. Recall [[shared folders | Lesson-13#sage-notebook-shared-folders]].)
 
