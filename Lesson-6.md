@@ -71,11 +71,7 @@ If `pip install --upgrade pip` fails with something like
     org timed out. (connect timeout=15)')': /simple/pip/
 ```
 
-try
-
-```
-pip install --upgrade --disable-pip-version-check pip
-```
+try `pip install --upgrade --disable-pip-version-check pip`.
 
 Look at the output of each command. Make sure there are no error messages (or at least that they don't look too severe!).
 
