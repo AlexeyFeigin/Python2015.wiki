@@ -1,3 +1,24 @@
+## Make sure you have Aspect
+
+Download the aspect database
+
+From the shared drive:
+
+\bus_grp\accounting\Databases\aspect Financial Data\aspect 2014\aspectFullFeed_20140630.zip
+
+It's about 54MB.
+
+Also get the two documentation files:
+
+\bus_grp\accounting\Databases\aspect Financial Data\aspectDataFields.PDF
+\bus_grp\accounting\Databases\aspect Financial Data\aspectDataGuide.pdf
+
+Get a general understanding of what each column in each table represents and how they relate to each other. Tables to look at:
+
+aspectASXFinancials.csv
+DataItems.csv
+DataItemUnits.csv
+
 ## Pulling out Aspect items
 
 I will teach you to use the code I sent you, but you won't be able to understand how it works yet. Later, if keep learning Python, you can slowly work through the code and understand it. It may give you ideas about how to write other such programs of your own.
