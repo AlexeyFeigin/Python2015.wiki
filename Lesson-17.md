@@ -1,5 +1,11 @@
 ## Pulling out Aspect items
 
+I will teach you to use the code I sent you, but you won't be able to understand how it works yet. Later, if keep learning Python, you can slowly work through the code and understand it. It may give you ideas about how to write other such programs of your own.
+
+Review VirtualBox/Virtual machine stuff, that you have shared folders set up (Lesson 13), how to use the notebook, how to import source code into the notebook.
+
+Review the Aspect database tables and manuals.
+
 This is how you run the code. (Put in the appropriate values for the directories of where the source file is and where Aspect is. Recall [[shared folders | Lesson-13#sage-notebook-shared-folders]].)
 
 First, make the company table file. You only need to do this once.
