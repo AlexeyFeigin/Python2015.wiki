@@ -12,6 +12,7 @@ sys.path.append(MY_DIR)
 
 import fill_alex
 
+fill_alex.MY_DIR     = MY_DIR
 fill_alex.ASPECT_DIR = ...
 
 fill_alex.main()
