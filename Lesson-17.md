@@ -1,9 +1,26 @@
 ## Pulling out Aspect items
 
-You should have received a file by email called `fill.py`. Copy this file and name it `fill_yourname.py`. I've named mine `fill_alex.py`. (You'll be changing the code, but you want to keep a copy of the original.)
-
 This is how you run the code. (Put in the appropriate values for the directories of where the source file is and where Aspect is. Recall [[shared folders | Lesson-13#sage-notebook-shared-folders]].)
 
+First, make the company table file. You only need to do this once.
+
+```python
+import sys
+
+MY_DIR = ...
+sys.path.append(MY_DIR)
+
+import make_coy_table
+
+make_coy_table.ASPECT_DIR  = ...
+make_coy_table.ASPECT_YEAR = 2014
+
+make_coy_table.main()
+```
+
+You should have received a file by email called `fill.py`. Copy this file and name it `fill_yourname.py`. I've named mine `fill_alex.py`. (You'll be changing the code, but you want to keep a copy of the original.)
+
+Then, in another workbook:
 ```python
 import sys
 
