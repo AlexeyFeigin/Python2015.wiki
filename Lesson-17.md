@@ -17,3 +17,5 @@ fill_alex.ASPECT_DIR = ...
 
 fill_alex.main()
 ```
+
+For me, it takes about 2 minutes to run.
