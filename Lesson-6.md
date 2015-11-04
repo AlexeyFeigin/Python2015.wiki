@@ -27,6 +27,8 @@ You will need to do this every time you run the virtual machine.
 
 #### Install extra libraries
 
+We need to install extra libraries, in addition to the ones already inside Sage.
+
 Make sure you are connected to the Internet. Make sure the virtual machine is in focus.
 
 Press RightCtrl+F1.
