@@ -93,7 +93,9 @@ Follow the prompts.
 
 #### Creating a shared folder
 
-Go to Machine -> Settings -> Shared folders.
+Power off any virtual machines you have running.
+
+Within VirtualBox Manager, go to Machine -> Settings -> Shared folders.
 
 Click on the plus icon on the right.
 
