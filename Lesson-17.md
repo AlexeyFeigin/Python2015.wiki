@@ -71,3 +71,14 @@ fill_alex.main()
 ```
 
 For me, it takes about 2 minutes to run.
+
+## Misc.
+
+To transpose a DataFrame `df` you can use `df.T`.
+
+```python
+df = pd.read_excel(MY_DIR + '/Template for Alex.xlsx')
+df.T
+```
+
+Or `df.T.head()` to inspect only the first 5 rows.
