@@ -63,3 +63,27 @@ concat_comma = str_concat_comma('a', 'b', 'cd')
 print concat_comma
 ```
 
+## Lesson 17 (Aspect), 4 November 2015
+
+What we did today:
+
+* Installed extra Sage libraries (refer to Lesson 6)
+* Set up shared folders for use with Sage (refer to Lesson 13)
+* Completed Lesson 17, ran make_coy_table.py and fill.py in Sage
+
+Notes
+
+* MY_DIR refers to the directory the Python code is located in
+If the shared folder on your computer is called 'Shared Folder', the folder name in Sage will be 'sf_Shared_Folder'
+
+* List contents of a directory:
+
+```Python
+import os
+
+os.listdir('/media')
+```
+
+* Other comments:
+RightCTRL + F1 to switch from Sage to the command line
+RightCTRL + F7 to switch from the command line back to Sage
