@@ -42,7 +42,7 @@ Type the following commands:
 ```
 sage -sh
 pip install --upgrade pip
-pip install pandas statsmodels pytest xlrd openpyxl
+pip install pandas statsmodels pytest xlrd openpyxl==1.8.6
 exit
 ```
 
