@@ -33,6 +33,8 @@ This is how you run the code. (Put in the appropriate values for the directories
 
 First, make the company table file. You only need to do this once.
 
+In a Sage notebook:
+
 ```python
 import sys
 
