@@ -49,7 +49,7 @@ make_coy_table.ASPECT_YEAR = 2014
 make_coy_table.main()
 ```
 
-For your own understanding inspect the newly created AlexCoyTable.csv in the Aspect directory. If it's not self-explanatory, you may wish to read the SPPR Database manual (the company table). The layout is similar.
+For your own understanding inspect the newly created AlexCoyTable.csv in the Aspect directory. If it's not self-explanatory, you may wish to read the SPPR Database manual (the company table); the layout is similar.
 
 You should have received a file by email called `fill.py`. Copy this file and name it `fill_yourname.py`. I've named mine `fill_alex.py`. (You'll be changing the code, but you want to keep a copy of the original.)
 
