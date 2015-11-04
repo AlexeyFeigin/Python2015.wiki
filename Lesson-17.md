@@ -51,6 +51,8 @@ For your own understanding inspect the newly created AlexCoyTable.csv in the Asp
 
 You should have received a file by email called `fill.py`. Copy this file and name it `fill_yourname.py`. I've named mine `fill_alex.py`. (You'll be changing the code, but you want to keep a copy of the original.)
 
+You should also have a template excel file, which `fill_yourname.py` needs. It's a blank table with values to be filled in.
+
 Then, in another workbook:
 ```python
 import sys
