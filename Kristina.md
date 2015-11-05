@@ -27,13 +27,14 @@ _Solution:_
 
 Fibonacci series:
 
-`> def fib(n):`
-`>     result = []`
-`>     a, b = 0, 1`
-`>     while a < n:`
-`>         result.append(a)`
-`>         a, b = b, a + b`
-`>     print str(result)[1:-1]`
+`def fib(n):`
+    `result = []`
+    `a, b = 0, 1`
+    `while a < n:`
+        `result.append(a)`
+        `a, b = b, a + b`
+    `print str(result)[1:-1]`
+
 
 
 
