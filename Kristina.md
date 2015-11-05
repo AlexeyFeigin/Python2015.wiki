@@ -73,4 +73,4 @@ _Solution:_
         result.append(words[i_prev:])
         return result
 
-
+Note: The above solution uses slicing and 'idx' represents the position of a character.
