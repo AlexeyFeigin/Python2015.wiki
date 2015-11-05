@@ -37,9 +37,9 @@ _Solution:_
 
 ### str_concat_comma homework problem:
 
-   def str_concat_comma(words):
-       result = ' '
-       for w in words:
-           result = result + ',' + w
-       return result[2:]
+    def str_concat_comma(words):
+        result = ' '
+        for w in words:
+            result = result + ',' + w
+        return result[2:]
 
