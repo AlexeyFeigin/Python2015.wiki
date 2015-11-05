@@ -35,6 +35,11 @@ _Solution:_
             a, b = b, a + b
         print str(result)[1:-1]
 
+### str_concat_comma homework problem:
 
-
+   def str_concat_comma(words):
+       result = ' '
+       for w in words:
+           result = result + ',' + w
+       return result[2:]
 
