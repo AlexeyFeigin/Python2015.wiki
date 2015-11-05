@@ -25,7 +25,7 @@ _Solution:_
 >   return (a == 10 or b == 10 or a+b == 10)
 
 
-> Fibonacci series
+# Fibonacci Series:
 > def fib(n):
 > result = []
 
