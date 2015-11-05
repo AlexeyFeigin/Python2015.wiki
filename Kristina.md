@@ -1,6 +1,6 @@
-**Notes**
+### **Notes**
 
-**Coding Bat Problem - Warmup-1 > makes 10**
+### **Coding Bat Problem - Warmup-1 > makes 10**
 
 _My Solution:_
 
