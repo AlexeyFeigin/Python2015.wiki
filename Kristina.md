@@ -23,3 +23,16 @@ _Solution:_
 
 > def makes10(a, b):
 >   return (a == 10 or b == 10 or a+b == 10)
+
+
+Fibonacci series:
+
+def fib(n):
+    result = []
+    a, b = 0, 1
+    while a < n:
+        result.append(a)
+        a, b = b, a + b
+    print str(result)[1:-1]
+
+
