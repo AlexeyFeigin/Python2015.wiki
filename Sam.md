@@ -63,7 +63,7 @@ concat_comma = str_concat_comma('a', 'b', 'cd')
 print concat_comma
 ```
 
-## Lesson 17 (Aspect), 4 November 2015
+## Lesson 17 (Aspect), 4 & 5 Nov 2015
 
 What we did today:
 
@@ -87,3 +87,95 @@ os.listdir('/media')
 * Other comments:
 RightCTRL + F1 to switch from Sage to the command line
 RightCTRL + F7 to switch from the command line back to Sage
+
+* Data source: AspectASXFinancials.csv
+
+Structure
+ASXCode
+Date
+ItemId
+Value ($)
+Prelim (Y/N)
+
+* Parts of the Aspect code to change:
+
+1) Extra wanted variables
+EXTRA_VARS - modify to include variable names
+
+2) Years in your sample
+DATES_OF_TICKERS
+
+3) Variable descriptions (data frame)
+df_var_descs = pd.DataFrame
+
+* Parts of the Aspect code that don't really need to be changed:
+
+1) Company table
+get_coy_table refers to AlexCoyTable.csv
+
+2) Companies with more than one name/ticker change
+get_df_tickers
+
+* Totals
+
+DataItems.csv - Aspect fields
+
+GroupId
+ClassId
+ItemId
+Unit
+ItemDescription
+Indus
+Bank
+Insur
+PropInvest
+
+DataGroup.csv - high level balance sheet and P&L categories
+
+GroupId
+GroupDescription
+ShortName
+
+TotalsItems_Mapping - Aspect mapping of individual accounts to balance sheet and P&L categories
+
+TotalId
+TotalDescription
+ItemId
+ItemDescription
+
+* Example 1: get_ACCUM_LOSSES
+
+The Aspect ShortName and the ItemDescription in your code must be exactly the same as the Aspect table.
+
+* Example 2: Dividends from Associates (refer to AspectDataGuide.pdf)
+
+GroupId - 8
+GroupDescription - Cash Flow
+ClassId - 30
+ClassDescription - CFO
+ItemId - 1130
+ItemDescription - Dividends from Associates
+
+Add DIVIDENDS_FROM_ASSOC to EXTRA_VARS
+
+* Example 3: Totals
+
+5000 Total Inventories
+
+GroupId 1
+GroupDescription 'Balance Sheet - Current Assets' (BS_CA)
+
+* Ticker changes
+
+range(2009,2004,-1) --> 2009, 2008, 2007, 2006, 2005
+range(2010,2015) --> 2010, 2011, 2012, 2013, 2014
+range(2004,1999,-1) --> 2004, 2003, 2002, 2001, 2000
+
+The sample period here is 2005 to 2009. However, we still need to check the periods before and after the sample period for any ticker changes.
+
+If the program finds a ticker in a year, it stops. The program starts with 2009 and works backwards.
+If it can't find a ticker in the period 2005 to 2009, maybe the ticker was changed in a later year. Start with 2010 and go forwards. If it still can't find a ticker, maybe the ticker was changed in an earlier year. Start with 2005 and work backwards.
+
+* It is worth creating another Aspect directory with a smaller file for testing purposes so you don't have to run the program for the entire database every time, as this takes time. Have one folder for the 'real' data and one folder for the 'test' data so you can test the program for one company before running it for the entire database.
+
+* Refer to Lessons 15 & 16 - Filtering Data.
