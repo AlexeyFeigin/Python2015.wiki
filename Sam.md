@@ -18,6 +18,11 @@ Click on Download Python 2.7.10
 
 Install on your machine. 
 
+3. Download and install VirtualBox.
+
+4. Download SageMath (see separate sections on the Wiki for how to install it)
+
+
 ## CodingBat Warmup 1: pos_neg
 
 Given 2 int values, return True if one is negative and one is positive. Except if the parameter "negative" is True, then return True only if both are negative. 
