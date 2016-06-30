@@ -1,3 +1,23 @@
+## Installing Python
+
+Here are things you can all do before next week:
+
+1. Get a GitHub account.
+
+https://github.com/
+
+Put your FirstnameLastname as your username when you sign up.
+
+2. Install Python2.7 on your machine.
+
+Go here:
+
+https://www.python.org/downloads/
+
+Click on Download Python 2.7.10
+
+Install on your machine. 
+
 ## CodingBat Warmup 1: pos_neg
 
 Given 2 int values, return True if one is negative and one is positive. Except if the parameter "negative" is True, then return True only if both are negative. 
