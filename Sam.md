@@ -2,15 +2,12 @@
 
 Here are things you can all do before next week:
 
-1. Get a GitHub account.
-
+Get a GitHub account.
 https://github.com/
 
 Put your FirstnameLastname as your username when you sign up.
 
-2. Install Python2.7 on your machine.
-
-Go here:
+Install Python2.7 on your machine.
 
 https://www.python.org/downloads/
 
@@ -18,10 +15,9 @@ Click on Download Python 2.7.10
 
 Install on your machine. 
 
-3. Download and install VirtualBox.
+Download and install VirtualBox.
 
-4. Download SageMath (see separate sections on the Wiki for how to install it)
-
+Download SageMath (see separate sections on the Wiki for how to install it)
 
 ## CodingBat Warmup 1: pos_neg
 
