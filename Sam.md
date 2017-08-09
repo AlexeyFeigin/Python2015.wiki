@@ -19,6 +19,30 @@ Download and install VirtualBox.
 
 Download SageMath (see separate sections on the Wiki for how to install it)
 
+Import 'ova' file into the VM
+
+sagevm login: sage
+password: sage
+
+Refer to Lesson X for instructions
+
+## Things to learn
+
+1. Reading from and writing to CSV files in Python
+2. Manipulating Excel files and cleaning up data so you can use it
+
+## Class Notes
+
+% returns the remainder of a division
+
+Functions
+
+A function is a piece of code that you will be calling upon repeatedly.
+
+def word() creates a function called word
+The argument is contained in parentheses ()
+def print(a + b) will print a + b
+
 ## CodingBat Warmup 1: pos_neg
 
 Given 2 int values, return True if one is negative and one is positive. Except if the parameter "negative" is True, then return True only if both are negative. 
