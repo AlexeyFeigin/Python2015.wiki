@@ -224,3 +224,12 @@ If it can't find a ticker in the period 2005 to 2009, maybe the ticker was chang
 * It is worth creating another Aspect directory with a smaller file for testing purposes so you don't have to run the program for the entire database every time, as this takes time. Have one folder for the 'real' data and one folder for the 'test' data so you can test the program for one company before running it for the entire database.
 
 * Refer to Lessons 15 & 16 - Filtering Data.
+
+## Installing Jupyter Notebook
+
+```Python
+pip install --upgrade pip
+pip install jupyter
+jupyter notebook
+
+http://localhost:8888
