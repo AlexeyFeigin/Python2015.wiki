@@ -231,6 +231,7 @@ If it can't find a ticker in the period 2005 to 2009, maybe the ticker was chang
 pip install --upgrade pip
 pip install jupyter
 jupyter notebook
+```
 
 http://localhost:8888
 
@@ -243,3 +244,4 @@ Installation instructions:
 ```Python
 pip install pyodbc
 pip install sqlalchemy
+```
