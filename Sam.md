@@ -233,3 +233,13 @@ pip install jupyter
 jupyter notebook
 
 http://localhost:8888
+
+## Python libraries to install
+
+pyodbc is an an open source Python module that makes accessing ODBC databases simple.
+
+Installation instructions:
+
+```Python
+pip install pyodbc
+pip install sqlalchemy
